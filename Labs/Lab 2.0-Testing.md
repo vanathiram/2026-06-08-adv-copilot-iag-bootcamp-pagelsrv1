@@ -153,14 +153,16 @@ public class FlightsControllerTests
 The team wants to add integration tests to the project to ensure that the API is working as expected.
 
 - Task 1: Create a new integration test project that starts the WebApi project in memory
-- Task 2: Create a test that checks if the `Get` method of the `PlaneController` returns a list of planes
-- Task 3: Include Integration test project to code coverage
+- Task 2: Include Integration test project to code coverage
+- Task 3: Create a test that checks if the `Get` method of the `PlaneController` returns a list of planes
 
 ### Hints
 
 - Ask Copilot to create a new project for integration testing
 
 - The WebApi uses the minimal API approach. Make sure to use `Program` instead of `Startup` class in the `WebApplicationFactory`.
+
+- Make sure that code coverage report generator picks up the integration tests files
 
 ### Expert solution (video)
 
