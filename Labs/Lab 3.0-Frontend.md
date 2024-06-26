@@ -19,7 +19,7 @@ Share a screenshot with the to be situation of the page. Talk about the elements
 
 - Task 2: Adjust behavior of a component based on a new requirement. e.g. the card should be clickable and show a modal with more information.
 
-## Challenge 3: Testing the Frontend 
+## Challenge 3 (Optional): Testing the Frontend 
 
 Use GitHub Copilot to set-up PlayWright tests for the application.
 

@@ -54,7 +54,7 @@ The development team is noticing that the `PlaneController` class is getting too
 There is too much code inside the controller methods of #file:PlanesController.cs. How do I structure it the code better?
 ```                        
 
-## Challenge 3: Configuring Nuget Include a package from NuGet and use it in the project
+## Challenge 3 (Optional): Configuring Nuget Include a package from NuGet and use it in the project
 
 Add Swagger to the project and configure it to show the API documentation
 

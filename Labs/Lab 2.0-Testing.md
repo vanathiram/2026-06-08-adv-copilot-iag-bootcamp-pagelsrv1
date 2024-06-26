@@ -146,7 +146,7 @@ public class FlightsControllerTests
 
 - Run the tests regularly and use GitHub Copilot to fix tests that are failing
 
-## Challenge 3: Integration Testing
+## Challenge 3 (Optional): Integration Testing
 
 `TestContainers`?
 
