@@ -148,6 +148,8 @@ public class FlightsControllerTests
 
 ## Challenge 3: Integration Testing
 
+`TestContainers`?
+
 ### Challenge
 
 The team wants to add integration tests to the project to ensure that the API is working as expected.

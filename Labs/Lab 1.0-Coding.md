@@ -8,9 +8,9 @@ Time: 20 minutes
 
 Some repetition from Copilot Bootcamp with some out of the box examples:
 
-- Task 1: Use Copilot Chat to explore by asking questions about the project
+- Task 1: Use Copilot Chat to explore by asking questions about the project and how to run it. 
 
-Simulate someone is new to a project is exploring the project. This training should not give any context about the project. Let them search for things in the project and let them use Copilot to understand what is going on
+Simulate someone is new to a project is exploring the project. This training should not give any context about the project. Let them search for things in the project and let them use Copilot to understand what is going on. More-over the projects needs something special to run, maybe through docker-compose or something else?  This way we can also attach a database for the next challenges.
 
 - Task 2: Complete the RestApi + Extra for the PlaneController (Copilot Completions)
 
@@ -28,13 +28,11 @@ Simulate someone is new to a project is exploring the project. This training sho
 ## Challenge 2: Refactoring
 Scope: FlightController.cs
 
-- Task 1. Improve code introducing a pattern to move code away from the FlightController
+- Task 1: Improve the cyclometic complexity of the UpdateFlightStatus method
 
-- Task 2: 
-Complete the RestApi of the PlaneController (Copilot will now suggest the implementation of the methods using the new approach)
+- Task 2. Improve code introducing a pattern to move code away from the FlightController into a Repository
 
-- Task 3: 
-
+- Task 3: Improve the code to save the flights to a database (using SqlRepository : IRepository with)
 
 ### Challenge explanation (video)
 
@@ -56,10 +54,14 @@ The development team is noticing that the `PlaneController` class is getting too
 There is too much code inside the controller methods of #file:PlanesController.cs. How do I structure it the code better?
 ```                        
 
-
-
-
-## Challenge 3: Include a package from NuGet and use it in the project
+## Challenge 3: Configuring Nuget Include a package from NuGet and use it in the project
 
 Add Swagger to the project and configure it to show the API documentation
 
+Task 1: Make sure that the WebApi generates an OpenAPI document
+
+(Add the Swagger NuGet package to the project and configure it to work)
+
+Task 2: Integrate HealthChecks into the project and make sure that the project is Unhealthy if the SQL Server is not available
+
+Task 2: ???
