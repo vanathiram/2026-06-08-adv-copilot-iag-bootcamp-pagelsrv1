@@ -1,20 +1,23 @@
-# Lab 1.0 - Coding 
+# Challenge 1.0 - Coding 
 
-## Challenge 1: Implementing new features
 Goal: Refresh the participants on the basics of GitHub Copilot
 Scope: PlaneController.cs & New Controller.cs
+Why are they doing this ...?
+For every task include hints and guides to help people understand what they are doing and not get lost in a technology they don't know. e.g. Healthchecks, link them to a website explaining what a healthcheck is. `GuardRailes`
+
+Make the Labs about Copilot and not C#
 
 Time: 20 minutes
 
 Some repetition from Copilot Bootcamp with some out of the box examples:
 
-- Task 1: Use Copilot Chat to explore by asking questions about the project and how to run it. 
+- Task: Use Copilot Chat to explore by asking questions about the project and how to run it. 
 
 Simulate someone is new to a project is exploring the project. This training should not give any context about the project. Let them search for things in the project and let them use Copilot to understand what is going on. More-over the projects needs something special to run, maybe through docker-compose or something else?  This way we can also attach a database for the next challenges.
 
-- Task 2: Complete the RestApi + Extra for the PlaneController (Copilot Completions)
+- Task: Complete the RestApi + Extra for the PlaneController (Copilot Completions)
 
-- Task 3: Use Copilot to implement a new controller based on an existing one
+- Task: Use Copilot to implement a new controller based on an existing one
 
 
 ### Challenge explanation (video)
@@ -29,6 +32,8 @@ Simulate someone is new to a project is exploring the project. This training sho
 Scope: FlightController.cs
 
 - Task 1: Improve the cyclometic complexity of the UpdateFlightStatus method
+
+... Guide them what is expected ... wording is important
 
 - Task 2. Improve code introducing a pattern to move code away from the FlightController into a Repository
 
