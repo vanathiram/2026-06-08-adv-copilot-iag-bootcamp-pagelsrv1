@@ -15,7 +15,7 @@ To run the Wright Brothers API, you'll need to have .NET 7.0 installed on your m
 2. **Navigate to the Project Directory**: Change into the project directory.
 
     ```sh
-    cd WrightBrothersApi
+    cd WrightBrothersApi/WrightBrothersApi
     ```
 
 3. **Restore Dependencies**: Restore the project dependencies.
@@ -30,7 +30,7 @@ To run the Wright Brothers API, you'll need to have .NET 7.0 installed on your m
     dotnet run
     ```
 
-The API should now be running locally on your machine. You can access it by navigating to `http://localhost:5000` in your web browser.
+The API should now be running locally on your machine. You can access it by navigating to `http://localhost:1903` in your web browser.
 
 ## Tools and Technologies Used
 
