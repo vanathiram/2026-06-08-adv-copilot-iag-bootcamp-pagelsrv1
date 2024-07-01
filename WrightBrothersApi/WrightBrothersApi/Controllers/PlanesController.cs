@@ -55,8 +55,8 @@ namespace WrightBrothersApi.Controllers
         [HttpGet("{id}")]
         public ActionResult<Plane> GetById(int id)
         {
-            var plane = Planes.Find(p => p.Id == id);
-
+            var plane = Planes.ElementAt(id);
+            
             if (plane == null)
             {
                 return NotFound();
