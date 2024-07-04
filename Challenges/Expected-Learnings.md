@@ -2,3 +2,4 @@
 - Using Copilot for exploration
 - Using Copilot for testing
 - Using Copilot for brainstorming
+- Copilot can be used for any coding task like backend, frontend, testing, etc, pipelines

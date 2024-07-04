@@ -5,6 +5,6 @@ For every task include hints and guides to help people understand what they are 
 
 - Repeat for every exercise that they should do it using GitHub Copilot for every task.
 
-- Link to solution, so that Copilot will not index the solution.
+- Link to solution in another Repo, so that Copilot will not index the solution.
 
 - We don't need our faces recorded, screen recordings with voice over is enough for the expert solution demo's.
