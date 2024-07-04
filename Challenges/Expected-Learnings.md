@@ -1,0 +1,4 @@
+- Developing in a framework that a developer is not familiar with
+- Using Copilot for exploration
+- Using Copilot for testing
+- Using Copilot for brainstorming
