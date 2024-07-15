@@ -4,7 +4,7 @@ import { Airplane } from "./Airplane";
 const Banner: React.FC = () => {
   return (
     <div className="relative vintage-filter bg-amber-600 overflow-hidden">
-      <div className="px-4 m-6 sm:px-6 lg:px-8 max-w-screen-md text-center">
+      <div className="px-8 m-20 sm:px-12 lg:px-16 max-w-screen-md text-center">
         <h1 className="text-5xl leading-none font-bold text-amber-100 sm:text-6xl sm:leading-tight">
           Dawn of Aviation
         </h1>

@@ -23,12 +23,12 @@ const PlaneList: React.FC<PlaneListProps> = (props: PlaneListProps) => {
 
   return (
     <div>
-      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <ul>
         {planes.map((plane) => (
           <li
             key={plane.id}
             onClick={(e) => handleClick(plane.id, e)}
-            className="hover-tilt cursor-pointer col-span-1 flex flex-col text-center bg-amber-100 rounded-lg shadow-lg divide-y divide-amber-200"
+            className="hover-tilt cursor-pointer col-span-1 mb-4 flex flex-col text-center bg-amber-100 rounded-lg shadow-lg divide-y divide-amber-200"
           >
             {/* Vintage card styling */}
             <div className="flex-1 flex flex-col p-8">
