@@ -11,8 +11,5 @@ namespace WrightBrothersApi.Models
         public string Description { get; set; }
 
         public int RangeInKm { get; set; }
-        
-        // image
-        public string Image { get; set; }
     }
 }

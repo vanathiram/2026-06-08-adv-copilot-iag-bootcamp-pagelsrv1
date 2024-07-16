@@ -23,7 +23,6 @@ namespace WrightBrothersApi.Controllers
                 Year = 1903,
                 Description = "The first successful heavier-than-air powered aircraft.",
                 RangeInKm = 12,
-                Image = "https://upload.wikimedia.org/wikipedia/commons/8/8d/Wright_Flyer.jpg"
             },
             new Plane
             {
@@ -32,7 +31,6 @@ namespace WrightBrothersApi.Controllers
                 Year = 1904,
                 Description = "A refinement of the original Flyer with better performance.",
                 RangeInKm = 24,
-                Image = "https://upload.wikimedia.org/wikipedia/commons/7/7b/Wright_Flyer_II.jpg"
             },
             new Plane
             {
@@ -41,7 +39,7 @@ namespace WrightBrothersApi.Controllers
                 Year = 1908,
                 Description = "The first commercially successful airplane.",
                 RangeInKm = 40
-            },
+            }
         };
 
         [HttpGet]
@@ -68,7 +66,6 @@ namespace WrightBrothersApi.Controllers
         [HttpPost]
         public ActionResult<Plane> Post(Plane plane)
         {
-            
             if(plane == null)
             {
                 return BadRequest();
