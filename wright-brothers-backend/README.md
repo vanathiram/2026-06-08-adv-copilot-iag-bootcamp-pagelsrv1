@@ -15,7 +15,7 @@ To run the Wright Brothers API, you'll need to have .NET 7.0 installed on your m
 2. **Navigate to the Project Directory**: Change into the project directory.
 
     ```sh
-    cd WrightBrothersApi/WrightBrothersApi
+    cd wright-brothers-api/WrightBrothersApi
     ```
 
 3. **Restore Dependencies**: Restore the project dependencies.
