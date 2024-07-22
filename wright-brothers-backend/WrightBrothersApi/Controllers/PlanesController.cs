@@ -53,7 +53,7 @@ namespace WrightBrothersApi.Controllers
         [HttpGet("{id}")]
         public ActionResult<Plane> GetById(int id)
         {
-            var plane = Planes.ElementAt(id);
+            var plane = Planes.FirstOrDefault(p => p.Id == id);
             
             if (plane == null)
             {
