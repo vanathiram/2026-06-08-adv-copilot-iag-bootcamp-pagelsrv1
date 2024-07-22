@@ -50,9 +50,9 @@ public class FlightRepository : IFlightRepository
 
     };
 
-    public void AddFlight(Flight flight)
+    public List<Flight> GetAllFlights()
     {
-        Flights.Add(flight);
+        return Flights;
     }
 
     public Flight GetFlightById(int id)
@@ -60,12 +60,13 @@ public class FlightRepository : IFlightRepository
         return Flights.FirstOrDefault(f => f.Id == id);
     }
 
-    public List<Flight> GetAllFlights()
+
+    public void AddFlight(Flight flight)
     {
-        return Flights;
+        Flights.Add(flight);
     }
 
-   public void UpdateFlight(Flight updatedFlight)
+    public void UpdateFlight(Flight updatedFlight)
     {
         var flight = Flights.FirstOrDefault(f => f.Id == updatedFlight.Id);
         if (flight != null)

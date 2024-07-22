@@ -1,10 +1,10 @@
 public interface IFlightRepository
 {
-    void AddFlight(Flight flight);
-    
+    List<Flight> GetAllFlights();
+
     Flight GetFlightById(int id);
 
-    List<Flight> GetAllFlights();
+    void AddFlight(Flight flight);
 
     void UpdateFlight(Flight flight);
 }
