@@ -3,8 +3,8 @@ import { Airplane } from "./Airplane";
 
 const Banner: React.FC = () => {
   return (
-    <div className="relative vintage-filter bg-amber-600 overflow-hidden">
-      <div className="px-8 m-20 sm:px-12 lg:px-16 max-w-screen-md text-center">
+    <div className="relative p-28 sm:px-32 lg:px-36 vintage-filter bg-amber-600 overflow-hidden">
+      <div>
         <h1 className="text-5xl leading-none font-bold text-amber-100 sm:text-6xl sm:leading-tight">
           Dawn of Aviation
         </h1>
@@ -13,22 +13,22 @@ const Banner: React.FC = () => {
           flights.
         </p>
       </div>
-        <div className="absolute top-10 left-10">
-          <div className="circle shadow-lg pulse-gentle"></div>{" "}
-          {/* Sun with pulsing effect */}
+      <div className="absolute top-10 left-10">
+        <div className="circle shadow-lg pulse-gentle"></div>{" "}
+        {/* Sun with pulsing effect */}
+      </div>
+      <div className="absolute bottom-20 right-20">
+        <div className="triangle drift-slow"></div>{" "}
+        {/* Triangle with drifting effect */}
+      </div>
+      <div className="absolute left-16 bottom-8">
+        <div className="absolute bottom-0 left-16">
+          <PropellerSVG /> {/* Propeller with shadow */}
         </div>
-        <div className="absolute bottom-20 right-20">
-          <div className="triangle drift-slow"></div>{" "}
-          {/* Triangle with drifting effect */}
+        <div className="absolute bottom-0 left-0 mt-8 float-gentle">
+          <Airplane />
         </div>
-        <div className="absolute left-16 bottom-8">
-          <div className="absolute bottom-0 left-16">
-            <PropellerSVG /> {/* Propeller with shadow */}
-          </div>
-          <div className="absolute bottom-0 left-0 mt-8 float-gentle">
-            <Airplane />
-          </div>
-        </div>
+      </div>
     </div>
   );
 };
