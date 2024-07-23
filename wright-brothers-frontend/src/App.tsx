@@ -2,7 +2,6 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 import HomePage from "./pages/HomePage"; // Import your page components
 import PlaneDetail from "./pages/PlaneDetail";
-import AddPlanePage from "./pages/AddPlanePage";
 
 function App() {
   return (
@@ -10,7 +9,6 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/planes/:planeId" element={<PlaneDetail />} />
-        <Route path="/add-plane" element={<AddPlanePage />} /> {/* Add this line */}
       </Routes>
     </Router>
   );
