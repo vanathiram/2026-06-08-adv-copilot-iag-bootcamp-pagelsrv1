@@ -1,6 +1,7 @@
 import Banner from "../components/Banner";
 import PlaneList from "../components/PlaneList";
 import PageContent from "../components/PageContent";
+import AddPlaneButton from "../components/AddPlaneButton";
 
 function HomePage() {
   const planes = [
@@ -12,6 +13,7 @@ function HomePage() {
     <div>
       <Banner />
       <PageContent>
+        <AddPlaneButton />
         <PlaneList planes={planes} />
       </PageContent>
     </div>
