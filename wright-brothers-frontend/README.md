@@ -40,7 +40,7 @@ To build the frontend project for production, use the following command:
 npm run build:prod
 ```
 
-This will create an optimized build of the project in the build directory.
+This will create an optimized build of the project in the `wright-brothers-frontend/dist` directory.
 
 ## Running Tests
 
