@@ -1,30 +1,72 @@
-# React + TypeScript + Vite
+# Wright Brothers Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the Wright Brothers Frontend project! This document provides you with all the necessary information to get started with running, building, and testing the project.
 
-Currently, two official plugins are available:
+## Getting Started
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+To run the Wright Brothers Frontend, you'll need to have Node.js installed on your machine. Follow these steps to get the project up and running:
 
-## Expanding the ESLint configuration
+1. **Clone the Repository**: First, clone the repository to your local machine using Git.
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+    ```sh
+    git clone <repository-url>
+    ```
 
-- Configure the top-level `parserOptions` property like this:
+2. **Navigate to the Frontend Directory**: Change into the frontend project directory.
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+    ```sh
+    cd wright-brothers-frontend
+    ```
+
+3. **Install Dependencies**: Install the project dependencies using npm.
+
+    ```sh
+    npm install
+    ```
+
+4. **Run the Project**: Start the development server.
+
+    ```sh
+    npm start
+    ```
+
+The frontend application should now be running locally on your machine. You can access it by navigating to `http://localhost:1903` in your web browser.
+
+## Building the Project
+
+To build the frontend project for production, use the following command:
+
+```sh
+npm run build:prod
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+This will create an optimized build of the project in the build directory.
+
+## Running Tests
+
+To run the tests for the frontend project, use the following command:
+
+```sh
+npm run test-ct
+```
+
+This will run the Playwright tests for the project.
+
+## Tools and Technologies Used
+
+This project makes use of several tools and technologies:
+
+- **React**: The project is built using the React framework, which provides a robust platform for developing modern web applications.
+- **Vite**: Vite is used as the build tool for fast and efficient development.
+- **ESLint**: ESLint is used to enforce coding standards and catch common coding errors.
+- **Playwright**: Playwright is used for running the tests.
+
+## Contributing
+
+We welcome contributions! Please read the CONTRIBUTING.md file for guidelines on how to contribute to the project.
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+
