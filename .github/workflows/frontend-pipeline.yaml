@@ -1,4 +1,4 @@
-name: Frontend Build Pipeline
+name: Frontend Build and Deploy Pipeline
 
 on:
   push:
@@ -41,4 +41,18 @@ jobs:
         uses: actions/upload-artifact@v2
         with:
           name: build-artifacts
-          path: wright-brothers-frontend/build
+          path: wright-brothers-frontend/dist
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v2
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: wright-brothers-frontend/dist
