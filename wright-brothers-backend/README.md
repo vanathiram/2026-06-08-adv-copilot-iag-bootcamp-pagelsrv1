@@ -38,6 +38,26 @@ Follow these steps to get the project up and running:
 
 The API should now be running locally on your machine. You can access it by navigating to `http://localhost:1903` in your web browser.
 
+## Building the Project
+
+To build the project, run the following command:
+
+```sh
+dotnet build
+```
+
+This will build the project and output the build artifacts to the `bin` directory.
+
+## Running Tests
+
+To run the tests for the project, run the following command:
+
+```sh
+dotnet test
+```
+
+This will run all the tests in the project and output the results to the console.
+
 ## Tools and Technologies Used
 
 This project makes use of several tools and technologies:
