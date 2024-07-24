@@ -2,6 +2,12 @@
 
 Welcome to the Wright Brothers Frontend project! This document provides you with all the necessary information to get started with running, building, and testing the project.
 
+## Pre-requisites
+
+Before you can run the Wright Brothers Frontend project, you'll need to have the following tools installed on your machine:
+
+- **Node.js**: The project is built using Node.js, so you'll need to have it installed on your machine. You can download Node.js from the official website: [https://nodejs.org/](https://nodejs.org/).
+
 ## Getting Started
 
 To run the Wright Brothers Frontend, you'll need to have Node.js installed on your machine. Follow these steps to get the project up and running:
