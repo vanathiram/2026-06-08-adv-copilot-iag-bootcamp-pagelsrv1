@@ -44,6 +44,12 @@ This will create an optimized build of the project in the build directory.
 
 ## Running Tests
 
+Make sure that have playwright installed:
+
+```sh
+npx playwright install   
+```
+
 To run the tests for the frontend project, use the following command:
 
 ```sh
