@@ -30,7 +30,7 @@ To run the Wright Brothers Frontend, you'll need to have Node.js installed on yo
     npm start
     ```
 
-The frontend application should now be running locally on your machine. You can access it by navigating to `http://localhost:1903` in your web browser.
+The frontend application should now be running locally on your machine. You can access it by navigating to `http://localhost:5173` in your web browser.
 
 ## Building the Project
 
