@@ -1,4 +1,4 @@
-function Get-AirplanesInAirspace {
+function Get-AirplanesPerCountry {
     # Define the API endpoint
     $url = "https://opensky-network.org/api/states/all"
     
@@ -7,14 +7,31 @@ function Get-AirplanesInAirspace {
     
     # Check if the request was successful
     if ($response) {
-        # Extract the total number of airplanes
-        $airplanes = $response.states
-        $totalAirplanes = $airplanes.Count
-        Write-Output "Total airplanes in the airspace: $totalAirplanes"
+        # Initialize a hashtable to store the count of airplanes per country
+        $countryCounts = @{}
+        
+        # Extract the country information for each airplane
+        foreach ($state in $response.states) {
+            $country = $state[2]  # The country is at index 2 in the state array
+            
+            if ($countryCounts.ContainsKey($country)) {
+                $countryCounts[$country] += 1
+            } else {
+                $countryCounts[$country] = 1
+            }
+        }
+        
+        # Convert the hashtable to JSON
+        $json = $countryCounts | ConvertTo-Json
+        
+        # Save the JSON to a file
+        $json | Out-File -FilePath "airplanes_per_country.json"
+        
+        Write-Output "Aggregated results saved to airplanes_per_country.json"
     } else {
         Write-Output "Failed to retrieve data from the API"
     }
-}
+  }
 
-# Call the function
-Get-AirplanesInAirspace
+  # Call the function
+  Get-AirplanesPerCountry
