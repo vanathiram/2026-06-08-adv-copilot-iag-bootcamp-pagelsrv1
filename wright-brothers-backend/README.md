@@ -12,25 +12,19 @@ Before running the Wright Brothers API, you'll need to have the following instal
 
 Follow these steps to get the project up and running:
 
-1. **Clone the Repository**: First, clone the repository to your local machine using Git.
-
-    ```sh
-    git clone <repository-url>
-    ```
-
-2. **Navigate to the Project Directory**: Change into the project directory.
+1. **Navigate to the Project Directory**: Change into the project directory.
 
     ```sh
     cd wright-brothers-api/WrightBrothersApi
     ```
 
-3. **Restore Dependencies**: Restore the project dependencies.
+2. **Restore Dependencies**: Restore the project dependencies.
 
     ```sh
     dotnet restore
     ```
 
-4. **Run the Project**: Start the project.
+3. **Run the Project**: Start the project.
 
     ```sh
     dotnet run

@@ -12,28 +12,22 @@ Before you can run the Wright Brothers Frontend project, you'll need to have the
 
 To run the Wright Brothers Frontend, you'll need to have Node.js installed on your machine. Follow these steps to get the project up and running:
 
-1. **Clone the Repository**: First, clone the repository to your local machine using Git.
-
-    ```sh
-    git clone <repository-url>
-    ```
-
-2. **Navigate to the Frontend Directory**: Change into the frontend project directory.
+1. **Navigate to the Frontend Directory**: Change into the frontend project directory.
 
     ```sh
     cd wright-brothers-frontend
     ```
 
-3. **Install Dependencies**: Install the project dependencies using npm.
+2. **Install Dependencies**: Install the project dependencies using npm.
 
     ```sh
     npm install
     ```
 
-4. **Run the Project**: Start the development server.
+3. **Run the Project**: Start the development server.
 
     ```sh
-    npm start
+    npm run frontend
     ```
 
 The frontend application should now be running locally on your machine. You can access it by navigating to `http://localhost:5173` in your web browser.
