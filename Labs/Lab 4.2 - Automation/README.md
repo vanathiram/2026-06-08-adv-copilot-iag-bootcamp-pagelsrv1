@@ -369,3 +369,10 @@ Enhance Data with Additional Information:
 3. Extend the script to include additional information about each airplane, such as its altitude, speed, and heading. This data can be included in the JSON file and used for more detailed analysis or visualization.
 
 4. Anything else you can think of that would be interesting to explore with the data collected from the API.
+
+
+<br/>
+
+### Congratulations you've made it to the end! &#9992;
+
+#### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;

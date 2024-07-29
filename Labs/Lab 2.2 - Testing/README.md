@@ -463,3 +463,8 @@ Follow steps from previous challenge to run code coverage report again to see if
 </details>
 
 <br/>
+
+
+### Congratulations you've made it to the end! &#9992;
+
+#### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;

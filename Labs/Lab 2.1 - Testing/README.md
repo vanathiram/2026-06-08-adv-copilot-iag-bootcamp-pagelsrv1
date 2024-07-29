@@ -1,6 +1,10 @@
 # Challenge 1: Reporting on Test Coverage
 
+In your previous project you spend a lot of your time writing tests. You notice that the backend project you are working has very limited test coverage. When you tell the lead developer about the importance of (unit) testing, he tells you that the business is not very interested in testing and that they are more interested in delivering features, fast. Without tests you feel uncomfortable to make changes to the project and you are afraid that you might break something in production and get blamed for it. You decide to take the initiative and start writing tests. Luckily, the team has already set up a testing framework and you can start writing tests right away.
+
 You had a rule in your previous project: all (new) code must be covered by at least 80% test coverage. In order to understand the current test coverage of the project, you want to see the coverage in a more visual way, to understand which parts of the code are not being tested. Since you are new to the project and have never set-up test coverage reporting before, you decide to ask GitHub Copilot for help.
+
+//TODO Randy: Merge the two paragraphs above, they come from two different sources
 
 ## Learning objectives
 
@@ -122,3 +126,9 @@ Below you can find the solution to the task. The expert solution is a step-by-st
     <img src="../Images/screenshot-tbd.png" width="300">
 
 </details>
+
+<br/>
+
+### Congratulations you've made it to the end! &#9992;
+
+#### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;

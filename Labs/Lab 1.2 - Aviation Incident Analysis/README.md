@@ -1,4 +1,4 @@
-# Challenge 3: Troubleshooting a bug
+# Lab 1.2: Troubleshooting a bug
 
 When you are testing the new feature and exploring other features in the project, you discovered a bug. You reach out to your team members, but they are all finishing up their days and are not available to help you. You noticed that there is a bug in the same file where you added the new feature:
 
@@ -85,3 +85,7 @@ Below you can find hints that can help you to solve the task at hand.
 </details>
 
 <br/>
+
+### Congratulations you've made it to the end! &#9992;
+
+#### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;

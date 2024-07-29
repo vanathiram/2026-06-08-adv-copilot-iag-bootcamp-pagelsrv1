@@ -1,7 +1,6 @@
-
 # Challenge 1: Automated builds for the application
 
-// TODO Description
+After finishing up the frontend changes locally on your machine, you are wondering how these changes will be deployed to the production website. When you ask your team members about this, they will tell you that they just build the frontend locally, created a zip file and uploaded it to the server, exactly like the deployment manual describes. You are not satisfied with this manual process, because it's prone to errors and takes at least 1 hour to complete everytime the team wants to deploy a new version of the application. You are confident that GitHub Copilot can help you automate this process.
 
 ## Learning objectives
 
@@ -316,3 +315,7 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 
 <br/>
 <br/>
+
+### Congratulations you've made it to the end! &#9992;
+
+#### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;

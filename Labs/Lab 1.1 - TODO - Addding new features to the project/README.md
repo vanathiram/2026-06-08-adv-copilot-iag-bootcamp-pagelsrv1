@@ -1,12 +1,26 @@
-# Challenge 2: Adding new features to the project
+# Lab 1.1: Adding new features to the project
 
-After understanding the project structure and how to run the project locally, you are ready to add new features to the project. You go to the project backlog and find the user story assigned to you. The user story is about adding a new feature to the project that allows users to update a plane in the project. You start looking around in the project and notice that there is no code related to updating a plane.
+You have joined the Wright Brothers team as a new team member and you are excited to start working on the project and bring your expertise to the team. In the first meeting you are suprised to learn that the team is using a different technology stack than you are used to and to a bigger surprise you are already assigned a task to add a new feature to the project. All team members are busy with their own tasks and have a very busy day full of important meetings. The lead developer tells you that they recently started using GitHub Copilot and that it has been a game-changer for them. They found that GitHub Copilot can be very helpful in understanding a project and that it can help you to add a new features to the project. The meeting is dismissed and you are left alone to figure out how to add a new feature to the project. 
+
+You already understand the project structure and how to run the project locally, you are ready to add new features to the project. You go to the project backlog and find the user story assigned to you. The user story is about adding a new feature to the project that allows users to update a plane in the project. You start looking around in the project and notice that there is no code related to updating a plane.
+
+//TODO Randy merge these paragraphs, they come from two different sources
 
 ## Learning objectives
 
 - By using comments in the code editor, GitHub Copilot Completions can generate code for you that corresponds to what is described in the comment.
 
 - By describing a feature to GitHub Copilot Chat, it can generate code for you in all the necessary places.
+
+
+## Task 0: Aerial Surveillance
+
+// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
+
+a.k.a. gathering information.
+
+//TODO, refer back to the module and add the actual task with some hints and expert solution
+
 
 ## Task 1: Adding a new feature using GitHub Copilot Completions
 
@@ -260,3 +274,8 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 2. Add a new feature to the project that allows users to delete a plane.
 
 3. Any other feature you can think of that would be useful for the project.
+
+
+### Congratulations you've made it to the end! &#9992;
+
+#### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;

@@ -1,5 +1,7 @@
 # Challenge 1: Make sense of the project
 
+a.k.a. gathering information.
+
 You start looking around in the project and notice that you have no idea what the project is about, coming from a different technology background. You remember what the lead developer told you about GitHub Copilot and decide to ask GitHub Copilot to help you understand what the project is about.
 
 ## Learning objectives
@@ -212,3 +214,8 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
   //TODO Some More niche questions that require more exploration
   
 2. Any other questions you can think of that would be useful to understand the project better.
+
+
+### Congratulations you've made it to the end! &#9992;
+
+#### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
