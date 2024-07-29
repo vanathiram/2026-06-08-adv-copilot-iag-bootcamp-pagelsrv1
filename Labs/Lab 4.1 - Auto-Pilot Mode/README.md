@@ -2,12 +2,22 @@
 
 After finishing up the frontend changes locally on your machine, you are wondering how these changes will be deployed to the production website. When you ask your team members about this, they will tell you that they just build the frontend locally, created a zip file and uploaded it to the server, exactly like the deployment manual describes. You are not satisfied with this manual process, because it's prone to errors and takes at least 1 hour to complete everytime the team wants to deploy a new version of the application. You are confident that GitHub Copilot can help you automate this process.
 
-## Learning objectives
+## Learning objectivesAuto-Pilot Mode
 
 - Use GitHub Copilot to explain a goal of automatically building the frontend and backend projects
 - Use GitHub Copilot to explain rules for Github Actions
 
 //TODO: Better learning
+
+
+## Task 0: Aerial Surveillance
+
+// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
+
+a.k.a. gathering information.
+
+//TODO, refer back to the module and add the actual task with some hints and expert solution
+
 
 ## Task 1
 
@@ -15,6 +25,8 @@ Create a build and testing pipeline for the backend application, the build pipel
 - Install dependencies
 - Build the backend project
 - Run the tests
+
+//TODO Randy - Tasks and Solutions prompts like this task look very much alike and people might start seeing this as a pattern to complete all their tasks. Make it less look a like.
 
 <br/>
 

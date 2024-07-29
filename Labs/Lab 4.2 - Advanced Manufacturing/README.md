@@ -6,6 +6,16 @@ Now that we've created Github Actions workflows to build the application we've d
 
 - Use GitHub Copilot to act like a power user and generates scripts to achieve a functional goal
 
+
+## Task 0: Aerial Surveillance
+
+// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
+
+a.k.a. gathering information.
+
+//TODO, refer back to the module and add the actual task with some hints and expert solution
+
+
 ## Task 1
 
 Create a script that reads the total amount of airplanes that are currently in the airspace using GitHub Copilot

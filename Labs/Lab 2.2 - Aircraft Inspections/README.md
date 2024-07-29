@@ -8,6 +8,15 @@ Looking at the code coverage you noticed that the project is below 20%, which ca
 - Use GitHub Copilot to explore edge cases in the code
 - Use GitHub Copilot to generate missing tests for the project
 
+## Task 0: Aerial Surveillance
+
+// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
+
+a.k.a. gathering information.
+
+//TODO, refer back to the module and add the actual task with some hints and expert solution
+
+
 ## Task 1: Add missing test using GitHub Copilot Completions
 
 Add the missing test cases for the `GetById` method for `PlaneController` class using GitHub Copilot Completions

@@ -6,6 +6,15 @@ When you are testing the new feature and exploring other features in the project
 
 - Fix issues using GitHub Copilot Chat by explaining the issue and reproduction steps
 
+## Task 0: Aerial Surveillance
+
+// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
+
+a.k.a. gathering information.
+
+//TODO, refer back to the module and add the actual task with some hints and expert solution
+
+
 ## Task 1: Troubleshooting a bug
 
 You discovered a bug in the project where it returns the wrong flight by id.

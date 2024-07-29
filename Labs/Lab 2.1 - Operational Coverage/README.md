@@ -7,6 +7,15 @@ You had a rule in your previous project: all (new) code must be covered by at le
 
 //TODO Randy: Merge the two paragraphs above, they come from two different sources
 
+## Task 0: Aerial Surveillance
+
+// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
+
+a.k.a. gathering information.
+
+//TODO, refer back to the module and add the actual task with some hints and expert solution
+
+
 ## Learning objectives
 
 - Configuring a new feature inside an existing project following steps provided by GitHub Copilot

@@ -13,6 +13,11 @@ You already understand the project structure and how to run the project locally,
 - By describing a feature to GitHub Copilot Chat, it can generate code for you in all the necessary places.
 
 
+## Use GitHub Copilot
+
+//TODO Randy: Add Disclaimer for only using GitHub Copilot, becauase rthe workshop is about learning GitHub Copilot. For if people already know how to approach a problem by themselves
+
+
 ## Task 0: Aerial Surveillance
 
 // Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.

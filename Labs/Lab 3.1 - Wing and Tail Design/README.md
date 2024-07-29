@@ -18,11 +18,24 @@ The UX Designers have provided the following description of the elements that ne
 
 <img src="../Images/frontend-home-to-be.png" width="500">
 
+
+
 ## Learning objectives
 
 - Use GitHub Copilot to style the frontend of the project acting like a UX Designer
 
+## Task 0: Aerial Surveillance
+
+// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
+
+a.k.a. gathering information.
+
+//TODO, refer back to the module and add the actual task with some hints and expert solution
+
+
 ## Task 1: Change colors and contrast of the subtitle
+
+//TODO Randy: Add the problem statement here from enduser bootcamp accessibility
 
 Change colors and contrast of the subtitle using GitHub Copilot
 

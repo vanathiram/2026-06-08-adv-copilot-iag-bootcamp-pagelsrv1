@@ -1,14 +1,22 @@
-# Challenge 1: Make sense of the project
+# Lab 0.2: Make sense of the project
 
 a.k.a. gathering information.
 
 You start looking around in the project and notice that you have no idea what the project is about, coming from a different technology background. You remember what the lead developer told you about GitHub Copilot and decide to ask GitHub Copilot to help you understand what the project is about.
 
+//optional TODO Thijs: how to approach Copilot Tips. Start with How, instead of What.
+
 ## Learning objectives
+
+- A good way of approaching GitHub Copilot
 
 - Explore a project in the way you would do normally to get a good understanding how much effort this simple task usually takes.
 
 - Afterwards use GitHub Copilot to get the same information and compare the effort and time it took to get the same information.
+
+## //TODO Randy Disclaimer
+
+.. If people are completely new to the frameworks used in this project, they are not comfortable. Tell them that they can spend some extra time exploring. This challenge will provide guidance on how to learn about exploration. As a bonus people learn new frameworks and technologies.
 
 ## Task 1: Explore the project
 
