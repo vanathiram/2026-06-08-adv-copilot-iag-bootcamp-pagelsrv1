@@ -33,8 +33,6 @@ This workshop is your gateway to mastering the advanced features of GitHub Copil
 
 # Table of Contents
 
-# Table of Contents
-
 ## Challenge 0 - Boarding and Environment Setup
 
 ### Lab 0.0 - Boarding
@@ -43,60 +41,70 @@ This lab will guide you through the process of setting up your environment and g
 - Get started here ✈ [Lab 0.0 - Boarding](./Labs/Lab%200.0%20-%20Boarding/README.md)
 
 ### Lab 0.1 - Pre-Flight Checklist
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will guide you through a comprehensive checklist to ensure that all necessary preparations are complete before diving into the main workshop activities.
 
 - Get started here ✈ [Lab 0.1 - Pre-Flight Checklist](./Labs/Lab%200.1%20-%20Pre-Flight%20Checklist/README.md)
 
 ### Lab 0.2 - Aerial Surveillance
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will introduce you to the basics of aerial surveillance, including setting up the necessary tools and understanding the key concepts.
 
 - Get started here ✈ [Lab 0.2 - Aerial Surveillance](./Labs/Lab%200.2%20-%20Aerial%20Surveillance/README.md)
 
 ## Challenge 1 - Mastering Advanced Code Completion
 
 ### Lab 1.1 - Retrofit and Upgrade
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will focus on retrofitting and upgrading existing codebases to improve functionality and performance using advanced coding techniques.
 
 - Get started here ✈ [Lab 1.1 - Retrofit and Upgrade](./Labs/Lab%201.1%20-%20Retrofit%20and%20Upgrade/README.md)
 
 ### Lab 1.2 - Aviation Incident Analysis
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will cover the analysis of aviation incidents, teaching you how to use data analysis tools to investigate and understand incidents.
 
 - Get started here ✈ [Lab 1.2 - Aviation Incident Analysis](./Labs/Lab%201.2%20-%20Aviation%20Incident%20Analysis/README.md)
 
 ## Challenge 2 - Proficiency in Unit Testing and Code Refinement
 
 ### Lab 2.1 - Operational Coverage
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will delve into ensuring comprehensive operational coverage through unit testing and code refinement techniques.
 
 - Get started here ✈ [Lab 2.1 - Operational Coverage](./Labs/Lab%202.1%20-%20Operational%20Coverage/README.md)
 
 ### Lab 2.2 - Aircraft Inspections
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will guide you through the process of conducting thorough aircraft inspections, focusing on both manual and automated techniques.
 
 - Get started here ✈ [Lab 2.2 - Aircraft Inspections](./Labs/Lab%202.2%20-%20Aircraft%20Inspections/README.md)
 
 ## Challenge 3 - Front-End Development and API Integration
 
 ### Lab 3.1 - Wing and Tail Design
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will explore the principles of wing and tail design, including practical exercises to apply these concepts in a front-end development context.
 
 - Get started here ✈ [Lab 3.1 - Wing and Tail Design](./Labs/Lab%203.1%20-%20Wing%20and%20Tail%20Design/README.md)
 
 ### Lab 3.2 - In-Flight Entertainment
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will focus on developing and integrating in-flight entertainment systems, covering both front-end and API integration aspects.
 
 - Get started here ✈ [Lab 3.2 - In-Flight Entertainment](./Labs/Lab%203.2%20-%20In-Flight%20Entertainment/README.md)
 
 ## Challenge 4 - Streamlining Automation
 
 ### Lab 4.1 - Auto-Pilot Mode
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will teach you how to implement and refine auto-pilot features, emphasizing automation and control systems.
 
 - Get started here ✈ [Lab 4.1 - Auto-Pilot Mode](./Labs/Lab%204.1%20-%20Auto-Pilot%20Mode/README.md)
 
 ### Lab 4.2 - Flight Data Analysis
-This lab will //Todo for Randy
+// TODO for Randy - Check this!!!
+This lab will cover the analysis of flight data, teaching you how to use data analytics tools to gain insights and improve flight operations.
 
 - Get started here ✈ [Lab 4.2 - Flight Data Analysis](./Labs/Lab%204.2%20-%20Flight%20Data%20Analysis/README.md)
 
