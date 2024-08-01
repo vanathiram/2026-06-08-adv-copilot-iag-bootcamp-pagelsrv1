@@ -33,56 +33,73 @@ This workshop is your gateway to mastering the advanced features of GitHub Copil
 
 # Table of Contents
 
-## Challenge 0.0 - Boarding and Environment Setup
+# Table of Contents
 
-**Challenge.** Code from anywhere using a browser-based, fully-featured development environment.
+## Challenge 0 - Boarding and Environment Setup
 
-**Objective.** Select your VM configurations and customize it with your preferred Linux distribution.
+### Lab 0.0 - Boarding
+This lab will guide you through the process of setting up your environment and getting ready for the workshop.
 
-**Tools.** Leverage the full power of Visual Studio Code, including its extensions and debugging capabilities.
+- Get started here ✈ [Lab 0.0 - Boarding](./Labs/Lab%200.0%20-%20Boarding/README.md)
 
-- Get started here ✈ [Boarding and Environment Setup](./Challenges/0.0-Boarding.md)
+### Lab 0.1 - Pre-Flight Checklist
+This lab will //Todo for Randy
 
+- Get started here ✈ [Lab 0.1 - Pre-Flight Checklist](./Labs/Lab%200.1%20-%20Pre-Flight%20Checklist/README.md)
 
-### Challenge 1.0 - Mastering Advanced Code Completion
+### Lab 0.2 - Aerial Surveillance
+This lab will //Todo for Randy
 
-**Challenge**. Complete a set of partially written complex code structures.
+- Get started here ✈ [Lab 0.2 - Aerial Surveillance](./Labs/Lab%200.2%20-%20Aerial%20Surveillance/README.md)
 
-**Objective**. Utilize Copilot to auto-complete these structures and generate sophisticated unit tests.
+## Challenge 1 - Mastering Advanced Code Completion
 
-**Tools**. Code snippets with incomplete structures and functions.
+### Lab 1.1 - Retrofit and Upgrade
+This lab will //Todo for Randy
 
-- Get started here ✈ [Mastering Advanced Code Completion](./Challenges/1.0-Coding.md)
+- Get started here ✈ [Lab 1.1 - Retrofit and Upgrade](./Labs/Lab%201.1%20-%20Retrofit%20and%20Upgrade/README.md)
 
-### Challenge 2.0 - Proficiency in Unit Testing and Code Refinement
+### Lab 1.2 - Aviation Incident Analysis
+This lab will //Todo for Randy
 
-**Challenge**. Refine and optimize a given block of code to enhance functionality and performance.
+- Get started here ✈ [Lab 1.2 - Aviation Incident Analysis](./Labs/Lab%201.2%20-%20Aviation%20Incident%20Analysis/README.md)
 
-**Objective**. Employ Copilot to deepen unit test coverage and refine specific functionalities like case sensitivity and trimming in search algorithms.
+## Challenge 2 - Proficiency in Unit Testing and Code Refinement
 
-**Tools**. Sample code blocks requiring optimization and additional test cases.
+### Lab 2.1 - Operational Coverage
+This lab will //Todo for Randy
 
-- Get started here ✈ [Proficiency in Unit Testing and Code Refinement](./Challenges/2.0-Testing.md)
+- Get started here ✈ [Lab 2.1 - Operational Coverage](./Labs/Lab%202.1%20-%20Operational%20Coverage/README.md)
 
-### Challenge 3.0 - Front-End Development and API Integration
+### Lab 2.2 - Aircraft Inspections
+This lab will //Todo for Randy
 
-**Challenge**. Set up and integrate API with a front-end application, focusing on usability and accessibility improvements.
+- Get started here ✈ [Lab 2.2 - Aircraft Inspections](./Labs/Lab%202.2%20-%20Aircraft%20Inspections/README.md)
 
-**Objective**. Adjust and implement UI components using Copilot, enhancing the integration process.
+## Challenge 3 - Front-End Development and API Integration
 
-**Tools**. Basic front-end templates and API specs for integration.
+### Lab 3.1 - Wing and Tail Design
+This lab will //Todo for Randy
 
-- Get started here ✈ [Front-End Development and API Integration](./Challenges/3.0-Frontend.md)
+- Get started here ✈ [Lab 3.1 - Wing and Tail Design](./Labs/Lab%203.1%20-%20Wing%20and%20Tail%20Design/README.md)
 
-### Challenge 4.0 - Streamlining Automation
+### Lab 3.2 - In-Flight Entertainment
+This lab will //Todo for Randy
 
-**Challenge**. Create CI/CD Pipelines to set deployment criteria, ensuring tests pass, builds succeed, and versions are tagged. Utilize GitHub and GitHub Pages.
+- Get started here ✈ [Lab 3.2 - In-Flight Entertainment](./Labs/Lab%203.2%20-%20In-Flight%20Entertainment/README.md)
 
-**Objective**. Create Advanced Scripting to process data from a public API and save it in a specified format.
+## Challenge 4 - Streamlining Automation
 
-**Tools**. CI/CD Pipeline templates and API data processing scripts.
+### Lab 4.1 - Auto-Pilot Mode
+This lab will //Todo for Randy
 
-- Get started here ✈ [Streamlining Automation](./Challenges/4.0-Automation.md)
+- Get started here ✈ [Lab 4.1 - Auto-Pilot Mode](./Labs/Lab%204.1%20-%20Auto-Pilot%20Mode/README.md)
+
+### Lab 4.2 - Flight Data Analysis
+This lab will //Todo for Randy
+
+- Get started here ✈ [Lab 4.2 - Flight Data Analysis](./Labs/Lab%204.2%20-%20Flight%20Data%20Analysis/README.md)
+
 
 ## License
 
