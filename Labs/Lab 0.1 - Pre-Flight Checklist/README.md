@@ -18,9 +18,10 @@ You can then use this codespace to work on the exercises in these workshops. ðŸ”
 
 ## Task 1: What is a codespace?
 
-GitHub Codespaces is a feature that allows you to code directly in the browser. It is a cloud-hosted development environment that you can access from anywhere. It is a fully featured development environment that can be used to develop, build, and debug your applications. It is based on Visual Studio Code, so you get all the features of Visual Studio Code, including extensions, IntelliSense, and debugging.
+GitHub Codespaces is a feature that allows you to code directly in the browser. It provides a cloud-hosted development environment that you can access from anywhere, offering a fully featured setup to develop, build, and debug your applications. Since it is based on Visual Studio Code, you get all the powerful features of VS Code, including extensions, IntelliSense, and debugging.
 
-- GitHub hosts each Codespace in a Docker container on a virtual machine, with options ranging from 2 to 32 cores, 8 to 64 GB RAM, and 32 to 128 GB storage. Codespaces default to an Ubuntu Linux image with common languages and tools, but you can customize this with any Linux distribution to meet your specific needs.
+- Each Codespace is hosted in a Docker container on a virtual machine, with options ranging from 2 to 32 cores, 8 to 64 GB RAM, and 32 to 128 GB storage. By default, Codespaces use an Ubuntu Linux image with common languages and tools, but you can customize it with any Linux distribution to meet your specific needs.
+
 
 ## Task 2: ðŸ’» Create a codespace in your repository
 
@@ -45,6 +46,9 @@ Your Codespace is being created. After a few minutes, you will be able to see yo
 <img src="../Images/screenshot-chatIcon.png" width="300">
 
 - Type `Hello` and press `Enter` to interact with Copilot.
+
+## Goal
+By the end of this lab, you will be familiar with GitHub Codespaces and GitHub Copilot.
 
 ## Hints
 

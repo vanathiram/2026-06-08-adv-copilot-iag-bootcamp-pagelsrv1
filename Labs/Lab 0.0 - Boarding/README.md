@@ -10,4 +10,39 @@ To help speed up this process, we'll use GitHub Copilot. This AI tool will assis
 
 ## Challenges Overview
 
-//TODO: TODO
+### Lab 1.1 - Retrofit and Upgrade
+- **Challenge: Adding new features to the project**
+  - Implement new features using GitHub Copilot.
+
+### Lab 1.2 - Aviation Incident Analysis
+- **Challenge: Troubleshooting a bug**
+  - Fix a bug where the project returns the wrong flight by id using GitHub Copilot Chat.
+
+### Lab 2.1 - Operational Coverage
+- **Challenge: Reporting on Test Coverage**
+  - Generate reports on test coverage using GitHub Copilot.
+
+### Lab 2.2 - Aircraft Inspections
+- **Challenge: Writing Unit Tests with GitHub Copilot**
+  - Write unit tests for the project using GitHub Copilot.
+
+### Lab 3.1 - Wing and Tail Design
+- **Challenge: Designing new components**
+  - Design new components for the project using GitHub Copilot.
+
+### Lab 3.2 - In-Flight Entertainment
+- **Challenge 2: Creating new interactive components**
+  - Create an interactive button component with different states using GitHub Copilot.
+
+### Lab 4.1 - Auto-Pilot Mode
+- **Challenge: Creating a build pipeline**
+  - Create a build pipeline for the frontend application using GitHub Copilot.
+
+### Lab 4.2 - Flight Data Analysis
+- **Challenge: Analyzing flight data**
+  - Analyze flight data using GitHub Copilot.
+
+### Expected Learnings
+- Developing in unfamiliar frameworks
+- Using Copilot for exploration, testing, and brainstorming
+- Applying Copilot to various coding tasks like backend, frontend, testing, and pipelines
