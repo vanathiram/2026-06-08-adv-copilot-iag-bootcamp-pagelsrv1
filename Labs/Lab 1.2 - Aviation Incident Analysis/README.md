@@ -1,6 +1,6 @@
 # Lab 1.2 - Aviation Incident Analysis: Troubleshooting a bug
 
-When you are testing the new feature and exploring other features in the project, you discovered a bug. You reach out to your team members, but they are all finishing up their days and are not available to help you. You noticed that there is a bug in the same file where you added the new feature:
+When you are testing the new feature and exploring other features in the project, you discovered a bug. You reach out to your team members, but they are all finishing up their days and are not available to help you. You noticed that there is a bug in the same file where you added the new feature. You decided to use GitHub Copilot Chat to help you fix the bug.
 
 ## Learning objectives
 
@@ -8,9 +8,7 @@ When you are testing the new feature and exploring other features in the project
 
 ## Task 0: Aerial Surveillance
 
-// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
-
-a.k.a. gathering information.
+This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
 
 //TODO, refer back to the module and add the actual task with some hints and expert solution
 

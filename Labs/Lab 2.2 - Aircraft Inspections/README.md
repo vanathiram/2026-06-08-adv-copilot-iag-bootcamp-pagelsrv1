@@ -10,7 +10,7 @@ Looking at the code coverage you noticed that the project is below 20%, which ca
 
 ## Task 0: Aerial Surveillance
 
-// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
+This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
 
 a.k.a. gathering information.
 

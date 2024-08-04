@@ -25,6 +25,7 @@ This workshop is your gateway to mastering the advanced features of GitHub Copil
 - The prerequisites steps must be completed, see [Labs Prerequisites](./Challenges/0.0-Boarding.md)
 
 ## Arrival: Introductions
+Welcome to the Workshop! We're excited to have you here. This session will cover the following:
 
 - Introduction to Bootcamp.
 - Introductions from speakers.
@@ -58,35 +59,30 @@ This lab will focus on leveraging comments in the code editor and feature descri
 - Get started here ✈ [Lab 1.1 - Retrofit and Upgrade](./Labs/Lab%201.1%20-%20Retrofit%20and%20Upgrade/README.md)
 
 ### Lab 1.2 - Aviation Incident Analysis
-// TODO for Randy - Check this!!!
-This lab will cover the analysis of aviation incidents, teaching you how to use data analysis tools to investigate and understand incidents.
+This lab will cover the analysis of aviation incidents, teaching you how to use data analysis tools to investigate and understand incidents, then fix the bug.
 
 - Get started here ✈ [Lab 1.2 - Aviation Incident Analysis](./Labs/Lab%201.2%20-%20Aviation%20Incident%20Analysis/README.md)
 
 ## Challenge 2 - Proficiency in Unit Testing and Code Refinement
 
 ### Lab 2.1 - Operational Coverage
-// TODO for Randy - Check this!!!
 This lab will delve into ensuring comprehensive operational coverage through unit testing and code refinement techniques.
 
 - Get started here ✈ [Lab 2.1 - Operational Coverage](./Labs/Lab%202.1%20-%20Operational%20Coverage/README.md)
 
 ### Lab 2.2 - Aircraft Inspections
-// TODO for Randy - Check this!!!
-This lab will guide you through the process of conducting thorough aircraft inspections, focusing on both manual and automated techniques.
+This lab will guide you through the process of improving code coverage in your project, focusing on both manual and automated techniques. You will learn how to increase code coverage, write tests to enhance it, and utilize GitHub Copilot to assist in writing and setting up tests.
 
 - Get started here ✈ [Lab 2.2 - Aircraft Inspections](./Labs/Lab%202.2%20-%20Aircraft%20Inspections/README.md)
 
 ## Challenge 3 - Front-End Development and API Integration
 
 ### Lab 3.1 - Wing and Tail Design
-// TODO for Randy - Check this!!!
 This lab will explore the principles of wing and tail design, including practical exercises to apply these concepts in a front-end development context.
 
 - Get started here ✈ [Lab 3.1 - Wing and Tail Design](./Labs/Lab%203.1%20-%20Wing%20and%20Tail%20Design/README.md)
 
 ### Lab 3.2 - In-Flight Entertainment
-// TODO for Randy - Check this!!!
 This lab will focus on developing and integrating in-flight entertainment systems, covering both front-end and API integration aspects.
 
 - Get started here ✈ [Lab 3.2 - In-Flight Entertainment](./Labs/Lab%203.2%20-%20In-Flight%20Entertainment/README.md)
@@ -94,14 +90,12 @@ This lab will focus on developing and integrating in-flight entertainment system
 ## Challenge 4 - Streamlining Automation
 
 ### Lab 4.1 - Auto-Pilot Mode
-// TODO for Randy - Check this!!!
-This lab will teach you how to implement and refine auto-pilot features, emphasizing automation and control systems.
+This lab will teach you how to implement and refine auto-pilot features, emphasizing automation and control systems,while buidling workflow pipelines.
 
 - Get started here ✈ [Lab 4.1 - Auto-Pilot Mode](./Labs/Lab%204.1%20-%20Auto-Pilot%20Mode/README.md)
 
 ### Lab 4.2 - Flight Data Analysis
-// TODO for Randy - Check this!!!
-This lab will cover the analysis of flight data, teaching you how to use data analytics tools to gain insights and improve flight operations.
+This lab will cover the analysis of flight data, teaching you how to use PowerShell and data analytics tools to gain insights and enhance flight operations.
 
 - Get started here ✈ [Lab 4.2 - Flight Data Analysis](./Labs/Lab%204.2%20-%20Flight%20Data%20Analysis/README.md)
 

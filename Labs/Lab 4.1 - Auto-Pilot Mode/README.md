@@ -4,29 +4,23 @@ After finishing up the frontend changes locally on your machine, you are wonderi
 
 ## Learning objectivesAuto-Pilot Mode
 
-- Use GitHub Copilot to explain a goal of automatically building the frontend and backend projects
-- Use GitHub Copilot to explain rules for Github Actions
-
-//TODO: Better learning
+- Use GitHub Copilot to explain the goal of automatically building the frontend and backend projects.
+- Use GitHub Copilot to explain rules for GitHub Actions.
+- Use GitHub Copilot to create a GitHub Actions workflow for automating the build process.
+- Understand how to integrate automated tests into the GitHub Actions workflow to ensure code quality before deployment.
+- Learn how to set up continuous deployment to automatically deploy successful builds to the production server.
 
 
 ## Task 0: Aerial Surveillance
 
-// Disclaimer .. If you are new to coding or the technology stack, you can start by exploring the project and understanding the structure and components of the project. by following this Task. If else, you can skip this task and move to the next task.
-
-a.k.a. gathering information.
+This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
 
 //TODO, refer back to the module and add the actual task with some hints and expert solution
 
 
 ## Task 1
+Create a build and testing pipeline for the backend application that installs dependencies, builds the backend project, and runs the tests. Consider how to integrate automated tests into the GitHub Actions workflow to ensure code quality before deployment and explore setting up continuous deployment to automatically deploy successful builds to the production server.
 
-Create a build and testing pipeline for the backend application, the build pipeline should do the following:
-- Install dependencies
-- Build the backend project
-- Run the tests
-
-//TODO Randy - Tasks and Solutions prompts like this task look very much alike and people might start seeing this as a pattern to complete all their tasks. Make it less look a like.
 
 <br/>
 
@@ -117,7 +111,8 @@ Below you can find an expert solution to the task at hand.
         run: dotnet test --no-build wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj
   ```
 
-//TODO add note that GitHub Copilot managed to create this pipeline by reading the README.md file of the backend project, to analyse it's a .NET 8.0 project and the information about building and testing the project. 
+> [!NOTE]
+> GitHub Copilot managed to create this pipeline by reading the README.md file of the backend project, to analyse it's a .NET 8.0 project and the information about building and testing the project.
 
 - Create a new file `.github/workflows/backend-pipeline.yaml` with the suggested YAML file in the root of your repository.
 
