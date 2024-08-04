@@ -1,4 +1,4 @@
-# Lab 0.2: Aerial Surveillance: Make sense of the project
+# Lab 0.2 - Aerial Surveillance: Make sense of the project
 
 a.k.a. gathering information.
 

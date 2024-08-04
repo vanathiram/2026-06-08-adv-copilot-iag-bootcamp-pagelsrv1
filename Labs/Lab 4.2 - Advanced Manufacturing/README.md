@@ -1,4 +1,4 @@
-# Challenge 2: Building a Proof of Concept through Automation
+# Challenge 2 - Advanced Manufacturing: Building a Proof of Concept through Automation
 
 Now that we've created Github Actions workflows to build the application we've decided to extend the application by creating a Power User script that reads a public API. The script should read the API, do some transformation, calculation and save the data to a file in a specific format.
 

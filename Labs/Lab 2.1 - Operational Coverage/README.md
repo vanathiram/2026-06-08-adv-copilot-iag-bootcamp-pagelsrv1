@@ -1,5 +1,4 @@
-# Lab 2.1: Operational Coverage: Reporting on Test Coverage
-//TODO Randy - Apply the title format above to all the other Labs
+# Lab 2.1 - Operational Coverage: Reporting on Test Coverage
 
 In your previous project you spend a lot of your time writing tests. You notice that the backend project you are working has very limited test coverage. When you tell the lead developer about the importance of (unit) testing, he tells you that the business is not very interested in testing and that they are more interested in delivering features, fast. Without tests you feel uncomfortable to make changes to the project and you are afraid that you might break something in production and get blamed for it. You decide to take the initiative and start writing tests. Luckily, the team has already set up a testing framework and you can start writing tests right away.
 

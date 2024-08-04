@@ -1,4 +1,4 @@
-# Lab 1.1: Retrofit and Upgrade: Adding new features to the project
+# Lab 1.1 - Retrofit and Upgrade: Adding new features to the project
 
 You have joined the Wright Brothers team as a new member and are excited to contribute your expertise. In your first meeting, you discover that the team uses a different technology stack than you're accustomed to, and you are surprised to be immediately assigned a task to add a new feature. All team members are busy with their own tasks and important meetings. The lead developer mentions that they recently started using GitHub Copilot, which has been a game-changer for the team, helping them understand the project and add new features. The meeting ends, leaving you to figure out how to add the new feature on your own.
 
