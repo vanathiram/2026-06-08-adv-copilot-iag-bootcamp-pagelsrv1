@@ -41,22 +41,19 @@ This lab will guide you through the process of setting up your environment and g
 - Get started here ✈ [Lab 0.0 - Boarding](./Labs/Lab%200.0%20-%20Boarding/README.md)
 
 ### Lab 0.1 - Pre-Flight Checklist
-// TODO for Randy - Check this!!!
 This lab will guide you through a comprehensive checklist to ensure that all necessary preparations are complete before diving into the main workshop activities.
 
 - Get started here ✈ [Lab 0.1 - Pre-Flight Checklist](./Labs/Lab%200.1%20-%20Pre-Flight%20Checklist/README.md)
 
 ### Lab 0.2 - Aerial Surveillance
-// TODO for Randy - Check this!!!
-This lab will introduce you to the basics of aerial surveillance, including setting up the necessary tools and understanding the key concepts.
+This lab will introduce you to the basics of aerial surveillance, including setting up the necessary tools and understanding what the project is about.
 
 - Get started here ✈ [Lab 0.2 - Aerial Surveillance](./Labs/Lab%200.2%20-%20Aerial%20Surveillance/README.md)
 
 ## Challenge 1 - Mastering Advanced Code Completion
 
 ### Lab 1.1 - Retrofit and Upgrade
-// TODO for Randy - Check this!!!
-This lab will focus on retrofitting and upgrading existing codebases to improve functionality and performance using advanced coding techniques.
+This lab will focus on leveraging comments in the code editor and feature descriptions in GitHub Copilot Chat, you can utilize GitHub Copilot to generate the corresponding code automatically.
 
 - Get started here ✈ [Lab 1.1 - Retrofit and Upgrade](./Labs/Lab%201.1%20-%20Retrofit%20and%20Upgrade/README.md)
 

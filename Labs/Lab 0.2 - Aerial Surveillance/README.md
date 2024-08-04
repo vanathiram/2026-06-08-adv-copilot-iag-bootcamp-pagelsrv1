@@ -14,9 +14,10 @@ You start looking around in the project and notice that you have no idea what th
 
 - Afterwards use GitHub Copilot to get the same information and compare the effort and time it took to get the same information.
 
-## //TODO Randy Disclaimer
+## Disclaimer
 
-.. If people are completely new to the frameworks used in this project, they are not comfortable. Tell them that they can spend some extra time exploring. This challenge will provide guidance on how to learn about exploration. As a bonus people learn new frameworks and technologies.
+> [!WARNING]
+> For those who are new to the frameworks used in this project, it's perfectly normal to feel a bit out of your comfort zone. Take the time to explore and familiarize yourself with these technologies. This challenge is designed to guide you through the learning process. As a bonus, you'll gain valuable knowledge and skills in new frameworks and technologies. Happy learning!
 
 ## Task 1: Explore the project
 
@@ -213,7 +214,8 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 ## Optional - Bonus Tasks
 
-//TODO: Disclaimer/Caution: There will be no guardrails and solutions provided
+> [!CAUTION]
+> Please be aware that this challenge does not include guardrails or provided solutions. You are encouraged to navigate and solve the tasks independently, which will help enhance your problem-solving skills and deepen your understanding of the frameworks and technologies involved.
 
 For if you have time left and full of curiosity, you can try these bonus tasks:
 

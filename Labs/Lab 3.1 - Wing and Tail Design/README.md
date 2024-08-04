@@ -331,7 +331,8 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 ## Optional - Bonus Tasks
 
-//TODO: Disclaimer/Caution: There will be no guardrails and solutions provided
+> [!CAUTION]
+> Please be aware that this challenge does not include guardrails or provided solutions. You are encouraged to navigate and solve the tasks independently, which will help enhance your problem-solving skills and deepen your understanding of the frameworks and technologies involved.
 
 For if you have time left and full of curiosity, you can try these bonus tasks:
 
