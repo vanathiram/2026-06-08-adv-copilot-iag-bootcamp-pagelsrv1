@@ -1,4 +1,4 @@
-# Challenge 1: Local Development Environment
+# Challenge 1: Pre-Flight Checklist: Local Development Environment
 
 It's your first day on the Wright Brothers team. The lead developer has sent you a link to the Wright Brothers project repository along with instructions to run the project locally using GitHub Codespace.
 

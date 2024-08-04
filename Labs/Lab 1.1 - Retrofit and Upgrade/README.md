@@ -1,4 +1,4 @@
-# Lab 1.1: Adding new features to the project
+# Lab 1.1: Retrofit and Upgrade: Adding new features to the project
 
 You have joined the Wright Brothers team as a new member and are excited to contribute your expertise. In your first meeting, you discover that the team uses a different technology stack than you're accustomed to, and you are surprised to be immediately assigned a task to add a new feature. All team members are busy with their own tasks and important meetings. The lead developer mentions that they recently started using GitHub Copilot, which has been a game-changer for the team, helping them understand the project and add new features. The meeting ends, leaving you to figure out how to add the new feature on your own.
 
@@ -29,14 +29,15 @@ Add a new feature to the project that queries planes by year.
 
 The feature is described in a user story below:
 
-//TODO: Having a user story here is confusing.
+~~//TODO: Having a user story here is confusing.~~
 
-```
-As a user
-I want to be able to query planes by year so that I can see all planes from a specific year.
+```markdown
+**As a user**, **I want** to query planes by year, **so that** I can see a list of all planes from a specific year.
 
-Acceptance criteria:
-- The user should be able to query planes by year
+Acceptance Criteria:
+- The user can input a specific year to query planes.
+- The system returns a list of planes from the specified year.
+- If no planes are found for the specified year, the system should inform the user appropriately.
 ```
 
 > [!IMPORTANT]
@@ -158,16 +159,22 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 ## Task 2: Updating a plane using GitHub Copilot Chat
 
-Add a new feature to the project that allows for updating a plane. The feature is described in a user story below:
+Add a new feature to the project that allows for updating a plane.
 
-```
-As a user
-I want to be able to update a plane in the project so that I can keep the information up to date.
+The feature is described in a user story below:
 
-Acceptance criteria:
-- The user should be only able to update the plane's name, description, range, image
-- A date and time of the last update should be added to the plane
-```
+
+**As a user**,
+**I want** to be able to update a plane in the project,
+**so that** I can keep the information up to date.
+
+Acceptance Criteria
+
+- The user can update the plane's name, description, range, and image.
+- The date and time of the last update should be recorded and displayed for the plane.
+- The system should validate the inputs to ensure data integrity before updating the plane information.
+- The user should receive a confirmation message upon successful update.
+
 
 > [!IMPORTANT]
 > You must use GitHub Copilot Chat to ask for help on how to implement the feature.

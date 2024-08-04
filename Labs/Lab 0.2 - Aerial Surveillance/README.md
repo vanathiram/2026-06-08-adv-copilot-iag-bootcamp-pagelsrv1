@@ -1,4 +1,4 @@
-# Lab 0.2: Make sense of the project
+# Lab 0.2: Aerial Surveillance: Make sense of the project
 
 a.k.a. gathering information.
 
@@ -219,12 +219,14 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 For if you have time left and full of curiosity, you can try these bonus tasks:
 
-1. Find the answer to the following questions using GitHub Copilot:
-	What are the main features of the project?
-  //TODO Some More niche questions that require more exploration
+1. Use GitHub Copilot to find the answers to the following questions.
+- What are the main features of the project?
+- What are the key dependencies and libraries used in the project?
+- How does the current deployment process work?
   
 2. Any other questions you can think of that would be useful to understand the project better.
-
+- What are the potential performance bottlenecks in the project?
+- Are there any known security vulnerabilities or concerns within the project codebase?
 
 ### Congratulations you've made it to the end! &#9992;
 
