@@ -32,8 +32,6 @@ This workshop is focused on learning how to use GitHub Copilot. If you are new t
 
 ## Task 1: Change colors and contrast of the subtitle
 
-~~//TODO Randy: Add the problem statement here from enduser bootcamp accessibility~~
-
 Explore frontend technologies while enhancing usability and accessibility.
 
 Change colors and contrast of the subtitle using GitHub Copilot
