@@ -1,4 +1,4 @@
-# Challenge 1 - Wing and Tail Design: Implementing the new style
+# Lab 3.1 - Wing and Tail Design: Implementing the new style
 
 During the weekly multi-disciplinary meeting of the Wright Bros team, the UX Designers have presented a new design for the application. This new design is essential for the project as it will improve the user experience of the application. Together with everyone in the meeting, you discussed that implementing the new design is the first priority for the project. You have become confident in your ability to work with the backend of the project, especially with GitHub Copilot as your co-pilot. You have little experience with frontend development from your previous projects, but you are eager to learn and improve your skills. After experiencing the power of GitHub Copilot, you are confident that it can help you with the frontend as well.
 
@@ -19,7 +19,6 @@ The UX Designers have provided the following description of the elements that ne
 <img src="../Images/frontend-home-to-be.png" width="500">
 
 
-
 ## Learning objectives
 
 - Use GitHub Copilot to style the frontend of the project acting like a UX Designer
@@ -33,9 +32,15 @@ This workshop is focused on learning how to use GitHub Copilot. If you are new t
 
 ## Task 1: Change colors and contrast of the subtitle
 
-//TODO Randy: Add the problem statement here from enduser bootcamp accessibility
+~~//TODO Randy: Add the problem statement here from enduser bootcamp accessibility~~
+
+Explore frontend technologies while enhancing usability and accessibility.
 
 Change colors and contrast of the subtitle using GitHub Copilot
+
+  > [!IMPORTANT]
+  > Web Content Accessibility Guidelines
+  The Web Content Accessibility Guidelines (WCAG) are international standards designed to make web content accessible to people with disabilities. Despite their importance, many websites fail to meet these guidelines, leading to significant accessibility barriers. WCAG is built on four principles summarized as POUR: Perceivable, Operable, Understandable, and Robust. These principles ensure that content is perceivable with text alternatives and sufficient contrast, operable through keyboard accessibility and seizure-safe content, understandable with readable text and predictable navigation, and robust to be compatible with various user agents, including assistive technologies.
 
 //TODO: Add image of the subtitle zoomed in
 

@@ -1,4 +1,4 @@
-# Challenge 2 - In-Flight Entertainment: Creating new interactive components
+# Lab 3.2 - In-Flight Entertainment: Creating new interactive components
 
 Besides the style changes, there is also a feature proposed for adding new planes to the application. The UX Designers have provided multiple images of different states of the button to be used for adding new planes to the application. The images show the default, active, hover, and disabled state of the button. When clicking the button, a pop-up should appear with a form to add a new plane.
 

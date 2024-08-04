@@ -1,4 +1,4 @@
-# Module 0 - Boarding: Welcome Aboard!
+# Lab 0.0 - Boarding: Welcome Aboard!
 
 Welcome to the Copilot Advanced Workshop, where we embark on an exciting journey in the world of coding, guided by GitHub Copilot, our trusty navigator much like an airplane's copilot. Imagine yourself as a pilot, akin to the pioneering Wright Brothers, stepping into the cockpit of modern software development. GitHub Copilot, your co-pilot, is there to assist you in navigating the vast and often turbulent skies of coding challenges.
 
