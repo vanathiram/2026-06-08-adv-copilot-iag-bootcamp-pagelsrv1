@@ -25,10 +25,58 @@ The UX Designers have provided the following description of the elements that ne
 
 ## Task 0: Aerial Surveillance
 
-This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
+In this Lab 3.1, you will use GitHub Copilot to style the frontend of the project. GitHub Copilot act like a UX Designer. You will explore frontend technologies while enhancing usability and accessibility. You will use GitHub Copilot to change colors and contrast.
 
-//TODO, refer back to the module and add the actual task with some hints and expert solution
+Your task is to gather intelligence using GitHub Copilot on the frontend project structure and technology used in the project and how to run the frontend application. Also ask what GitHub Copilot knows about web accessibility and design principles.
 
+<br/>
+---
+<br/>
+
+**Surveillance Intelligence Gathering**
+
+Below you can find example questions that you can ask GitHub Copilot to help you get insights on the frontend related topics:
+
+<details>
+  <summary>Click to open Surveillance Intelligence 1</summary>
+
+- Open GitHub Copilot Chat and ask for insights on the frontend project structure and technology used in the project
+
+```
+@workspace What is the frontend project structure and technology used in the project?
+```
+
+- Ask Follow-up questions about every individual technology to learn more about it
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 2</summary>
+
+- Open GitHub Copilot Chat and ask for insights on how to run the frontend application
+
+```
+@workspace How to run the frontend application?
+```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 3</summary>
+
+- Open GitHub Copilot Chat and ask for insights on web accessibility and design principles
+
+```
+@workspace What do you know about web accessibility and design principles?
+```
+
+</details>
+
+<br/>
 
 ## Task 1: Change colors and contrast of the subtitle
 
