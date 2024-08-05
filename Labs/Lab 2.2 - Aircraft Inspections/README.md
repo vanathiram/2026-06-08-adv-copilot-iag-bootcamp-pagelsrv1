@@ -10,12 +10,72 @@ Looking at the code coverage you noticed that the project is below 20%, which ca
 
 ## Task 0: Aerial Surveillance
 
-This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
+In this Lab 2.1, you will use GitHub Copilot to help you write unit tests for the project. GitHub Copilot can help with understanding the concept of unit tests and how to write them in .NET.
 
-a.k.a. gathering information.
+Your task is to gather intelligence on unit testing concepts and how to write unit tests in .NET using GitHub Copilot.
 
-//TODO, refer back to the module and add the actual task with some hints and expert solution
+<br/>
 
+---
+
+<br/>
+
+**Surveillance Intelligence Gathering**
+
+Below you can find example questions that you can ask GitHub Copilot to help you get insights on unit testing concepts and how to write unit tests in .NET:
+
+<details>
+  <summary>Click to open Surveillance Intelligence 1</summary>
+
+- Open GitHub Copilot Chat and ask for insights on unit testing concepts and how to write unit tests in .NET
+
+```
+What are unit tests and how can I write them in .NET?
+```
+
+</details>
+
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 2</summary>
+
+- Open GitHub Copilot Chat and ask what technology is used to write unit tests in the current backend project
+
+```
+@workspace What technology is used to write unit tests in the current backend project?
+```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 3</summary>
+
+- Open GitHub Copilot Chat and ask how to implement a unit test in the current backend project
+
+```
+@workspace how can I add a unit test in the current backend project?
+```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 4</summary>
+
+- Open GitHub Copilot Chat and ask how to run the unit tests in the current backend project
+
+```
+@workspace how can I run the unit tests in the current backend project?
+```
+
+</details>
+
+<br/>
 
 ## Task 1: Add missing test using GitHub Copilot Completions
 
