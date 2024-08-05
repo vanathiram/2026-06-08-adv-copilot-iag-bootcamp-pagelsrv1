@@ -40,7 +40,7 @@ Change colors and contrast of the subtitle using GitHub Copilot
   > Web Content Accessibility Guidelines
   The Web Content Accessibility Guidelines (WCAG) are international standards designed to make web content accessible to people with disabilities. Despite their importance, many websites fail to meet these guidelines, leading to significant accessibility barriers. WCAG is built on four principles summarized as POUR: Perceivable, Operable, Understandable, and Robust. These principles ensure that content is perceivable with text alternatives and sufficient contrast, operable through keyboard accessibility and seizure-safe content, understandable with readable text and predictable navigation, and robust to be compatible with various user agents, including assistive technologies.
 
-//TODO: Add image of the subtitle zoomed in
+//TODO: Screeenshot of the subtitle zoomed in
 
 <br/>
 
@@ -131,7 +131,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 Center the title and subtitle of the banner that is displayed on the homepage of the application.
 
-//TODO: Add image of the subtitle
+//TODO: Screeenshot of the subtitle
 
 <br/>
 

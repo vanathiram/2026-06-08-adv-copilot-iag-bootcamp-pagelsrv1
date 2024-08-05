@@ -167,7 +167,7 @@ Create a build pipeline for the frontend application using GitHub Copilot. The b
 Below you can find hints that can help you to solve the task at hand.
 
 
-//TODO Hints can be better
+//TODO Hints can be better?
 
 <details>
   <summary>Click to open Hint 1</summary>

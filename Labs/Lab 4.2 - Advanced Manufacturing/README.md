@@ -91,7 +91,7 @@ Below you can find an expert solution to the task at hand.
       print("Failed to fetch data from the API")
   ```
 
-- I am not Python developer, so I will ask GitHub Copilot to generate a PowerShell script instead.
+- I am not a Python developer, so I will ask GitHub Copilot to generate a PowerShell script instead.
 
 - Ask GitHub Copilot a follow-up question to generate a PowerShell script:
 
