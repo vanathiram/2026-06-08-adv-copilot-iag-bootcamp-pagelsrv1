@@ -6,12 +6,13 @@ When you are testing the new feature and exploring other features in the project
 
 - Fix issues using GitHub Copilot Chat by explaining the issue and reproduction steps
 
-## Task 0: Aerial Surveillance
 
-This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
+## Task 0: Aerial Surveillance ✈ Explore the project
 
-//TODO, refer back to the module and add the actual task with some hints and expert solution
+In this Lab 1.2, you will use GitHub Copilot Chat to help you fix a bug in the backend project. This Lab does not require Aerial Surveillance. The 
+previous Lab 1.1 should have provided you with the necessary information to understand the project and fix the bug.
 
+<br/>
 
 ## Task 1: Troubleshooting a bug
 
@@ -87,7 +88,8 @@ Below you can find hints that can help you to solve the task at hand.
           return Ok(flight);
       }
       ```
-  //TODO: run the project and test if the bug is fixed description
+
+  //TODO Randy: run the project and test if the bug is fixed description
 
 </details>
 

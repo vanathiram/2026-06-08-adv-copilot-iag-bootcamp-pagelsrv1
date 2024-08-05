@@ -6,18 +6,61 @@ You had a rule in your previous project: all (new) code must be covered by at le
 
 //TODO Randy: Merge the two paragraphs above, they come from two different sources
 
-## Task 0: Aerial Surveillance
-
-This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
-
-//TODO, refer back to the module and add the actual task with some hints and expert solution
-
-
 ## Learning objectives
 
 - Configuring a new feature inside an existing project following steps provided by GitHub Copilot
 
 - Use GitHub Copilot to help with no coding tasks
+
+## Task 0: Aerial Surveillance ✈ Explore the project
+
+In this Lab 2.1, you will use GitHub Copilot to Report on Test Coverage in the backend project. GitHub Copilot can help with understanding the concept of test coverage and why it is important. Also you can learn about tools and libraries that can be used to generate test coverage reports and display them in the browser.
+
+<br/>
+
+---
+
+<br/>
+
+**Surveillance Intelligence Gathering**
+
+Below you can find example questions that you can ask GitHub Copilot to help you understand the backend project.
+
+<details>
+  <summary>Click to open Surveillance Intelligence 1</summary>
+
+- Open GitHub Copilot Chat and ask for insights on test coverage concepts and why it is important
+
+```
+What is test coverage and why is it important?
+```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 2</summary>
+
+- Open GitHub Copilot Chat and ask for insights on tools and libraries that can be used to generate test coverage reports for a .NET project
+
+```
+What tools or libraries can I use to generate test coverage reports for a .NET project?
+```
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+Now you know the importance of test coverage and how to generate test coverage reports for a .NET project. Let's move on to the next task.
+
+<br/>
+
+
 
 ## Task 1: Gather coverage reporting for the backend project
 
