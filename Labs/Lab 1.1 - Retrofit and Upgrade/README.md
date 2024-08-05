@@ -16,11 +16,14 @@ You start by writing a simple comment in the code editor describing the function
 
 This workshop is dedicated to learning GitHub Copilot. If you already know how to approach the problem independently, please still use GitHub Copilot completions and chat to solve the tasks, as this is essential for the hands-on labs.
 
-## Task 0: Aerial Surveillance ✈ Explore the project
+## Task 0: Aerial Surveillance
 
-This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by using GitHub Copilot for exploring the project to understand its structure and components, as outlined in this task.
+>![NOTE]
+> This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by using GitHub Copilot for exploring the project to understand its structure and components, as outlined in this task.
 
 In this Lab 1.1, you will add features to the backend project using GitHub Copilot Completions and GitHub Copilot Chat. You will run the project locally and interact with the API to test the new features.
+
+Your task is to use GitHub Copilot to gather intelligence and understand the project structure and components.
 
 <br/>
 
@@ -30,7 +33,7 @@ In this Lab 1.1, you will add features to the backend project using GitHub Copil
 
 **Surveillance Intelligence Gathering**
 
-Below you can find example questions that you can ask GitHub Copilot to help you understand the backend project.
+Below you can find example questions that you can ask GitHub Copilot to help you understand the backend project:
 
 <details>
   <summary>Click to open Surveillance Intelligence 1</summary>
@@ -84,7 +87,7 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 - Open GitHub Copilot Chat and ask about the programming languages and frameworks used in the project.
 
   ```
-  @workspace after running the backend project, how do I access the API and how do I make changes to the API methops?
+  @workspace after running the backend project, how do I access the API and how do I make changes to the API methods?
   ```
 
 </details>

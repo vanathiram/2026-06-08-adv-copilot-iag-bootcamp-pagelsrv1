@@ -7,7 +7,7 @@ When you are testing the new feature and exploring other features in the project
 - Fix issues using GitHub Copilot Chat by explaining the issue and reproduction steps
 
 
-## Task 0: Aerial Surveillance ✈ Explore the project
+## Task 0: Aerial Surveillance
 
 In this Lab 1.2, you will use GitHub Copilot Chat to help you fix a bug in the backend project. This Lab does not require Aerial Surveillance. The 
 previous Lab 1.1 should have provided you with the necessary information to understand the project and fix the bug.

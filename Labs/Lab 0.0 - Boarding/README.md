@@ -10,6 +10,14 @@ To help speed up this process, we'll use GitHub Copilot. This AI tool will assis
 
 ## Challenges Overview
 
+### Lab 0.1 - Pre-Flight Checklist
+- **Challenge: Setting up the project**
+  - Set up the project and run it locally using GitHub Copilot.
+
+### Lab 0.2 - Aerial Surveillance
+- **Challenge: Understanding the project structure**
+  - Explore the project structure and codebase using GitHub Copilot.
+
 ### Lab 1.1 - Retrofit and Upgrade
 - **Challenge: Adding new features to the project**
   - Implement new features using GitHub Copilot.
@@ -46,3 +54,8 @@ To help speed up this process, we'll use GitHub Copilot. This AI tool will assis
 - Developing in unfamiliar frameworks
 - Using Copilot for exploration, testing, and brainstorming
 - Applying Copilot to various coding tasks like backend, frontend, testing, and pipelines
+
+
+## Getting Started
+
+Continue to [Lab 0.1 - Pre-Flight Checklist](./Lab%200.1%20-%20Pre-Flight%20Checklist/README.md) to set up the project and run it locally using GitHub Copilot. Let's get ready for takeoff! 🛫

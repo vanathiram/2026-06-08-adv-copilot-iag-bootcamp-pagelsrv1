@@ -12,9 +12,11 @@ You had a rule in your previous project: all (new) code must be covered by at le
 
 - Use GitHub Copilot to help with no coding tasks
 
-## Task 0: Aerial Surveillance ✈ Explore the project
+## Task 0: Aerial Surveillance
 
 In this Lab 2.1, you will use GitHub Copilot to Report on Test Coverage in the backend project. GitHub Copilot can help with understanding the concept of test coverage and why it is important. Also you can learn about tools and libraries that can be used to generate test coverage reports and display them in the browser.
+
+Your task is to use GitHub Copilot to gather intelligence on test coverage concepts and tools that can be used to generate test coverage reports for a .NET project.
 
 <br/>
 
@@ -24,7 +26,7 @@ In this Lab 2.1, you will use GitHub Copilot to Report on Test Coverage in the b
 
 **Surveillance Intelligence Gathering**
 
-Below you can find example questions that you can ask GitHub Copilot to help you understand the backend project.
+Below you can find example questions that you can ask GitHub Copilot to help you get insights on test coverage concepts and tools:
 
 <details>
   <summary>Click to open Surveillance Intelligence 1</summary>
