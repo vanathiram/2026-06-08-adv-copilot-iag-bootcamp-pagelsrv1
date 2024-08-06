@@ -1,4 +1,4 @@
-# Lab 3.1 - Wing and Tail Design: Implementing the new style
+# Lab 3.1 - Wing and Tail Design ✈ Frontend Styling with GitHub Copilot
 
 During the weekly multi-disciplinary meeting of the Wright Bros team, the UX Designers have presented a new design for the application. This new design is essential for the project as it will improve the user experience of the application. Together with everyone in the meeting, you discussed that implementing the new design is the first priority for the project. You have become confident in your ability to work with the backend of the project, especially with GitHub Copilot as your co-pilot. You have little experience with frontend development from your previous projects, but you are eager to learn and improve your skills. After experiencing the power of GitHub Copilot, you are confident that it can help you with the frontend as well.
 
@@ -30,7 +30,9 @@ In this Lab 3.1, you will use GitHub Copilot to style the frontend of the projec
 Your task is to gather intelligence using GitHub Copilot on the frontend project structure and technology used in the project and how to run the frontend application. Also ask what GitHub Copilot knows about web accessibility and design principles.
 
 <br/>
+
 ---
+
 <br/>
 
 **Surveillance Intelligence Gathering**

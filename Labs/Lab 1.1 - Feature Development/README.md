@@ -1,4 +1,4 @@
-# Lab 1.1 - Retrofit and Upgrade ✈ Adding new features to the project
+# Lab 1.1 - Retrofit and Upgrade ✈ Feature Development with GitHub Copilot
 
 You have joined the Wright Brothers team as a new member and are excited to contribute your expertise. In your first meeting, you discover that the team uses a different technology stack than you're accustomed to, and you are surprised to be immediately assigned a task to add a new feature. All team members are busy with their own tasks and important meetings. The lead developer mentions that they recently started using GitHub Copilot, which has been a game-changer for the team, helping them understand the project and add new features. The meeting ends, leaving you to figure out how to add the new feature on your own.
 
@@ -108,8 +108,6 @@ Add a new feature to the project that queries planes by year.
 
 The feature is described in a user story below:
 
-~~//TODO: Having a user story here is confusing.~~
-
 ```markdown
 **As a user**, **I want** to query planes by year, **so that** I can see a list of all planes from a specific year.
 
@@ -149,7 +147,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Discover where the feature is for managing planes in the project
+- In order to understand where to insert the new feature, discover where the feature is for managing planes in the project
 
   For example:
 
@@ -180,8 +178,8 @@ Below you can find hints that can help you to solve the task at hand.
       // Method body
     }
 
-    // <- Write you comment here
-    <---- Place your cursor here and GitHub Copilot will generate the code
+    // <- Write a comment here with the feature you want to implement
+    <---- Place your cursor here and wait for GitHub Copilot Completions to generate the code
   }
   ```
 
@@ -242,7 +240,7 @@ Add a new feature to the project that allows for updating a plane.
 
 The feature is described in a user story below:
 
-
+```markdown
 **As a user**,
 **I want** to be able to update a plane in the project,
 **so that** I can keep the information up to date.
@@ -253,7 +251,7 @@ Acceptance Criteria
 - The date and time of the last update should be recorded and displayed for the plane.
 - The system should validate the inputs to ensure data integrity before updating the plane information.
 - The user should receive a confirmation message upon successful update.
-
+```
 
 > [!IMPORTANT]
 > You must use GitHub Copilot Chat to ask for help on how to implement the feature.

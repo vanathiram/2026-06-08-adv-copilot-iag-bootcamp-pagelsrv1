@@ -1,3 +1,5 @@
+//TODO Remove this file when workshop is done
+
 Hints:
 
 - First hint guide people to the right place to find the information they need to solve the task.

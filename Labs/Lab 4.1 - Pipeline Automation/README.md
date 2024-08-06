@@ -1,8 +1,8 @@
-# Lab 4.1 - Auto-Pilot Mode: Automated builds for the application
+# Lab 4.1 - Auto-Pilot Mode ✈ Pipeline Automation with GitHub Copilot
 
 After finishing up the frontend changes locally on your machine, you are wondering how these changes will be deployed to the production website. When you ask your team members about this, they will tell you that they just build the frontend locally, created a zip file and uploaded it to the server, exactly like the deployment manual describes. You are not satisfied with this manual process, because it's prone to errors and takes at least 1 hour to complete everytime the team wants to deploy a new version of the application. You are confident that GitHub Copilot can help you automate this process.
 
-## Learning objectivesAuto-Pilot Mode
+## Learning objectives
 
 - Use GitHub Copilot to explain the goal of automatically building the frontend and backend projects.
 - Use GitHub Copilot to explain rules for GitHub Actions.
@@ -13,10 +13,7 @@ After finishing up the frontend changes locally on your machine, you are wonderi
 
 ## Task 0: Aerial Surveillance
 
-This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
-
-//TODO, refer back to the module and add the actual task with some hints and expert solution
-
+//TODO: Add Aerial Surveillance, same setup as other labs
 
 ## Task 1
 Create a build and testing pipeline for the backend application that installs dependencies, builds the backend project, and runs the tests. Consider how to integrate automated tests into the GitHub Actions workflow to ensure code quality before deployment and explore setting up continuous deployment to automatically deploy successful builds to the production server.

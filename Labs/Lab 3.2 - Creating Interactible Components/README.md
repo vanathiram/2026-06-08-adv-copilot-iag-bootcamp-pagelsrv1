@@ -1,4 +1,4 @@
-# Lab 3.2 - In-Flight Entertainment: Creating new interactive components
+# Lab 3.2 - In-Flight Entertainment ✈ Creating Interactible Components with GitHub Copilot
 
 Besides the style changes, there is also a feature proposed for adding new planes to the application. The UX Designers have provided multiple images of different states of the button to be used for adding new planes to the application. The images show the default, active, hover, and disabled state of the button. When clicking the button, a pop-up should appear with a form to add a new plane.
 
@@ -10,10 +10,7 @@ Besides the style changes, there is also a feature proposed for adding new plane
 
 ## Task 0: Aerial Surveillance
 
-This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
-
-//TODO, refer back to the module and add the actual task with some hints and expert solution
-
+//TODO: Add Aerial Surveillance, same setup as other labs
 
 ## Task 1: Create an interactive button
 

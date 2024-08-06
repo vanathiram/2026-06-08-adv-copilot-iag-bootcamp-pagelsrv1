@@ -22,7 +22,7 @@ Whether you're aiming to boost your productivity, enhance code quality, or explo
 This workshop is your gateway to mastering the advanced features of GitHub Copilot and seamlessly integrating AI into your development workflow. Get ready to transform your coding journey and explore the future of software development!
 
 ## Prerequisites
-- The prerequisites steps must be completed, see [Labs Prerequisites](./Challenges/0.0-Boarding.md)
+- The prerequisites steps must be completed, see [Labs Prerequisites](./Labs/Lab%200.0%20-%20Boarding/README.md) for more information.
 
 ## Arrival: Introductions
 Welcome to the Workshop! We're excited to have you here. This session will cover the following:
@@ -41,63 +41,63 @@ This lab will guide you through the process of setting up your environment and g
 
 - Get started here ✈ [Lab 0.0 - Boarding](./Labs/Lab%200.0%20-%20Boarding/README.md)
 
-### Lab 0.1 - Pre-Flight Checklist
+### Lab 0.1 - Pre-Flight Checklist ✈ Setting up Local Development Environment
 This lab will guide you through a comprehensive checklist to ensure that all necessary preparations are complete before diving into the main workshop activities.
 
 - Get started here ✈ [Lab 0.1 - Pre-Flight Checklist](./Labs/Lab%200.1%20-%20Pre-Flight%20Checklist/README.md)
 
-### Lab 0.2 - Aerial Surveillance
-This lab will introduce you to the basics of aerial surveillance, including setting up the necessary tools and understanding what the project is about.
+### Lab 0.2 - Aerial Surveillance ✈ Project Exploration with GitHub Copilot
+This lab will introduce you to exploring the project using GitHub Copilot, including setting up the necessary tools and understanding what the project is about.
 
-- Get started here ✈ [Lab 0.2 - Aerial Surveillance](./Labs/Lab%200.2%20-%20Aerial%20Surveillance/README.md)
+- Get started here ✈ [Lab 0.2 - Project Exploration](./Labs/Lab%200.2%20-%20Project%20Exploration/README.md)
 
 ## Challenge 1 - Mastering Advanced Code Completion
 
-### Lab 1.1 - Retrofit and Upgrade
+### Lab 1.1 - Retrofit and Upgrade ✈ Feature Development with GitHub Copilot
 This lab will focus on leveraging comments in the code editor and feature descriptions in GitHub Copilot Chat, you can utilize GitHub Copilot to generate the corresponding code automatically.
 
-- Get started here ✈ [Lab 1.1 - Retrofit and Upgrade](./Labs/Lab%201.1%20-%20Retrofit%20and%20Upgrade/README.md)
+- Get started here ✈ [Lab 1.1 - Feature Development](./Labs/Lab%201.1%20-%20Feature%20Development/README.md)
 
-### Lab 1.2 - Aviation Incident Analysis
+### Lab 1.2 - Aviation Incident Analysis ✈ Troubleshooting a Bug with GitHub Copilot
 This lab will cover the analysis of aviation incidents, teaching you how to use data analysis tools to investigate and understand incidents, then fix the bug.
 
-- Get started here ✈ [Lab 1.2 - Aviation Incident Analysis](./Labs/Lab%201.2%20-%20Aviation%20Incident%20Analysis/README.md)
+- Get started here ✈ [Lab 1.2 - Troubleshooting a Bug](./Labs/Lab%201.2%20-%20Troubleshooting%20a%20Bug/README.md)
 
 ## Challenge 2 - Proficiency in Unit Testing and Code Refinement
 
-### Lab 2.1 - Operational Coverage
+### Lab 2.1 - Operational Coverage ✈ Configuring Test Coverage with GitHub Copilot
 This lab will delve into ensuring comprehensive operational coverage through unit testing and code refinement techniques.
 
-- Get started here ✈ [Lab 2.1 - Operational Coverage](./Labs/Lab%202.1%20-%20Operational%20Coverage/README.md)
+- Get started here ✈ [Lab 2.1 - Configuring Test Coverage](./Labs/Lab%202.1%20-%20Configuring%20Test%20Coverage/README.md)
 
-### Lab 2.2 - Aircraft Inspections
+### Lab 2.2 - Aircraft Inspections ✈ Unit Testing with GitHub Copilot
 This lab will guide you through the process of improving code coverage in your project, focusing on both manual and automated techniques. You will learn how to increase code coverage, write tests to enhance it, and utilize GitHub Copilot to assist in writing and setting up tests.
 
-- Get started here ✈ [Lab 2.2 - Aircraft Inspections](./Labs/Lab%202.2%20-%20Aircraft%20Inspections/README.md)
+- Get started here ✈ [Lab 2.2 - Unit Testing](./Labs/Lab%202.2%20-%20Unit%20Testing/README.md)
 
 ## Challenge 3 - Front-End Development and API Integration
 
-### Lab 3.1 - Wing and Tail Design
+### Lab 3.1 - Wing and Tail Design ✈ Frontend Styling with GitHub Copilot
 This lab will explore the principles of wing and tail design, including practical exercises to apply these concepts in a front-end development context.
 
-- Get started here ✈ [Lab 3.1 - Wing and Tail Design](./Labs/Lab%203.1%20-%20Wing%20and%20Tail%20Design/README.md)
+- Get started here ✈ [Lab 3.1 - Frontend Styling](./Labs/Lab%203.1%20-%20Frontend%20Styling/README.md)
 
-### Lab 3.2 - In-Flight Entertainment
+### Lab 3.2 - In-Flight Entertainment ✈ Creating Interactible Components with GitHub Copilot
 This lab will focus on developing and integrating in-flight entertainment systems, covering both front-end and API integration aspects.
 
-- Get started here ✈ [Lab 3.2 - In-Flight Entertainment](./Labs/Lab%203.2%20-%20In-Flight%20Entertainment/README.md)
+- Get started here ✈ [Lab 3.2 - Creating Interactible Components](./Labs/Lab%203.2%20-%20Creating%20Interactible%20Components/README.md)
 
 ## Challenge 4 - Streamlining Automation
 
-### Lab 4.1 - Auto-Pilot Mode
+### Lab 4.1 - Auto-Pilot Mode ✈ Pipeline Automation with GitHub Copilot
 This lab will teach you how to implement and refine auto-pilot features, emphasizing automation and control systems,while buidling workflow pipelines.
 
-- Get started here ✈ [Lab 4.1 - Auto-Pilot Mode](./Labs/Lab%204.1%20-%20Auto-Pilot%20Mode/README.md)
+- Get started here ✈ [Lab 4.1 - Pipeline Automation](./Labs/Lab%204.1%20-%20Pipeline%20Automation/README.md)
 
-### Lab 4.2 - Flight Data Analysis
+### Lab 4.2 - Advanced Manufacturing ✈ Proof of Concepting with GitHub Copilot
 This lab will cover the analysis of flight data, teaching you how to use PowerShell and data analytics tools to gain insights and enhance flight operations.
 
-- Get started here ✈ [Lab 4.2 - Flight Data Analysis](./Labs/Lab%204.2%20-%20Flight%20Data%20Analysis/README.md)
+- Get started here ✈ [Lab 4.2 - Proof of Concepting](./Labs/Lab%204.2%20-%20Proof%20of%20Concepting/README.md)
 
 
 ## License

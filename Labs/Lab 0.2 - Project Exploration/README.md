@@ -1,4 +1,4 @@
-# Lab 0.2 - Aerial Surveillance: Make sense of the project
+# Lab 0.2 - Aerial Surveillance ✈ Project Exploration with GitHub Copilot
 
 a.k.a. gathering information.
 

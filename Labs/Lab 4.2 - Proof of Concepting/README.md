@@ -1,4 +1,4 @@
-# Lab 4.2 - Advanced Manufacturing: Building a Proof of Concept through Automation
+# Lab 4.2 - Advanced Manufacturing ✈ Proof of Concepting with GitHub Copilot
 
 Now that we've created Github Actions workflows to build the application we've decided to extend the application by creating a Power User script that reads a public API. The script should read the API, do some transformation, calculation and save the data to a file in a specific format.
 
@@ -9,10 +9,7 @@ Now that we've created Github Actions workflows to build the application we've d
 
 ## Task 0: Aerial Surveillance
 
-This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by exploring the project to understand its structure and components, as outlined in this task. If you already know how to approach the problem by yourself, you can skip this task and move to the next one.
-
-//TODO, refer back to the module and add the actual task with some hints and expert solution
-
+//TODO: Add Aerial Surveillance, same setup as other labs
 
 ## Task 1
 
