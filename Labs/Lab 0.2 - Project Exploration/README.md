@@ -117,9 +117,6 @@ Below you can find hints that can help you to solve the task at hand.
 
 - Open GitHub Copilot Chat
 
-//TODO: Screenshot Copilot Chat
-<img src="../Images/screenshot-tbd.png" width="300">
-
 - Use the `/help` command to get a list of available commands that could help you to answer all the questions.
 
 </details>
@@ -181,8 +178,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 - You can find the references used in the `Used References` section inside GitHub Copilot Chat.
 
-  // TODO Screenshot Used References
-  <img src="../Images/screenshot-tbd.png" width="300">
+  <img src="../../Images/screenshot-workspaceusedreferences.png" width="300">
 
 - Repeat the same process for the following questions:
 
