@@ -155,8 +155,8 @@ Below you can find hints that can help you to solve the task at hand.
   @workspace Where in this project are planes managed?
   ```
 
-  > [!NOTE]
-  > Apply what you have learned in the previous task and always start with exploring, before directly implementing the feature.
+> [!NOTE]
+> Apply what you have learned in the previous task and always start with exploring, before directly implementing the feature.
 
 </details>
 
