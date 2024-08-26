@@ -403,9 +403,6 @@ Below you can find hints that can help you to solve the task at hand.
 > [!NOTE]
 > With `#file` you can include other specific files in the context of the chat prompt
 
-//TODO Screenshot #file
-<img src="../Images/screenshot-tbd.png" width="300">
-
 </details>
 
 <br/>
@@ -426,6 +423,9 @@ Generate a scaffold with a single implemented test for class #file:FlightControl
 ```
 
 - Copilot will generate a scaffold test class `FlightControllerTests` for the `FlightController` class. The scaffold will contain a single implemented test method and uses the same coding style as the `PlaneControllerTests` class.
+
+<img src="../../Images/screenshot-createnewtestclass.png" width="500">
+
 
 ```csharp
 using Microsoft.AspNetCore.Mvc;
