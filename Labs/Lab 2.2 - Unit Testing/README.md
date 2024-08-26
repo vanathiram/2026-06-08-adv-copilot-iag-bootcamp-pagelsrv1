@@ -103,9 +103,8 @@ Below you can find hints that can help you to solve the task at hand.
 
 - Make sure to have the `PlaneController` class open in the editor to provide context for GitHub Copilot
 
-> [!NOTE]
-> GitHub Copilot will use open files in the editor to enrich the context and provide better completions
-
+  > [!NOTE]
+  > GitHub Copilot will use open files in the editor to enrich the context and provide better completions
 
 </details>
 
