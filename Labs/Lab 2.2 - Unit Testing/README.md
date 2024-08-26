@@ -312,8 +312,7 @@ Implement all unit tests with edge cases for `GetById` method from #file:PlanesC
 
 For `#file` you are required to select the file you want to include in the context of the chat prompt.
 
-//TODO Screenshot #file
-<img src="../Images/screenshot-tbd.png" width="300">
+<img src="../../Images/screenshot-addmissingtests.png" width="500">
 
 - Copilot will generate all the tests with edge cases for the `GetById` method and it used the `PlaneControllerTests.cs` file as a base for the new tests.
 

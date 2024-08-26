@@ -18,7 +18,7 @@ This workshop is dedicated to learning GitHub Copilot. If you already know how t
 
 ## Task 0: Aerial Surveillance
 
->![NOTE]
+> [!NOTE]
 > This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by using GitHub Copilot for exploring the project to understand its structure and components, as outlined in this task.
 
 In this Lab 1.1, you will add features to the backend project using GitHub Copilot Completions and GitHub Copilot Chat. You will run the project locally and interact with the API to test the new features.
