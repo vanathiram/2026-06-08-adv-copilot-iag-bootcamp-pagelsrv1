@@ -47,6 +47,7 @@ Your Codespace is being created. After a few minutes, you will be able to see yo
 
 - Type `Hello` and press `Enter` to interact with Copilot.
 
+
 ## Goal
 By the end of this lab, you will be familiar with GitHub Codespaces and GitHub Copilot.
 
