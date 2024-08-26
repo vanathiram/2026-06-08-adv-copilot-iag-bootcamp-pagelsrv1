@@ -43,7 +43,7 @@ Your Codespace is being created. After a few minutes, you will be able to see yo
 
 - Click on the Copilot icon on the left side of the screen to open the chat.
 
-<img src="../../Images/screenshot-chatIcon.png" width="300">
+<img src="../../Images/screenshot-githubchatIcon.png" width="300">
 
 - Type `Hello` and press `Enter` to interact with Copilot.
 
