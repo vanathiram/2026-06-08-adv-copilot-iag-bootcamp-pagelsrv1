@@ -1,10 +1,6 @@
 # Lab 2.1 - Operational Coverage ✈ Configuring Test Coverage with GitHub Copilot
 
-In your previous project you spend a lot of your time writing tests. You notice that the backend project you are working has very limited test coverage. When you tell the lead developer about the importance of (unit) testing, he tells you that the business is not very interested in testing and that they are more interested in delivering features, fast. Without tests you feel uncomfortable to make changes to the project and you are afraid that you might break something in production and get blamed for it. You decide to take the initiative and start writing tests. Luckily, the team has already set up a testing framework and you can start writing tests right away.
-
-You had a rule in your previous project: all (new) code must be covered by at least 80% test coverage. In order to understand the current test coverage of the project, you want to see the coverage in a more visual way, to understand which parts of the code are not being tested. Since you are new to the project and have never set-up test coverage reporting before, you decide to ask GitHub Copilot for help.
-
-//TODO Randy: Merge the two paragraphs above, they come from two different sources
+In your previous project, you focused heavily on testing and ensured at least 80% code coverage. However, in your current project, you notice limited test coverage and feel uneasy about making changes without tests, fearing potential production issues. Despite the lead developer's focus on rapid feature delivery over testing, you decide to take the initiative and start writing tests using the existing testing framework. To better understand the current coverage and identify untested code, you seek help from GitHub Copilot to set up visual test coverage reporting.
 
 ## Learning objectives
 
@@ -91,10 +87,13 @@ Below you can find hints that can help you to solve the task at hand.
   <summary>Click to open Hint 2</summary>
 
 - Make sure to run the tests with code coverage enabled, described by the steps provided by GitHub Copilot
-- How can I get insights into code coverage for my backend project?
-- What tools or libraries can I use to display code coverage in the browser?
+  - Run Tests with Code Coverage Enabled. Ensure your testing framework is set up to include code coverage. Use specific flags or configuration files to enable coverage reports. For example, in Jest, you might add the `--coverage` flag in your test script. 
 
-~~//TODO: This is a bit vague, maybe we can provide more detailed steps here~~
+- How can I get insights into code coverage for my backend project?
+  - Get Insights into Code Coverage. After running your tests with coverage enabled, examine the generated coverage reports. These reports will show which lines of code were executed during testing and which were missed. Use these insights to identify untested parts of your codebase and improve your tests accordingly.
+
+- What tools or libraries can I use to display code coverage in the browser?
+  - Tools or Libraries to Display Code Coverage in the Browser. Use tools like `Codecov`, `Coveralls`, or local tools like `lcov` to visualize code coverage in the browser. These tools can generate interactive HTML reports from your coverage data, making it easier to see which files and lines are covered.
 
 </details>
 
@@ -174,8 +173,11 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
      Now visit the URL provided by the Python server (e.g., http://localhost:8000) to see the code coverage report in the browser.
 
-     //TODO: Screenshot of the Code Coverage Screen in the browser
-    <img src="../Images/screenshot-tbd.png" width="300">
+    ### Summary
+    <img src="../../Images/screenshot-coveragereport-1.png" width="500">
+
+    ### Coverage
+    <img src="../../Images/screenshot-coveragereport-2.png" width="500">
 
 </details>
 
