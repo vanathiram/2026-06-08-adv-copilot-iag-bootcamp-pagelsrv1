@@ -2,7 +2,7 @@
 
 Welcome to the Copilot Advanced Workshop, where we embark on an exciting journey into the world of coding, guided by GitHub Copilot, our trusty navigator much like an airplane's copilot. Imagine yourself as a pilot, akin to the pioneering Wright Brothers, stepping into the cockpit of modern software development. GitHub Copilot, your co-pilot, is here to assist you in navigating the vast and often turbulent skies of coding challenges.
 
-Just as the Wright Brothers had to understand their tools and team to build their first airplane, here we will push the boundaries of AI-assisted coding. This workshop is designed for seasoned developers ready to dive deep into GitHub Copilot's most advanced capabilities. Forget the step-by-step hand-holding; this is an immersive experience for those who want to explore the full power of GitHub Copilot without guardrails. You will navigate the complexities of modern software development with GitHub Copilot as your co-pilot, ready to tackle any challenge you encounter.
+Just as the Wright Brothers had to understand their tools and team to build their first airplane, here we will push the boundaries of AI-assisted coding. This workshop is designed for seasoned developers ready to dive deep into GitHub Copilot's most advanced capabilities. Forget the `step-by-step hand-holding`; this is an immersive experience for those who want to explore the full power of GitHub Copilot without guardrails. You will navigate the complexities of modern software development with GitHub Copilot as your co-pilot, ready to tackle any challenge you encounter.
 
 ## In this workshop, you’ll get:
 
