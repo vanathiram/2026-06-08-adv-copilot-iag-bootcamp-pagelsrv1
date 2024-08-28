@@ -2,24 +2,23 @@
 
 Welcome to the Copilot Advanced Workshop, where we embark on an exciting journey into the world of coding, guided by GitHub Copilot, our trusty navigator much like an airplane's copilot. Imagine yourself as a pilot, akin to the pioneering Wright Brothers, stepping into the cockpit of modern software development. GitHub Copilot, your co-pilot, is here to assist you in navigating the vast and often turbulent skies of coding challenges.
 
-Just as the Wright Brothers had to understand their tools and team to build their first airplane, you'll need to familiarize yourself with our project, code, team, and tools. This workshop is designed to make your onboarding experience as smooth as possible. We'll dive deep into the capabilities of GitHub Copilot, exploring its advanced features and learning how to seamlessly integrate AI into your development workflow.
+Just as the Wright Brothers had to understand their tools and team to build their first airplane, here we will push the boundaries of AI-assisted coding. This workshop is designed for seasoned developers ready to dive deep into GitHub Copilot's most advanced capabilities. Forget the step-by-step hand-holding; this is an immersive experience for those who want to explore the full power of GitHub Copilot without guardrails. You will navigate the complexities of modern software development with GitHub Copilot as your co-pilot, ready to tackle any challenge you encounter.
 
 ## In this workshop, you’ll get:
 
-Whether you're aiming to boost your productivity, enhance code quality, or explore the cutting-edge of programming tools, this workshop offers a comprehensive journey through the landscape of AI-assisted coding. Join us to unlock the full potential of your coding abilities and transform the way you think about software development.
+Whether you're aiming to boost your productivity, enhance code quality, or explore the cutting-edge of programming tools, this workshop offers an intense, hands-on exploration of GitHub Copilot's advanced features. You'll work with cutting-edge coding tools and techniques to enhance your productivity and refine your development process. This workshop is for those who are ready to challenge themselves and elevate their coding skills to the next level.
 
 ## What to expect
 
-- Practical Coding Exercises. Hands-on experience with GitHub Copilot.
-- Expert Insights. Learn from seasoned trainers about AI in coding.
-- Dynamic Learning. Interactive and engaging educational sessions.
-- Comprehensive Content: Access to detailed Copilot guides and materials.
-- Live Demos. Real-time demonstrations of Copilot's capabilities.
-- Skill Development. Enhance your programming skills using Copilot.
+- `Advanced Coding Challenges`. Engage in complex coding exercises designed to test your expertise.
+- `Minimal Guidance`. Embrace the challenge with minimal instructions—you’re in the driver’s seat. We’ll offer a hint or two if needed, but if you find yourself truly stuck, the "`Expert Solution`" is there to guide you back on track.
+- `In-Depth Exploration`. Delve into GitHub Copilot's advanced features with experienced trainers guiding the way.
+- `Live Problem-Solving Sessions`. Witness GitHub Copilot's capabilities in action as we solve real-world coding problems together.
+- `Skill Enhancement`. Sharpen your programming abilities and integrate AI more deeply into your workflow.
 
 ## Goal
 
-This workshop is your gateway to mastering the advanced features of GitHub Copilot and seamlessly integrating AI into your development workflow. Get ready to transform your coding journey and explore the future of software development!
+The goal of this workshop is to push the limits of what you can achieve with GitHub Copilot. We aim to deepen your understanding of AI-assisted development, empower you to solve complex problems independently, and help you seamlessly integrate these advanced tools into your daily coding practices. 
 
 ## Prerequisites
 - The prerequisites steps must be completed, see [Labs Prerequisites](./Labs/Lab%200.0%20-%20Boarding/README.md) for more information.
@@ -27,7 +26,7 @@ This workshop is your gateway to mastering the advanced features of GitHub Copil
 ## Arrival: Introductions
 Welcome to the Workshop! We're excited to have you here. This session will cover the following:
 
-- Introduction to Bootcamp.
+- Introduction to Workshop.
 - Introductions from speakers.
 - Introductions from attendees.
 - Agenda and Logistics.
