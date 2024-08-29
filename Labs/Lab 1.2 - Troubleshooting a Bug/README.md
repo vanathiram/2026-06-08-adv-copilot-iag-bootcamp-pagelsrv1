@@ -32,7 +32,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Reproduce the bug by following the reproduction steps.
+- First, reproduce the bug by following the reproduction steps.
 
 </details>
 
@@ -40,6 +40,18 @@ Below you can find hints that can help you to solve the task at hand.
 
 <details>
   <summary>Click to open Hint 2</summary>
+
+- Run the backend locally by running the following command:
+
+  ```sh
+  cd wright-brothers-backend/WrightBrothersApi
+  dotnet run
+  ```
+
+</details>
+
+<details>
+  <summary>Click to open Hint 3</summary>
 
 - Open GitHub Copilot Chat and explain the issue and reproduction steps.
 
@@ -69,27 +81,17 @@ Below you can find hints that can help you to solve the task at hand.
 
 - GitHub Copilot will provide a solution to fix the bug.
 
-  1.  To fix this bug, you should modify the `GetById` method in the FlightsController to search for a flight by its Id property. Here's how you can do it:
+  1.  To fix this bug, you should modify the `GetFlightById` method in the FlightRepository to search for a flight by its Id property. Here's how you can do it:
 
       ```csharp
-      // In wright-brothers-backend/WrightBrothersApiControllers/FlightsController.cs
-      [HttpGet("{id}")]
-      public ActionResult<Flight> GetById(int id)
+      // In wright-brothers-backend/WrightBrothersApi/Repositories/FlightRepository.cs
+      public Flight GetFlightById(int id)
       {
-          _logger.LogInformation($"GET ✈✈✈ {id} ✈✈✈");
-
-          var flight = Flights.FirstOrDefault(p => p.Id == id);
-
-          if (flight == null)
-          {
-              return NotFound();
-          }
-
-          return Ok(flight);
+          return Flights.FirstOrDefault(f => f.Id == id);
       }
       ```
 
-  //TODO Randy: run the project and test if the bug is fixed description
+  2. After you make the changes, run the backend project locally and follow the reproduction steps to verify that the bug is fixed.
 
 </details>
 

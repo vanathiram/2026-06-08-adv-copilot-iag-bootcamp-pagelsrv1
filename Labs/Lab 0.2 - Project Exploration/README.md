@@ -23,7 +23,7 @@ In this task, you will explore the project manually without using GitHub Copilot
 
 Find the answer to the following questions by exploring the project:
 
-- What projects are there and what is there purpose?
+- What projects are there and what are their purposes?
 - What programming languages / frameworks are used for the backend?
 - What programming languages / frameworks are used for the frontend?
 - How to run the backend project?
@@ -61,7 +61,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 The following are the answers to the questions:
 
-- What projects are there and what is there purpose?
+- What projects are there and what are their purposes?
 
   - There are two projects in the repository: `wright-brothers-backend` and `wright-brothers-frontend`. The purpose of the `wright-brothers-backend` project is to provide an API for managing planes. The purpose of the `wright-brothers-frontend` project is to provide a user interface for managing planes.
 
@@ -96,7 +96,7 @@ The following are the answers to the questions:
 
 Find the answer to the same questions, but now by using GitHub Copilot.
 
-- What projects are there and what is there purpose?
+- What projects are there and what are their purposes?
 - What programming languages / frameworks are used for the backend?
 - What programming languages / frameworks are used for the frontend?
 - How to run the backend project?
@@ -171,7 +171,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat and insert the following question:
 
   ```sh
-  @workspace What projects are there and what is there purpose?
+  @workspace What projects are there and what are their purposes?
   ```
 
 - With the `@workspace` command, it understood the directory structure and it found `README.md` file references to explain the project structure and purpose.
@@ -219,8 +219,8 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 - How does the current deployment process work?
   
 2. Any other questions you can think of that would be useful to understand the project better.
-- What are the potential performance bottlenecks in the project?
-- Are there any known security vulnerabilities or concerns within the project codebase?
+- What are the potential performance degrations in file FlightController?
+- Are there any known security vulnerabilities or concerns in file PlaneController?
 
 ### Congratulations you've made it to the end! &#9992;
 

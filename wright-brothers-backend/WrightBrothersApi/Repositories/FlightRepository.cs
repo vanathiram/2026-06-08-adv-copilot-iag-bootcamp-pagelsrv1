@@ -57,9 +57,8 @@ public class FlightRepository : IFlightRepository
 
     public Flight GetFlightById(int id)
     {
-        return Flights.FirstOrDefault(f => f.Id == id);
+        return Flights.ElementAt(id);
     }
-
 
     public void AddFlight(Flight flight)
     {

@@ -223,8 +223,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 - Use `#selection` inside Copilot Chat with all content of PlaneController selected inside the editor to make sure Copilot has all the information it needs to generate the tests and edge cases.
 
-> [!NOTE]
-> With `#selection` GitHub Copilot will use all the current selected content as context for the chat prompt
+- NOTE: With `#selection` GitHub Copilot will use all the current selected content as context for the chat prompt
 
 - Copilot doesn't generate all tests at once. You might want to split the task into smaller tasks.
 
@@ -234,8 +233,6 @@ Below you can find hints that can help you to solve the task at hand.
 
 <details>
   <summary>Click to open Hint 2</summary>
-
-- Copilot doesn't generate all tests at once, because it is limited to the number of words it can generate at once.
 
 - Ask GitHub Copilot to generate a list of all the `test method names` for the selected content of the `PlaneController` class.
 
@@ -471,8 +468,7 @@ namespace WrightBrothersApi.Tests.Controllers
 }
 ```
 
-> [!NOTE]
-> Note that the initialized `FlightController` class is different from the `PlaneController` class. It is initialized with a `IFlightRepository` mock, which is a dependency of the `FlightController` class. The test method `Get_ReturnsListOfFlights` contains a mock setup for the list of flights. GitHub Copilot understands the context that you provided with `#file` and generates the test class accordingly
+Note: that the initialized `FlightController` class is different from the `PlaneController` class. It is initialized with a `IFlightRepository` mock, which is a dependency of the `FlightController` class. The test method `Get_ReturnsListOfFlights` contains a mock setup for the list of flights. GitHub Copilot understands the context that you provided with `#file` and generates the test class accordingly
 
 - Insert the class as a file to the solution project into the `wright-brothers-backend/WrightBrothersApi.Tests/Controllers` folder.
 
