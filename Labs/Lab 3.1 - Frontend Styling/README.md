@@ -6,7 +6,7 @@ In the team inbox you find a message from the UX Designers with a screenshot of 
 
 ## As Is Situation
 
-<img src="../Images/frontend-home-as-is.png" width="500">
+<img src="../../images/frontend-home-as-is.png" width="500">
 
 ## To Be Situation
 
@@ -16,14 +16,14 @@ The UX Designers have provided the following description of the elements that ne
 2. Change colors and contrast of the subtitle
 3. Change the list of planes to a grid layout
 
-<img src="../Images/frontend-home-to-be.png" width="500">
+<img src="../../images/frontend-home-to-be.png" width="500">
 
 
 ## Learning objectives
 
 - Use GitHub Copilot to style the frontend of the project acting like a UX Designer
 
-## Task 0: Aerial Surveillance
+## Task 0: Aerial surveillance
 
 In this Lab 3.1, you will use GitHub Copilot to style the frontend of the project. GitHub Copilot act like a UX Designer. You will explore frontend technologies while enhancing usability and accessibility. You will use GitHub Copilot to change colors and contrast.
 
@@ -84,13 +84,15 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 
 Explore frontend technologies while enhancing usability and accessibility.
 
-Change colors and contrast of the subtitle using GitHub Copilot
+The subtitle of the banner is hard to read because of the low contrast with the background. Change colors and contrast of the subtitle using GitHub Copilot to make it more accessible people with bad eyesight.
 
-  > [!IMPORTANT]
-  > Web Content Accessibility Guidelines
-  The Web Content Accessibility Guidelines (WCAG) are international standards designed to make web content accessible to people with disabilities. Despite their importance, many websites fail to meet these guidelines, leading to significant accessibility barriers. WCAG is built on four principles summarized as POUR: Perceivable, Operable, Understandable, and Robust. These principles ensure that content is perceivable with text alternatives and sufficient contrast, operable through keyboard accessibility and seizure-safe content, understandable with readable text and predictable navigation, and robust to be compatible with various user agents, including assistive technologies.
+<img src="../../images/screenshot-banner-subtitle.png" width="500">
 
-//TODO: Screeenshot of the subtitle zoomed in
+<br/>
+
+> [!IMPORTANT]
+> Web Content Accessibility Guidelines
+The Web Content Accessibility Guidelines (WCAG) are international standards designed to make web contentaccessible to people with disabilities. Despite their importance, many websites fail to meet these guidelines,leading to significant accessibility barriers. WCAG is built on four principles summarized as POUR: Perceivable,Operable, Understandable, and Robust. These principles ensure that content is perceivable with text alternativesand sufficient contrast, operable through keyboard accessibility and seizure-safe content, understandable withreadable text and predictable navigation, and robust to be compatible with various user agents, including assistive technologies.
 
 <br/>
 
@@ -179,9 +181,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 ## Task 2: Center and align elements
 
-Center the title and subtitle of the banner that is displayed on the homepage of the application.
-
-//TODO: Screeenshot of the subtitle
+The title of the banner is currently aligned to the left. Center the title and subtitle of the banner that is displayed on the homepage of the application.
 
 <br/>
 
@@ -298,8 +298,6 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 ## Task 3: Change the list of planes to a grid layout
 
 Change the list of planes to a grid layout using GitHub Copilot
-
-//TODO: Screeenshot of what needs to be changed
 
 <br/>
 

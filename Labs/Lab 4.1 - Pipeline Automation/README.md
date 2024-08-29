@@ -11,9 +11,9 @@ After finishing up the frontend changes locally on your machine, you are wonderi
 - Learn how to set up continuous deployment to automatically deploy successful builds to the production server.
 
 
-## Task 0: Aerial Surveillance
+## Task 0: Aerial surveillance
 
-//TODO: Add Aerial Surveillance, same setup as other labs
+//TODO: Add Aerial surveillance, same setup as other labs
 
 ## Task 1
 Create a build and testing pipeline for the backend application that installs dependencies, builds the backend project, and runs the tests. Consider how to integrate automated tests into the GitHub Actions workflow to ensure code quality before deployment and explore setting up continuous deployment to automatically deploy successful builds to the production server.

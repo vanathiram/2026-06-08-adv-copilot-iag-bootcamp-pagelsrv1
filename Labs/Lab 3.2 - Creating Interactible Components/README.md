@@ -8,9 +8,10 @@ Besides the style changes, there is also a feature proposed for adding new plane
 
 - Achieve a task by breaking it down into smaller tasks and solving them one by one
 
-## Task 0: Aerial Surveillance
+## Task 0: Aerial surveillance
 
-//TODO: Add Aerial Surveillance, same setup as other labs
+In this Lab 3.2, you will use GitHub Copilot to create interactible components for the frontend project. This Lab does not require Aerial surveillance. The 
+previous Lab 3.1 should have provided you with the necessary information to understand the frontend project.
 
 ## Task 1: Create an interactive button
 
@@ -23,28 +24,9 @@ Use GitHub Copilot to create an Add Plane button component with different states
 - The button is elevated when hovered
 - The button is grayed out when disabled and not interactable
 - The button should navigate to the /add-plane route when clicked
+- The button respects the accessibility guidelines
 
 The UX Designed also provided the following images of the look and feel of the button:
-
-**Default State**
-
-//TODO
-<img src="../Images/Frontend-Button-Default.png" width="200">
-
-**Active State**
-
-//TODO
-<img src="../Images/Frontend-Button-Active.png" width="200">
-
-**Hover State**
-
-//TODO
-<img src="../Images/Frontend-Button-Hover.png" width="200">
-
-**Disabled State**
-
-//TODO
-<img src="../Images/Frontend-Button-Disabled.png" width="200">
 
 <br/>
 
@@ -115,6 +97,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
   @workspace create an Add Plane button component with different states provided by the UX Designers:
 
   - Button text is "Add Plane"
+  - The button respects the accessibility guidelines
   - To the right of the text is a plus icon
   - Use a dark amber color palette
   - The background color turns darker when active
@@ -133,32 +116,33 @@ Below you can find the solution to the task. The expert solution is a step-by-st
     disabled?: boolean;
   };
 
-  const AddPlaneButton: React.FC<AddPlaneButtonProps> = ({
-    disabled = false,
-  }) => {
+  const AddPlaneButton: React.FC<AddPlaneButtonProps> = ({ disabled }) => {
     const navigate = useNavigate();
 
     const handleClick = () => {
-      navigate("/add-plane");
+      if (!disabled) {
+        navigate("/add-plane");
+      }
     };
 
     return (
       <button
         onClick={handleClick}
         disabled={disabled}
-        className={`flex items-center justify-center px-4 py-2 bg-amber-700 text-white font-medium text-sm leading-5 rounded-md transition duration-150 ease-in-out
-          ${
-            disabled
-              ? "bg-gray-400 cursor-not-allowed"
-              : "hover:bg-amber-800 active:bg-amber-900 hover:shadow-lg"
-          }`}
+        className={`flex items-center justify-center px-4 py-2 rounded-lg shadow-md transition-all duration-200 ${
+          disabled
+            ? "bg-amber-300 text-amber-500 cursor-not-allowed"
+            : "bg-amber-600 text-amber-100 hover:bg-amber-700 active:bg-amber-800 hover:shadow-lg"
+        }`}
+        aria-disabled={disabled}
+        aria-label="Add Plane"
       >
-        Add Plane
+        <span className="mr-2">Add Plane</span>
         <svg
-          className="ml-2 -mr-1 w-4 h-4"
-          fill="currentColor"
-          viewBox="0 0 20 20"
           xmlns="http://www.w3.org/2000/svg"
+          className="h-5 w-5"
+          viewBox="0 0 20 20"
+          fill="currentColor"
         >
           <path
             fillRule="evenodd"
@@ -172,6 +156,8 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
   export default AddPlaneButton;
   ```
+
+- Note the `aria` attributes that are added to the button for accessibility
 
 - Create a new file `AddPlaneButton.tsx` in the `wright-brothers-frontend/src/components` folder and paste the generated code
 
@@ -203,6 +189,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
   export default HomePage;
   ```
 
+
 - Open the browser and check if the button component is displayed correctly
 
 - Hover over the button to check if the button is elevated when hovered
@@ -212,6 +199,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
   ```tsx
   <AddPlaneButton disabled />
   ```
+
 
 </details>
 
@@ -223,13 +211,12 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 ## Task 2: Create Add Plane Page
 
-- Create a new page for adding a new plane to the application.
+Create a new page for adding a new plane to the application:
+
 - The page should contain a form to add a new plane.
 - The form should contain validation and the user should be able to submit the form.
 - The form should not submit yet as the backend is not implemented yet.
 - The page should be styled to match the design of the application.
-
-//TODO: Optionally: Style the form to match the design of the application???
 
 <br/>
 
@@ -354,7 +341,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button
 
   ```
-  @workspace create a form in the add plane page. The form fieldsare based #file:plane.ts model. Also include validation andsubmit button. There should be submit yet as we don't have thebackend yet.
+  @workspace create a form in the add plane page. The form fields are based #file:plane.ts model. Also include validation andsubmit button. There should be submit yet as we don't have thebackend yet.
   ```
 
 - Make sure to reference `#file:plane.ts` in the prompt. This tells GitHub Copilot to use the plane model defined in the plane.ts file to generate the form fields.

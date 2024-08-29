@@ -8,7 +8,7 @@ In your previous project, you focused heavily on testing and ensured at least 80
 
 - Use GitHub Copilot to help with no coding tasks
 
-## Task 0: Aerial Surveillance
+## Task 0: Aerial surveillance
 
 In this Lab 2.1, you will use GitHub Copilot to Report on Test Coverage in the backend project. GitHub Copilot can help with understanding the concept of test coverage and why it is important. Also you can learn about tools and libraries that can be used to generate test coverage reports and display them in the browser.
 
@@ -39,6 +39,18 @@ What is test coverage and why is it important?
 
 <details>
   <summary>Click to open Surveillance Intelligence 2</summary>
+
+- Open GitHub Copilot Chat and ask for insights on tools and libraries that are used to test the backend
+
+```
+@workspace what code testing tools are in place for the backend
+```
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 3</summary>
 
 - Open GitHub Copilot Chat and ask for insights on tools and libraries that can be used to generate test coverage reports for a .NET project
 

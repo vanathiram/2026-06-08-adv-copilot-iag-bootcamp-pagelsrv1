@@ -7,9 +7,9 @@ Now that we've created Github Actions workflows to build the application we've d
 - Use GitHub Copilot to act like a power user and generates scripts to achieve a functional goal
 
 
-## Task 0: Aerial Surveillance
+## Task 0: Aerial surveillance
 
-//TODO: Add Aerial Surveillance, same setup as other labs
+//TODO: Add Aerial surveillance, same setup as other labs
 
 ## Task 1
 

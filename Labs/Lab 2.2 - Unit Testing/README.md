@@ -4,13 +4,13 @@ Looking at the code coverage you noticed that the project is below 20%, which ca
 
 ## Learning objectives
 
-- Use GitHub Copilot to generate robuust unit tests for the project
+- Use GitHub Copilot to generate robust unit tests for the project
 - Use GitHub Copilot to explore edge cases in the code
 - Use GitHub Copilot to generate missing tests for the project
 
-## Task 0: Aerial Surveillance
+## Task 0: Aerial surveillance
 
-In this Lab 2.1, you will use GitHub Copilot to help you write unit tests for the project. GitHub Copilot can help with understanding the concept of unit tests and how to write them in .NET.
+In this Lab 2.2, you will use GitHub Copilot to help you write unit tests for the project. GitHub Copilot can help with understanding the concept of unit tests and how to write them in .NET.
 
 Your task is to gather intelligence on unit testing concepts and how to write unit tests in .NET using GitHub Copilot.
 
@@ -79,7 +79,7 @@ What are unit tests and how can I write them in .NET?
 
 ## Task 1: Add missing test using GitHub Copilot Completions
 
-Add the missing test cases for the `GetById` method for `PlaneController` class using GitHub Copilot Completions
+Add the missing test cases for the `GetById` method for `PlanesController` class using GitHub Copilot Completions
 
 <br/>
 
@@ -94,14 +94,14 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Use GitHub Copilot Completions to try and create the missing test case for the `GetById` method inside the `PlaneController` class
+- Use GitHub Copilot Completions to try and create the missing test case for the `GetById` method inside the `PlanesController` class
 
 </details>
 
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Make sure to have the `PlaneController` class open in the editor to provide context for GitHub Copilot.
+- Make sure to have the `PlanesController` class open in the editor to provide context for GitHub Copilot.
 
 > [!NOTE]
 > GitHub Copilot will use open files in the editor to enrich the context and provide better completions
@@ -111,7 +111,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Open the `PlaneControllerTests.cs` file inside your editor and write a `//comment` inside the class with the name of the method you want to generate, e.g. `//GetById`
+- Open the `PlanesControllerTests.cs` file inside your editor and write a `//comment` inside the class with the name of the method you want to generate, e.g. `//GetById`
 
 </details>
 
@@ -128,9 +128,9 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <details>
   <summary>Click to open Expert Solution</summary>
 
-- Open `wright-brothers-backend/WrightBrothersApi.Tests/Controllers/PlaneControllerTests.cs` class inside your editor
+- Open `wright-brothers-backend/WrightBrothersApi.Tests/Controllers/PlanesControllerTests.cs` class inside your editor
 
-- Also make sure that the `wright-brothers-backend/WrightBrothersApi/Controllers/PlaneController.cs` class is open in the editor
+- Also make sure that the `wright-brothers-backend/WrightBrothersApi/Controllers/PlanesController.cs` class is open in the editor
 
 > [!NOTE]
 > GitHub Copilot will use open files in the editor to enrich the context and provide better completions
@@ -204,7 +204,7 @@ public class PlanesControllerTests
 
 ## Task 2: Add all missing tests using GitHub Copilot Chat
 
-Add all missing tests with edge cases for the `PlaneController` class using GitHub Copilot Chat
+Add all missing tests with edge cases for the `PlanesController` class using GitHub Copilot Chat
 
 <br/>
 
@@ -219,9 +219,9 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot Chat all the test cases including edge cases for the `PlaneController` class.
+- Ask GitHub Copilot Chat all the test cases including edge cases for the `PlanesController` class.
 
-- Use `#selection` inside Copilot Chat with all content of PlaneController selected inside the editor to make sure Copilot has all the information it needs to generate the tests and edge cases.
+- Use `#selection` inside Copilot Chat with all content of PlanesController selected inside the editor to make sure Copilot has all the information it needs to generate the tests and edge cases.
 
 - NOTE: With `#selection` GitHub Copilot will use all the current selected content as context for the chat prompt
 
@@ -234,7 +234,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Ask GitHub Copilot to generate a list of all the `test method names` for the selected content of the `PlaneController` class.
+- Ask GitHub Copilot to generate a list of all the `test method names` for the selected content of the `PlanesController` class.
 
 </details>
 
@@ -251,11 +251,11 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <details>
   <summary>Click to open Expert Solution 1</summary>
 
-In this solution we will use GitHub Copilot Chat to generate all the test method names for the `PlaneController` class and after use GitHub Copilot Completions to implement the tests.
+In this solution we will use GitHub Copilot Chat to generate all the test method names for the `PlanesController` class and after use GitHub Copilot Completions to implement the tests.
 
-- Open the `wright-brothers-backend/WrightBrothersApi/Controllers/PlaneController.cs` class inside your editor
+- Open the `wright-brothers-backend/WrightBrothersApi/Controllers/PlanesController.cs` class inside your editor
 
-- Press `Ctrl + A` to select all the content of the `PlaneController` class
+- Press `Ctrl + A` to select all the content of the `PlanesController` class
 
 ```
 List all tests including edge cases for #selection. Only give me the name of the Test Method. Example TestName: GetById_ReturnsNotFound_WhenIdIsInvalid
@@ -264,7 +264,7 @@ List all tests including edge cases for #selection. Only give me the name of the
 > [!NOTE]
 > With `#selection` GitHub Copilot will use all the current selected content as context for the chat prompt
 
-- Go to the `PlaneControllerTests.cs` file and paste all the generated test method names
+- Go to the `PlanesControllerTests.cs` file and paste all the generated test method names
 
 ```csharp
 public class PlanesControllerTests
@@ -299,19 +299,19 @@ public class PlanesControllerTests
 <details>
   <summary>Click to open Expert Solution 2</summary>
 
-In this solution we will use GitHub Copilot Chat to generate all the test methods for specific methods of the `PlaneController` class e.g. `GetById`, `Post`, etc. You will also learn about `#file` to include another file in the context of the chat prompt.
+In this solution we will use GitHub Copilot Chat to generate all the test methods for specific methods of the `PlanesController` class e.g. `GetById`, `Post`, etc. You will also learn about `#file` to include another file in the context of the chat prompt.
 
 - Open GitHub Copilot Chat and input the following prompt:
 
 ```
-Implement all unit tests with edge cases for `GetById` method from #file:PlanesController.cs. Implement them inside #file:PlaneControllerTests.cs and apply the same coding style as the GetAll_ReturnsListOfPlanes method
+Implement all unit tests with edge cases for `GetById` method from #file:PlanesController.cs. Implement them inside #file:PlanesControllerTests.cs and apply the same coding style as the GetAll_ReturnsListOfPlanes method
 ```
 
 For `#file` you are required to select the file you want to include in the context of the chat prompt.
 
 <img src="../../Images/screenshot-addmissingtests.png" width="500">
 
-- Copilot will generate all the tests with edge cases for the `GetById` method and it used the `PlaneControllerTests.cs` file as a base for the new tests.
+- Copilot will generate all the tests with edge cases for the `GetById` method and it used the `PlanesControllerTests.cs` file as a base for the new tests.
 
 ```csharp
 [Fact]
@@ -359,13 +359,13 @@ public void GetById_WithNegativeId_ReturnsNotFound()
 }
 ```
 
-- Copy the test methods from GitHub Copilot Chat and paste them inside the `PlaneControllerTests.cs` file.
+- Copy the test methods from GitHub Copilot Chat and paste them inside the `PlanesControllerTests.cs` file.
 
 - Run the tests and see if the tests succeed.
 
 - If the tests fail, ask Copilot to help you fix the failing tests.
 
-- Repeat the process for all the other methods of the `PlaneController` class.
+- Repeat the process for all the other methods of the `PlanesController` class.
 
 </details>
 
@@ -373,7 +373,7 @@ public void GetById_WithNegativeId_ReturnsNotFound()
 
 ## Task 3: Create new test class
 
-Create a new test class for `FlightController` class using GitHub Copilot. Make sure to use the same coding style as the `PlaneControllerTests` class.
+Create a new test class for `FlightController` class using GitHub Copilot. Make sure to use the same coding style as the `PlanesControllerTests` class.
 
 <br/>
 
@@ -388,14 +388,14 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask Copilot to create a new test class for the `FlightController` class and use the same coding style as the `PlaneControllerTests` class
+- Ask Copilot to create a new test class for the `FlightController` class and use the same coding style as the `PlanesControllerTests` class
 
 </details>
 
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Use `#file` command to include the `PlaneControllerTests` and `FlightController` classes in the context of the chat prompt
+- Use `#file` command to include the `PlanesControllerTests` and `FlightController` classes in the context of the chat prompt
 
 > [!NOTE]
 > With `#file` you can include other specific files in the context of the chat prompt
@@ -416,10 +416,10 @@ Below you can find hints that can help you to solve the task at hand.
 - Open GitHub Copilot Chat and input the following prompt:
 
 ```
-Generate a scaffold with a single implemented test for class #file:FlightController. Use the same coding style as test class #file:PlaneControllerTests
+Generate a scaffold with a single implemented test for class #file:FlightController. Use the same coding style as test class #file:PlanesControllerTests
 ```
 
-- Copilot will generate a scaffold test class `FlightControllerTests` for the `FlightController` class. The scaffold will contain a single implemented test method and uses the same coding style as the `PlaneControllerTests` class.
+- Copilot will generate a scaffold test class `FlightControllerTests` for the `FlightController` class. The scaffold will contain a single implemented test method and uses the same coding style as the `PlanesControllerTests` class.
 
 <img src="../../Images/screenshot-createnewtestclass.png" width="500">
 
@@ -468,18 +468,15 @@ namespace WrightBrothersApi.Tests.Controllers
 }
 ```
 
-Note: that the initialized `FlightController` class is different from the `PlaneController` class. It is initialized with a `IFlightRepository` mock, which is a dependency of the `FlightController` class. The test method `Get_ReturnsListOfFlights` contains a mock setup for the list of flights. GitHub Copilot understands the context that you provided with `#file` and generates the test class accordingly
+Note: that the initialized `FlightController` class is different from the `PlanesController` class. It is initialized with a `IFlightRepository` mock, which is a dependency of the `FlightController` class. The test method `Get_ReturnsListOfFlights` contains a mock setup for the list of flights. GitHub Copilot understands the context that you provided with `#file` and generates the test class accordingly
 
 - Insert the class as a file to the solution project into the `wright-brothers-backend/WrightBrothersApi.Tests/Controllers` folder.
-
-//TODO: Screenshot to add FlightControllerTests.cs to the solution project
-<img src="../Images/screenshot-tbd.png" width="300">
 
 - Run the tests and see if the tests succeed.
 
 - If the tests fail, ask Copilot to help you fix the failing tests.
 
-- You can continue to add more test methods to the `FlightControllerTests` class by following the same instructions from previous task for the `PlaneController` class.
+- You can continue to add more test methods to the `FlightControllerTests` class by following the same instructions from previous task for the `PlanesController` class.
 
 </details>
 

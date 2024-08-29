@@ -1,4 +1,4 @@
-# Lab 0.2 - Aerial Surveillance ✈ Project Exploration with GitHub Copilot
+# Lab 0.2 - Aerial surveillance ✈ Project Exploration with GitHub Copilot
 
 a.k.a. gathering information.
 
@@ -220,7 +220,7 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
   
 2. Any other questions you can think of that would be useful to understand the project better.
 - What are the potential performance degrations in file FlightController?
-- Are there any known security vulnerabilities or concerns in file PlaneController?
+- Are there any known security vulnerabilities or concerns in file PlanesController?
 
 ### Congratulations you've made it to the end! &#9992;
 

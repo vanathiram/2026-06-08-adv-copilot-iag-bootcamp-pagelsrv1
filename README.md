@@ -45,7 +45,7 @@ This lab will guide you through a comprehensive checklist to ensure that all nec
 
 - Get started here ✈ [Lab 0.1 - Pre-Flight Checklist](./Labs/Lab%200.1%20-%20Pre-Flight%20Checklist/README.md)
 
-### Lab 0.2 - Aerial Surveillance ✈ Project Exploration with GitHub Copilot
+### Lab 0.2 - Aerial surveillance ✈ Project Exploration with GitHub Copilot
 This lab will introduce you to exploring the project using GitHub Copilot, including setting up the necessary tools and understanding what the project is about.
 
 - Get started here ✈ [Lab 0.2 - Project Exploration](./Labs/Lab%200.2%20-%20Project%20Exploration/README.md)
