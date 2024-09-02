@@ -6,6 +6,9 @@ When you are testing the new feature and exploring other features in the project
 
 - Fix issues using GitHub Copilot Chat by explaining the issue and reproduction steps
 
+## Estimated time to complete
+
+- 20 min
 
 ## Task 0: Aerial surveillance
 

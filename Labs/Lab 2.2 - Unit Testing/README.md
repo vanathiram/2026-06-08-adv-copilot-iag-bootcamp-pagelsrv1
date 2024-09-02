@@ -2,6 +2,10 @@
 
 Looking at the code coverage you noticed that the project is below 20%, which can be improved. You plan a meeting with the team to look into the code coverage reporting. After the meeting you all agreed that the project should be better tested. You decide to take the initiative and start writing tests. After you have seen that GitHub Copilot can create new features and can also help you with setting up code coverage reporting, you decide to ask GitHub Copilot to help you with writing tests.
 
+## Estimated time to complete
+
+- 30 min
+
 ## Learning objectives
 
 - Use GitHub Copilot to generate robust unit tests for the project

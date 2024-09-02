@@ -4,6 +4,10 @@ During the weekly multi-disciplinary meeting of the Wright Bros team, the UX Des
 
 In the team inbox you find a message from the UX Designers with a screenshot of the new design for the application. The screenshot shows the to-be situation of the page. The screenshot is accompanied by a description of the elements that need to be styled. You are excited to start working on the frontend of the project and bring your expertise to the team.
 
+## Estimated time to complete
+
+- 25 min
+
 ## As Is Situation
 
 <img src="../../images/frontend-home-as-is.png" width="500">

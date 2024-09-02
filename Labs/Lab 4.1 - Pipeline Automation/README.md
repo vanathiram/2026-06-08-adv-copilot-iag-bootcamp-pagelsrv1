@@ -2,6 +2,10 @@
 
 After finishing up the frontend changes locally on your machine, you are wondering how these changes will be deployed to the production website. When you ask your team members about this, they will tell you that they just build the frontend locally, created a zip file and uploaded it to the server, exactly like the deployment manual describes. You are not satisfied with this manual process, because it's prone to errors and takes at least 1 hour to complete everytime the team wants to deploy a new version of the application. You are confident that GitHub Copilot can create code for pipelines and automation.
 
+## Estimated time to complete
+
+- 25 min
+
 ## Learning objectives
 
 - Use GitHub Copilot to explain the goal of automatically building the frontend and backend projects.

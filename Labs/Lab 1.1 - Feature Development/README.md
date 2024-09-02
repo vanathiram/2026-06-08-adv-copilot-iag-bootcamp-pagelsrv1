@@ -6,6 +6,10 @@ With a good understanding of the project structure and how to run it locally, yo
 
 You start by writing a simple comment in the code editor describing the functionality you need. Instantly, GitHub Copilot generates the corresponding code for you. Encouraged by this success, you turn to GitHub Copilot Chat and describe the feature in detail. Within moments, it provides the necessary code snippets and integrates them across different parts of the project. With GitHub Copilot's assistance, you quickly implement the feature, amazed at how efficiently it has streamlined your coding process.
 
+## Estimated time to complete
+
+- 30 min
+
 ## Learning objectives
 
 - By using comments in the code editor, GitHub Copilot Completions can generate code for you that corresponds to what is described in the comment.

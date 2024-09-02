@@ -4,6 +4,10 @@ a.k.a. gathering information.
 
 You start looking around in the project and notice that you have no idea what the project is about, coming from a different technology background. You remember what the lead developer told you about GitHub Copilot and decide to ask GitHub Copilot to help you understand what the project is about.
 
+## Estimated time to complete
+
+- 15 min
+
 ## Learning objectives
 
 - A good way of approaching GitHub Copilot

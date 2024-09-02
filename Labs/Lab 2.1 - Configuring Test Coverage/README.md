@@ -2,6 +2,10 @@
 
 In your previous project, you focused heavily on testing and ensured at least 80% code coverage. However, in your current project, you notice limited test coverage and feel uneasy about making changes without tests, fearing potential production issues. Despite the lead developer's focus on rapid feature delivery over testing, you decide to take the initiative and start writing tests using the existing testing framework. To better understand the current coverage and identify untested code, you seek help from GitHub Copilot to set up visual test coverage reporting.
 
+## Estimated time to complete
+
+- 20 min
+
 ## Learning objectives
 
 - Configuring a new feature inside an existing project following steps provided by GitHub Copilot

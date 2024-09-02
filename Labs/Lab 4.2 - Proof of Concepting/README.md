@@ -2,6 +2,10 @@
 
 You did it, you have successfully created automation for your application to validate the code, build the application, and deploy it to a (production) server. Your team is impressed with the progress you've made and the time you've saved by automating these tasks. To prepare for a future feature, your team lead has asked you to refine a user story from the backlog that describes reading flight data from a public API in order to enrich the application with additional information. You decide to use GitHub Copilot to help with Proof of Concepting that feature in order to show that it is feasible and to get a head start on the implementation.
 
+## Estimated time to complete
+
+- 30 min
+
 ## Learning objectives
 
 - Use GitHub Copilot to help with Proof of Concepting a feature
