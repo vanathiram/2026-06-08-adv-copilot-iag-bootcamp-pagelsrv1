@@ -1,6 +1,6 @@
 # Lab 4.1 - Auto-Pilot Mode ✈ Pipeline Automation with GitHub Copilot
 
-After finishing up the frontend changes locally on your machine, you are wondering how these changes will be deployed to the production website. When you ask your team members about this, they will tell you that they just build the frontend locally, created a zip file and uploaded it to the server, exactly like the deployment manual describes. You are not satisfied with this manual process, because it's prone to errors and takes at least 1 hour to complete everytime the team wants to deploy a new version of the application. You are confident that GitHub Copilot can help you automate this process.
+After finishing up the frontend changes locally on your machine, you are wondering how these changes will be deployed to the production website. When you ask your team members about this, they will tell you that they just build the frontend locally, created a zip file and uploaded it to the server, exactly like the deployment manual describes. You are not satisfied with this manual process, because it's prone to errors and takes at least 1 hour to complete everytime the team wants to deploy a new version of the application. You are confident that GitHub Copilot can create code for pipelines and automation.
 
 ## Learning objectives
 
@@ -13,11 +13,56 @@ After finishing up the frontend changes locally on your machine, you are wonderi
 
 ## Task 0: Aerial surveillance
 
-//TODO: Add Aerial surveillance, same setup as other labs
+In this Lab 4.1, you will use GitHub Copilot to automate the build and deployment process of the frontend and backend projects.
 
-## Task 1
+Your task is to gather intelligence using GitHub Copilot about why it is important to automate the build and deployment process. You will also learn about GitHub Actions and how to use it to automate the build process.
+
+**Surveillance Intelligence Gathering**
+
+Below you can find example questions that you can ask GitHub Copilot to help you get insights on pipelines and automation.
+
+<details>
+  <summary>Click to open Surveillance Intelligence 1</summary>
+
+- Open GitHub Copilot Chat and ask for insights on why it is important to automate the build and deployment process.
+
+```
+Why is it important to automate the build and deployment process?
+```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 2</summary>
+
+- Open GitHub Copilot Chat and ask for insights on GitHub Actions and how it can be used to automate the build process.
+
+```
+What are GitHub Actions and how can it be used to automate the build process?
+```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Surveillance Intelligence 3</summary>
+
+- Open GitHub Copilot Chat and ask how to run GitHub Action workflows and where to find the results.
+
+```
+How do I run GitHub Action workflows and where can I find the results?
+```
+
+</details>
+
+<br/>
+
+## Task 1: Automate the build process for the backend application
+
 Create a build and testing pipeline for the backend application that installs dependencies, builds the backend project, and runs the tests. Consider how to integrate automated tests into the GitHub Actions workflow to ensure code quality before deployment and explore setting up continuous deployment to automatically deploy successful builds to the production server.
-
 
 <br/>
 
@@ -29,15 +74,12 @@ Create a build and testing pipeline for the backend application that installs de
 
 Below you can find hints that can help you to solve the task at hand.
 
-//TODO: Randy look at the TODO's
-
 <details>
   <summary>Click to open Hint 1</summary>
 
 - Ask GitHub Copilot to use `GitHub Actions` or a pipeline tool of your choice to create a build pipeline for the backend project.
 
-> [!NOTE]
-> Preferably, use GitHub Actions as it is integrated with GitHub and you can see the build pipeline. Feel free to experiment with other pipeline tools as well.
+- Note: Preferably, use GitHub Actions as it is integrated with GitHub and you can see the build pipeline. Feel free to experiment with other pipeline tools as well.
 
 </details>
 
@@ -59,6 +101,9 @@ Below you can find hints that can help you to solve the task at hand.
 **Expert solution**
 
 Below you can find an expert solution to the task at hand.
+
+> [!IMPORTANT]
+> GitHub Copilot will likely suggest old versions of Actions. Make sure to update the versions to the latest ones. You can find the latest versions on the [GitHub Actions Marketplace](https://github.com/marketplace?type=actions)
 
 <details>
   <summary>Click to open Solution</summary>
@@ -142,7 +187,7 @@ Replace `<Your_repository>` with the name of your repository.
 <br/>
 
 
-## Task 2
+## Task 2: Automate the build process for the frontend application
 
 In this task, you will create another build pipeline for the frontend application. This pipeline contain some additional steps compared to the backend pipeline, like uploading the build files as an artifact and deploying it to GitHub Pages.
 
@@ -151,7 +196,6 @@ Create a build pipeline for the frontend application using GitHub Copilot. The b
 - Build the frontend project for production
 - Run the tests
 - Upload the build files as an artifact to the pipeline
-- Deploying it to GitHub Pages
 
 <br/>
 
@@ -163,13 +207,10 @@ Create a build pipeline for the frontend application using GitHub Copilot. The b
 
 Below you can find hints that can help you to solve the task at hand.
 
-
-//TODO Hints can be better?
-
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to use `GitHub Actions` or a pipeline tool of your choice to create a build pipeline for the frontend project.
+- Ask GitHub Copilot to use `GitHub Actions` to create a build pipeline for the frontend project.
 
 </details>
 
@@ -180,9 +221,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 - GitHub Copilot will suggest to create a `.github/workflows` directory with a YAML file in it.
 
-- Make sure to commit the `.github/workflows` directory to the `main` branch. 
-
-- Visit the `Actions tab` in your `GitHub repository` on `www.github.com` to see the build pipeline in action.
+- Make sure to commit the `.github/workflows` directory to the `main` branch in order to run the pipeline.
 
 </details>
 
@@ -191,14 +230,8 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- To see the build artifacts, click on the latest build in the Actions tab and download the artifacts.
 
-</details>
-
-<details>
-  <summary>Click to open Hint 4</summary>
-
-- Hint about GitHub Pages
+- Ask GitHub Copilot how and where the pipelines are running and how to see the results.
 
 </details>
 
@@ -212,6 +245,9 @@ Below you can find hints that can help you to solve the task at hand.
 
 Below you can find an expert solution to the task at hand.
 
+> [!IMPORTANT]
+> GitHub Copilot will likely suggest old versions of Actions. Make sure to update the versions to the latest ones. You can find the latest versions on the [GitHub Actions Marketplace](https://github.com/marketplace?type=actions)
+
 <details>
   <summary>Click to open Solution</summary>
 
@@ -223,7 +259,6 @@ Below you can find an expert solution to the task at hand.
   - Build the frontend project for production
   - Run the tests
   - Upload the build files as an artifact to the pipeline
-  - Deploying it to GitHub Pages
   ```
 
 - GitHub Copilot will suggest the following YAML file:
@@ -266,12 +301,6 @@ Below you can find an expert solution to the task at hand.
           with:
             name: build-artifacts
             path: wright-brothers-frontend/dist
-
-        - name: Deploy to GitHub Pages
-          uses: peaceiris/actions-gh-pages@v3
-          with:
-            github_token: ${{ secrets.GITHUB_TOKEN }}
-            publish_dir: wright-brothers-frontend/dist
   ```
 
 - Create a new file `.github/workflows/frontend-pipeline.yaml` with the suggested YAML file in the root of your repository.
@@ -286,15 +315,13 @@ Below you can find an expert solution to the task at hand.
   git push origin main
   ```
 
-- Visit the Actions tab in your GitHub repository to see the build pipeline in action.
+- Ask GitHub Copilot how and where the workflows are running and how to see the results.
 
-- Go to url `https://github.com/Technical-Bootcamp/<Your_repository>/actions`
-
-Replace `<Your_repository>` with the name of your repository.
+- Follow the instructions to see the results of the workflows.
 
 - You should now see an overview of all the workflows that have been run, including the backend build pipeline.
 
-//TODO Screenshot of this page
+- To see the build artifacts, click on the latest build in the Actions tab and download the artifacts.
 
 </details>
 
@@ -316,7 +343,9 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 
 2. Add a step to the backend pipeline that gathers code coverage information and uploads it as an artifact.
 
-3. Anything else you can think of that would be interesting to explore with the build pipelines.
+3. Add a step to the frontend pipeline to host the build files on GitHub Pages.
+
+4. Anything else you can think of that would be interesting to explore with the build pipelines.
 
 <br/>
 <br/>

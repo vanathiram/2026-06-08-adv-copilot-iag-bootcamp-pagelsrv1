@@ -25,7 +25,7 @@ The UX Designers have provided the following description of the elements that ne
 
 ## Task 0: Aerial surveillance
 
-In this Lab 3.1, you will use GitHub Copilot to style the frontend of the project. GitHub Copilot act like a UX Designer. You will explore frontend technologies while enhancing usability and accessibility. You will use GitHub Copilot to change colors and contrast.
+In this Lab 3.1, you will use GitHub Copilot to style the frontend of the project. GitHub Copilot can act like a UX Designer. You will explore frontend technologies while enhancing usability and accessibility. You will use GitHub Copilot to change colors and contrast.
 
 Your task is to gather intelligence using GitHub Copilot on the frontend project structure and technology used in the project and how to run the frontend application. Also ask what GitHub Copilot knows about web accessibility and design principles.
 
