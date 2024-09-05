@@ -58,10 +58,10 @@ What are unit tests and how can I write them in .NET?
 <details>
   <summary>Click to open Surveillance Intelligence 3</summary>
 
-- Open GitHub Copilot Chat and ask how to implement a unit test in the current backend project
+- Open GitHub Copilot Chat and ask where to implement a unit test in the current backend project
 
 ```
-@workspace how can I add a unit test in the current backend project?
+@workspace where can I add a unit test in the current backend project?
 ```
 
 </details>
