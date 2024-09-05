@@ -75,28 +75,5 @@ namespace WrightBrothersApi.Controllers
 
             return CreatedAtAction(nameof(GetById), new { id = plane.Id }, plane);
         }
-
-        [HttpPut("{id}")]
-        public ActionResult Update(int id, Plane updatedPlane)
-        {
-            var plane = Planes.FirstOrDefault(p => p.Id == id);
-            if (plane == null)
-            {
-                return NotFound();
-            }
-
-            if (string.IsNullOrWhiteSpace(updatedPlane.Name) || string.IsNullOrWhiteSpace(updatedPlane.Description))
-            {
-                return BadRequest("Name and Description are required.");
-            }
-
-            plane.Name = updatedPlane.Name;
-            plane.Description = updatedPlane.Description;
-            plane.LastUpdated = DateTime.UtcNow;
-
-            return Ok(new { message = "Plane updated successfully", plane });
-        }
-
-        
     }
 }
