@@ -11,5 +11,7 @@ namespace WrightBrothersApi.Models
         public string Description { get; set; }
 
         public int RangeInKm { get; set; }
+
+        public DateTime LastUpdated { get; set; } // New property
     }
 }
