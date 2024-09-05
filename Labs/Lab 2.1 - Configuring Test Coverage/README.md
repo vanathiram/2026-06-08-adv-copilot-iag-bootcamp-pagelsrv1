@@ -102,14 +102,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Make sure to run the tests with code coverage enabled, described by the steps provided by GitHub Copilot
-  - Run Tests with Code Coverage Enabled. Ensure your testing framework is set up to include code coverage. Use specific flags or configuration files to enable coverage reports. For example, in Jest, you might add the `--coverage` flag in your test script. 
-
-- How can I get insights into code coverage for my backend project?
-  - Get Insights into Code Coverage. After running your tests with coverage enabled, examine the generated coverage reports. These reports will show which lines of code were executed during testing and which were missed. Use these insights to identify untested parts of your codebase and improve your tests accordingly.
-
-- What tools or libraries can I use to display code coverage in the browser?
-  - Tools or Libraries to Display Code Coverage in the Browser. Use tools like `Codecov`, `Coveralls`, or local tools like `lcov` to visualize code coverage in the browser. These tools can generate interactive HTML reports from your coverage data, making it easier to see which files and lines are covered.
+- Follow GitHub Copilot's guidance on how to add a code coverage tool to your project.
 
 </details>
 
@@ -118,12 +111,13 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- The code coverage output is saved to a folder in the project.
+- The code coverage report output is saved to a folder in the project.
 
 - You can use the following command to serve the code coverage report in the browser (if you have Python installed):
 
   ```sh
-  python3 -m http.server --directory <code_coverage_directory>
+  npm install -g http-server
+  http-server <coveragereport_directory>
   ```
 
 - You can also open the `index.html` file in the browser to see the code coverage report
@@ -146,7 +140,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat and ask for insights on code coverage for the backend project
 
 ```
-@workspace how do I get insights on code coverage for my backend project and how do i display the code coverage in the browser?
+@workspace how do I get insights on code coverage for my backend project and how do i display the code coverage in the browser? Use the cobertura outlet
 ```
 
 - GitHub Copilot will provide a step by step guide that you can follow to gather coverage reporting for the WebApi project:
