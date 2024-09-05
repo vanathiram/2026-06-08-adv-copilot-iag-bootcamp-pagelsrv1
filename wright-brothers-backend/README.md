@@ -8,25 +8,14 @@ Before running the Wright Brothers API, you'll need to have the following instal
 
 - **.NET 8.0**: The project is built using the .NET 8.0 framework, so you'll need to have it installed on your machine. You can download it from the [.NET website](https://dotnet.microsoft.com/download/dotnet/8.0).
 
-## Getting Started
+## Running the backend API
 
 Follow these steps to get the backend API project up and running:
 
-1. **Navigate to the Project Directory**: Change into the project directory.
+1. **Run the Project**: Start the project.
 
     ```sh
     cd wright-brothers-api/WrightBrothersApi
-    ```
-
-2. **Restore Dependencies**: Restore the project dependencies.
-
-    ```sh
-    dotnet restore
-    ```
-
-3. **Run the Project**: Start the project.
-
-    ```sh
     dotnet run
     ```
 
