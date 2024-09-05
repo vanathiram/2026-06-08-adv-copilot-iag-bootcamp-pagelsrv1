@@ -1,6 +1,8 @@
-public class FlightRepository : IFlightRepository
+namespace WrightBrothersApi.Repositories
 {
-    private List<Flight> Flights = new List<Flight>
+    public class FlightRepository : IFlightRepository
+    {
+        private List<Flight> Flights = new List<Flight>
     {
         new Flight
         {
@@ -50,36 +52,37 @@ public class FlightRepository : IFlightRepository
 
     };
 
-    public List<Flight> GetAllFlights()
-    {
-        return Flights;
-    }
-
-    public Flight GetFlightById(int id)
-    {
-        return Flights.ElementAt(id);
-    }
-
-    public void AddFlight(Flight flight)
-    {
-        Flights.Add(flight);
-    }
-
-    public void UpdateFlight(Flight updatedFlight)
-    {
-        var flight = Flights.FirstOrDefault(f => f.Id == updatedFlight.Id);
-        if (flight != null)
+        public List<Flight> GetAllFlights()
         {
-            flight.FlightNumber = updatedFlight.FlightNumber;
-            flight.Origin = updatedFlight.Origin;
-            flight.Destination = updatedFlight.Destination;
-            flight.DepartureTime = updatedFlight.DepartureTime;
-            flight.ArrivalTime = updatedFlight.ArrivalTime;
-            flight.Status = updatedFlight.Status;
-            flight.FuelRange = updatedFlight.FuelRange;
-            flight.FuelTankLeak = updatedFlight.FuelTankLeak;
-            flight.FlightLogSignature = updatedFlight.FlightLogSignature;
-            flight.AerobaticSequenceSignature = updatedFlight.AerobaticSequenceSignature;
+            return Flights;
+        }
+
+        public Flight GetFlightById(int id)
+        {
+            return Flights.ElementAt(id);
+        }
+
+        public void AddFlight(Flight flight)
+        {
+            Flights.Add(flight);
+        }
+
+        public void UpdateFlight(Flight updatedFlight)
+        {
+            var flight = Flights.FirstOrDefault(f => f.Id == updatedFlight.Id);
+            if (flight != null)
+            {
+                flight.FlightNumber = updatedFlight.FlightNumber;
+                flight.Origin = updatedFlight.Origin;
+                flight.Destination = updatedFlight.Destination;
+                flight.DepartureTime = updatedFlight.DepartureTime;
+                flight.ArrivalTime = updatedFlight.ArrivalTime;
+                flight.Status = updatedFlight.Status;
+                flight.FuelRange = updatedFlight.FuelRange;
+                flight.FuelTankLeak = updatedFlight.FuelTankLeak;
+                flight.FlightLogSignature = updatedFlight.FlightLogSignature;
+                flight.AerobaticSequenceSignature = updatedFlight.AerobaticSequenceSignature;
+            }
         }
     }
 }

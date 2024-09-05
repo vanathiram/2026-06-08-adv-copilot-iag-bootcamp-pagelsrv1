@@ -1,10 +1,13 @@
-public interface IFlightRepository
+namespace WrightBrothersApi.Repositories
 {
-    List<Flight> GetAllFlights();
+    public interface IFlightRepository
+    {
+        List<Flight> GetAllFlights();
 
-    Flight GetFlightById(int id);
+        Flight GetFlightById(int id);
 
-    void AddFlight(Flight flight);
+        void AddFlight(Flight flight);
 
-    void UpdateFlight(Flight flight);
+        void UpdateFlight(Flight flight);
+    }
 }

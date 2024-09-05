@@ -382,9 +382,9 @@ namespace WrightBrothersApi.Tests
 
 <br/>
 
-## Task 3: Create new test class
+## Task 3: Create new test class based on existing test class
 
-Create a new test class for `FlightController` class using GitHub Copilot. Make sure to use the same coding style as the `PlanesControllerTests` class.
+Create a new test class for `FlightController` class using GitHub Copilot Chat. Make sure to use the same coding style as the `PlanesControllerTests` class.
 
 <br/>
 
@@ -427,7 +427,7 @@ Below you can find hints that can help you to solve the task at hand.
 - Open GitHub Copilot Chat and input the following prompt:
 
 ```
-Generate a scaffold with a single implemented test for class #file:FlightController. Use the same coding style as test class #file:PlanesControllerTests
+Generate a test class for #file:FlightController. Use the same coding style as test class #file:PlanesControllerTests
 ```
 
 - Copilot will generate a scaffold test class `FlightControllerTests` for the `FlightController` class. The scaffold will contain a single implemented test method and uses the same coding style as the `PlanesControllerTests` class.
