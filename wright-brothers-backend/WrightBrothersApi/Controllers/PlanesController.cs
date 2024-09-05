@@ -14,7 +14,7 @@ namespace WrightBrothersApi.Controllers
             _logger = logger;
         }
 
-        private static readonly List<Plane> Planes = new List<Plane>
+        private readonly List<Plane> Planes = new List<Plane>
         {
             new Plane
             {
