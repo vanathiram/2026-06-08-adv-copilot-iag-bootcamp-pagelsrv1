@@ -140,7 +140,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat and ask for insights on code coverage for the backend project
 
 ```
-@workspace how do I get insights on code coverage for my backend project and how do i display the code coverage in the browser? Use the cobertura outlet
+@workspace how do I get insights on test coverage for my backend project and how do i display the test coverage in the browser? Use the cobertura outlet
 ```
 
 - GitHub Copilot will provide a step by step guide that you can follow to gather coverage reporting for the WebApi project:
