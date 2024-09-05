@@ -10,7 +10,7 @@ Before running the Wright Brothers API, you'll need to have the following instal
 
 ## Getting Started
 
-Follow these steps to get the project up and running:
+Follow these steps to get the backend API project up and running:
 
 1. **Navigate to the Project Directory**: Change into the project directory.
 
