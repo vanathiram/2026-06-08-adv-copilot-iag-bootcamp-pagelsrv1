@@ -262,7 +262,7 @@ In this solution we will use GitHub Copilot Chat to generate all the test method
 - Press `Ctrl + A` to select all the content of the `PlanesController` class
 
 ```
-List all tests including edge cases for #selection. Only give me the name of the Test Method. Example TestName: GetById_ReturnsNotFound_WhenIdIsInvalid
+Create all the unit tests including edge cases for #selection. Use XUnit and FluentAssertions. Initialize the planecontroller inside every test method.
 ```
 
 > [!NOTE]

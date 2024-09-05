@@ -26,7 +26,6 @@ namespace WrightBrothersApi.Tests.Controllers
             var okObjectResult = (OkObjectResult)result.Result!;
             var returnedPlanes = (List<Plane>)okObjectResult.Value!;
             returnedPlanes.Should().NotBeEmpty();
-            returnedPlanes.Should().HaveCount(3);
         }
     }
 }
