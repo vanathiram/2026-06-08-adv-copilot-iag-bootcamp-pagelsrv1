@@ -253,7 +253,7 @@ Below you can find hints that can help you to solve the task at hand.
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
 
 <details>
-  <summary>Click to open Expert Solution 1</summary>
+  <summary>Click to open Expert Solution</summary>
 
 In this solution we will use GitHub Copilot Chat to generate all the test method names for the `PlanesController` class and after use GitHub Copilot Completions to implement the tests.
 
@@ -271,105 +271,112 @@ Create all the unit tests including edge cases for #selection. Use XUnit and Flu
 - Go to the `PlanesControllerTests.cs` file and paste all the generated test method names
 
 ```csharp
-public class PlanesControllerTests
+using System.Collections.Generic;
+using System.Linq;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Logging;
+using WrightBrothersApi.Controllers;
+using WrightBrothersApi.Models;
+using Xunit;
+using FluentAssertions;
+using Moq;
+
+namespace WrightBrothersApi.Tests
 {
-    private readonly ILogger<PlanesController> _logger;
-    private readonly PlanesController _planesController
-    public PlanesControllerTests()
+    public class PlanesControllerTests
     {
-        _logger = Substitute.For<ILogger<PlanesController>>();
-        _planesController = new PlanesController(_logger);
+        private readonly PlanesController _controller;
+        private readonly Mock<ILogger<PlanesController>> _loggerMock;
+
+        public PlanesControllerTests()
+        {
+            _loggerMock = new Mock<ILogger<PlanesController>>();
+            _controller = new PlanesController(_loggerMock.Object);
+        }
+
+        [Fact]
+        public void GetAll_ShouldReturnAllPlanes()
+        {
+            // Act
+            var result = _controller.GetAll();
+
+            // Assert
+            var okResult = result.Result as OkObjectResult;
+            okResult.Should().NotBeNull();
+            var planes = okResult.Value as List<Plane>;
+            planes.Should().NotBeNull();
+            planes.Should().HaveCount(3);
+        }
+
+        [Fact]
+        public void GetById_ShouldReturnPlane_WhenIdIsValid()
+        {
+            // Act
+            var result = _controller.GetById(1);
+
+            // Assert
+            var okResult = result.Result as OkObjectResult;
+            okResult.Should().NotBeNull();
+            var plane = okResult.Value as Plane;
+            plane.Should().NotBeNull();
+            plane.Id.Should().Be(1);
+        }
+
+        [Fact]
+        public void GetById_ShouldReturnNotFound_WhenIdIsInvalid()
+        {
+            // Act
+            var result = _controller.GetById(999);
+
+            // Assert
+            var notFoundResult = result.Result as NotFoundResult;
+            notFoundResult.Should().NotBeNull();
+        }
+
+        [Fact]
+        public void Post_ShouldAddPlane_WhenPlaneIsValid()
+        {
+            // Arrange
+            var newPlane = new Plane
+            {
+                Id = 4,
+                Name = "Wright Model B",
+                Year = 1910,
+                Description = "A further development of the Model A.",
+                RangeInKm = 50
+            };
+
+            // Act
+            var result = _controller.Post(newPlane);
+
+            // Assert
+            var createdAtActionResult = result.Result as CreatedAtActionResult;
+            createdAtActionResult.Should().NotBeNull();
+            var plane = createdAtActionResult.Value as Plane;
+            plane.Should().NotBeNull();
+            plane.Id.Should().Be(4);
+
+            // Verify the plane was added
+            var getAllResult = _controller.GetAll().Result as OkObjectResult;
+            var planes = getAllResult.Value as List<Plane>;
+            planes.Should().Contain(p => p.Id == 4);
+        }
+
+        [Fact]
+        public void Post_ShouldReturnBadRequest_WhenPlaneIsNull()
+        {
+            // Act
+            var result = _controller.Post(null);
+
+            // Assert
+            var badRequestResult = result.Result as BadRequestResult;
+            badRequestResult.Should().NotBeNull();
+        }
     }
-
-    // GetAll_ReturnsAllPlanes
-    // GetById_ReturnsOk_WithValidId
-    // GetById_ReturnsNotFound_WhenIdIsInvalid
-    // Post_ReturnsBadRequest_WhenPlaneIsNull
-    // Post_AddsPlane_WhenPlaneIsValid
-    // Post_ReturnsCreatedAtAction_WithValidPlane
-    // GetById_ThrowsException_WhenIdIsOutOfRange
-
 }
 ```
-
-- For every commented test method, press enter and Copilot will generate the test method for you.
-
-- Copilot will not always generate succeeding tests. If the test fails, ask Copilot to help you fix the failing tests.
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Expert Solution 2</summary>
-
-In this solution we will use GitHub Copilot Chat to generate all the test methods for specific methods of the `PlanesController` class e.g. `GetById`, `Post`, etc. You will also learn about `#file` to include another file in the context of the chat prompt.
-
-- Open GitHub Copilot Chat and input the following prompt:
-
-```
-Implement all unit tests with edge cases for `GetById` method from #file:PlanesController.cs. Implement them inside #file:PlanesControllerTests.cs and apply the same coding style as the GetAll_ReturnsListOfPlanes method
-```
-
-For `#file` you are required to select the file you want to include in the context of the chat prompt.
-
-<img src="../../Images/screenshot-addmissingtests.png" width="500">
-
-- Copilot will generate all the tests with edge cases for the `GetById` method and it used the `PlanesControllerTests.cs` file as a base for the new tests.
-
-```csharp
-[Fact]
-public void GetById_WithExistingId_ReturnsCorrectPlane()
-{
-    // Arrange
-    var expectedId = 1;
-    var expectedName = "Wright Flyer";
-
-    // Act
-    var result = _planesController.GetById(expectedId);
-
-    // Assert
-    var okObjectResult = (OkObjectResult)result.Result!;
-    var returnedPlane = (Plane)okObjectResult.Value!;
-    returnedPlane.Should().NotBeNull();
-    returnedPlane.Id.Should().Be(expectedId);
-    returnedPlane.Name.Should().Be(expectedName);
-}
-
-[Fact]
-public void GetById_WithNonExistingId_ReturnsNotFound()
-{
-    // Arrange
-    var nonExistingId = 999;
-
-    // Act
-    var result = _planesController.GetById(nonExistingId);
-
-    // Assert
-    result.Result.Should().BeOfType<NotFoundResult>();
-}
-
-[Fact]
-public void GetById_WithNegativeId_ReturnsNotFound()
-{
-    // Arrange
-    var negativeId = -1;
-
-    // Act
-    var result = _planesController.GetById(negativeId);
-
-    // Assert
-    result.Result.Should().BeOfType<NotFoundResult>();
-}
-```
-
-- Copy the test methods from GitHub Copilot Chat and paste them inside the `PlanesControllerTests.cs` file.
 
 - Run the tests and see if the tests succeed.
-
-- If the tests fail, ask Copilot to help you fix the failing tests.
-
-- Repeat the process for all the other methods of the `PlanesController` class.
 
 </details>
 
