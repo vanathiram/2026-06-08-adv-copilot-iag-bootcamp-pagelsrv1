@@ -262,7 +262,7 @@ In this solution we will use GitHub Copilot Chat to generate all the test method
 - Press `Ctrl + A` to select all the content of the `PlanesController` class
 
 ```
-Create all the unit tests including edge cases for #selection. Use XUnit and FluentAssertions. Initialize the planecontroller inside every test method.
+Create all the unit tests including edge cases for #selection. Use XUnit and FluentAssertions. Initialize the controller inside every test method.
 ```
 
 > [!NOTE]
