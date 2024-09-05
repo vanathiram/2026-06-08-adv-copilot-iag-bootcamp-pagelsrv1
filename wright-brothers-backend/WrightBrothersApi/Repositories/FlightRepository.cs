@@ -62,12 +62,14 @@ namespace WrightBrothersApi.Repositories
             return Flights.ElementAt(id);
         }
 
-        public void AddFlight(Flight flight)
+        public Flight AddFlight(Flight flight)
         {
             Flights.Add(flight);
+
+            return flight;
         }
 
-        public void UpdateFlight(Flight updatedFlight)
+        public Flight UpdateFlight(Flight updatedFlight)
         {
             var flight = Flights.FirstOrDefault(f => f.Id == updatedFlight.Id);
             if (flight != null)
@@ -83,6 +85,8 @@ namespace WrightBrothersApi.Repositories
                 flight.FlightLogSignature = updatedFlight.FlightLogSignature;
                 flight.AerobaticSequenceSignature = updatedFlight.AerobaticSequenceSignature;
             }
+
+            return flight;
         }
     }
 }

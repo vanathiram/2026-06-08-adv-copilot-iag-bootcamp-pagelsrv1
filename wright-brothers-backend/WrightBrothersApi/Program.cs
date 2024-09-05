@@ -1,5 +1,6 @@
 
 using Microsoft.Extensions.Diagnostics.HealthChecks;
+using WrightBrothersApi.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 

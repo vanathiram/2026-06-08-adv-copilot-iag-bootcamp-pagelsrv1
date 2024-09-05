@@ -6,8 +6,8 @@ namespace WrightBrothersApi.Repositories
 
         Flight GetFlightById(int id);
 
-        void AddFlight(Flight flight);
+        Flight AddFlight(Flight flight);
 
-        void UpdateFlight(Flight flight);
+        Flight UpdateFlight(Flight flight);
     }
 }
