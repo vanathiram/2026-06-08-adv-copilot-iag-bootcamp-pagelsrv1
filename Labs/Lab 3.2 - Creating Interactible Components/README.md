@@ -21,13 +21,10 @@ previous Lab 3.1 should have provided you with the necessary information to unde
 
 Use GitHub Copilot to create an Add Plane button component with different states provided by the UX Designers:
 
+- Create a button that is in the same style as the Planes List component
 - Button text is "Add Plane"
-- To the right of the text is a plus icon
-- Use a dark amber color palette
-- The background color turns darker when active
-- The button is elevated when hovered
-- The button is grayed out when disabled and not interactable
-- The button should navigate to the /add-plane route when clicked
+- Add a plus icon left of the text
+- Spacing on the top and bottom of the button
 - The button respects the accessibility guidelines
 
 <br/>
@@ -54,7 +51,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 - Make sure to use `@workspace` to make GitHub Copilot understand that it should generate a button component that matches the frontend project structure.
 
-- Copy the description of the button component with the different states provided by the UX Designers and paste it in the GitHub Copilot chat.
+- Use `#file` command to reference the `PlaneList.tsx` component to make GitHub Copilot understand the style of the button
 
 </details>
 
@@ -96,16 +93,13 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat and insert the following prompt:
 
   ```
-  @workspace create an Add Plane button component with different states provided by the UX Designers:
+  @workspace Create a button component and route the button to the add new plane page
 
+  - Create a button that is in the same style as #file:PlaneList.tsx
   - Button text is "Add Plane"
+  - Add a plus icon left of the text
+  - Spacing on the top and bottom of the button
   - The button respects the accessibility guidelines
-  - To the right of the text is a plus icon
-  - Use a dark amber color palette
-  - The background color turns darker when active
-  - The button is elevated when hovered
-  - The button is grayed out when disabled and not interactable
-  - The button should navigate to the /add-plane route when clicked
   ```
 
 - GitHub Copilot will suggest to create a button component with the different states provided by the UX Designers:
