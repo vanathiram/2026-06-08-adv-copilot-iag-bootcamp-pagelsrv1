@@ -96,7 +96,7 @@ Docker is a platform that allows you to develop, ship, and run applications in c
 
 - Open the Folder in a Dev Container:
 
-    - Click on the **Dev Container** button in the left panel of Visual Studio Code.
+    - Click on the **Dev Container** button in the left panel of Visual Studio Code or Green **Remote Development** icon in the bottom left corner.
 
     - Select **Open Folder in Container**.
         - Choose the repository folder you cloned, **Copilot-Advanced-Workshop**.
