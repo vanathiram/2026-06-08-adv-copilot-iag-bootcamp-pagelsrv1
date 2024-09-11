@@ -1,8 +1,14 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 
+type Plane = {
+  id: number;
+  name: string;
+  year: number;
+};
+
 type PlaneListProps = {
-  planes?: { id: number; name: string; }[];
+  planes?: Plane[];
 };
 
 const PlaneList: React.FC<PlaneListProps> = (props: PlaneListProps) => {
@@ -19,7 +25,6 @@ const PlaneList: React.FC<PlaneListProps> = (props: PlaneListProps) => {
   };
 
   const planes = props.planes || [];
-
 
   return (
     <div>
@@ -43,6 +48,8 @@ const PlaneList: React.FC<PlaneListProps> = (props: PlaneListProps) => {
                 {plane.name}
               </h3>{" "}
               {/* Vintage font and color */}
+              <p className="text-amber-700 text-sm mt-2">{plane.year}</p>{" "}
+              {/* Year styling */}
             </div>
           </li>
         ))}
