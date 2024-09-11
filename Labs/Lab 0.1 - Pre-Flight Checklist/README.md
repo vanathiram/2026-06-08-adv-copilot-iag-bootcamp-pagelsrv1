@@ -26,6 +26,8 @@ You can then use this codespace to work on the exercises in these workshops. ðŸ”
 
 If you have not already set up your development environment, you can follow the instructions below to set up a Codespace or Docker Container for your repository. You can choose either option to complete the exercises in this workshop.
 
+## Using GitHub Codespace
+
 ### What is a codespace?
 
 GitHub Codespaces is a feature that allows you to code directly in the browser. It provides a cloud-hosted development environment that you can access from anywhere, offering a fully featured setup to develop, build, and debug your applications. Since it is based on Visual Studio Code, you get all the powerful features of VS Code, including extensions, IntelliSense, and debugging.
@@ -47,6 +49,8 @@ GitHub Codespaces is a feature that allows you to code directly in the browser. 
 <img src="../../Images/screenshot-codespace-setup.png" width="700">
 
 Your Codespace is being created. After a few minutes, you will be able to see your Codespace in the browser.
+
+## Using Docker Container
 
 ### What is a Docker container?
 
