@@ -1,6 +1,6 @@
-# Lab 0.1 - Pre-Flight Checklist ✈ Setting up Local Development Environment
+# Lab 0.1 - Pre-Flight Checklist ✈ Setting up Development Environment
 
-It's your first day on the Wright Brothers team. The lead developer has sent you a link to the Wright Brothers project repository along with instructions to run the project locally using GitHub Codespace.
+It's your first day on the Wright Brothers team. The lead developer has sent you a link to the Wright Brothers project repository along with instructions to run the project locally using a GitHub Codespace or Docker Container.
 
 ## Estimated time to complete
 
@@ -9,24 +9,30 @@ It's your first day on the Wright Brothers team. The lead developer has sent you
 ## Learning Objectives
 
 - Getting familiar with GitHub Codespace
-- Set up a Codespace for your repository with specific extensions and configurations.
-    - Step 1: What is a codespace?
-    - Step 2: Create a codespace for repository
-    - Step 3: What is a Docker container?
-    - Step 4: Create a Container locally for repository
-    - Step 5: Verify Copilot Functionality
+    - Set up a Codespace for your repository with specific extensions and configurations.
+        - Step 1: What is a codespace?
+        - Step 2: Create a codespace for repository
+
+- Getting familiar with Docker Container
+    - Set up a Docker Container for your repository with specific extensions and configurations.
+        - Step 1: What is a Docker container?
+        - Step 2: Create a Container locally for repository
+
+- Verify Copilot Functionality
 
 You can then use this codespace to work on the exercises in these workshops. 🔨
 
 ## Setting up Development Environment
 
-### Task 1: What is a codespace?
+If you have not already set up your development environment, you can follow the instructions below to set up a Codespace or Docker Container for your repository. You can choose either option to complete the exercises in this workshop.
+
+### What is a codespace?
 
 GitHub Codespaces is a feature that allows you to code directly in the browser. It provides a cloud-hosted development environment that you can access from anywhere, offering a fully featured setup to develop, build, and debug your applications. Since it is based on Visual Studio Code, you get all the powerful features of VS Code, including extensions, IntelliSense, and debugging.
 
 - Each Codespace is hosted in a Docker container on a virtual machine, with options ranging from 2 to 32 cores, 8 to 64 GB RAM, and 32 to 128 GB storage. By default, Codespaces use an Ubuntu Linux image with common languages and tools, but you can customize it with any Linux distribution to meet your specific needs.
 
-### Task 2: 💻 Create a codespace in your repository
+### Create a codespace in your repository 💻
 
 - First, we are going to create a Codespace that you will use throughout this workshop.
 
@@ -42,11 +48,11 @@ GitHub Codespaces is a feature that allows you to code directly in the browser. 
 
 Your Codespace is being created. After a few minutes, you will be able to see your Codespace in the browser.
 
-### Task 3: What is a Docker container?
+### What is a Docker container?
 
 Docker is a platform that allows you to develop, ship, and run applications in containers. Containers are lightweight, standalone, and executable packages that include everything needed to run an application: code, runtime, system tools, libraries, and settings. Containers isolate applications from each other and from the underlying infrastructure, ensuring that they run consistently in any environment.
 
-### Task 4: 💻 Create a Container Locally for Repository
+### Create a Container Locally for Repository 💻
 
 #### Step-by-Step Instructions to Use the .devcontainer Locally
 
