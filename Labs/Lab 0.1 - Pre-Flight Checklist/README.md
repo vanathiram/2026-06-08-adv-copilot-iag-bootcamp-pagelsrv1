@@ -99,9 +99,9 @@ Docker is a platform that allows you to develop, ship, and run applications in c
     - Click on the **Dev Container** button in the left panel of Visual Studio Code.
 
     - Select **Open Folder in Container**.
-        - Choose the repository folder you cloned.
+        - Choose the repository folder you cloned, **Copilot-Advanced-Workshop**.
 
-    - The container will be built and started. This may take a few minutes.
+    - The container is being built and started. This process may take a few minutes, so thank you for your patience!
 
 #### Configuration Files Overview
 
@@ -118,7 +118,7 @@ cd wright-brothers-frontend && npm install && npx playwright install-deps && npx
 ```
 
 > [!NOTE]
-> The Dev Container extension will build the container based on the Dockerfile in the repository. Be patient; this may take a few minutes.
+> The Dev Container extension will build the container based on the Dockerfile in the repository. This process may take a few minutes, so thank you for your patience!
 
 #### Access the Application
 
