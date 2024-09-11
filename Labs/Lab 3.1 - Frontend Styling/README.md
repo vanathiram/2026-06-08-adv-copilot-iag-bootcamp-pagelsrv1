@@ -124,7 +124,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Use the `@workspace` command and describe the changes you want to make to the subtitle
+- Frontend technology evolves rapidly and you might not be familiar with the technology used in the project. Ask GitHub Copilot to help you understand the frontend project structure and the technology used.
 
 </details>
 
@@ -133,7 +133,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Frontend technology evolves rapidly and you might not be familiar with the technology used in the project. Ask GitHub Copilot to help you understand the frontend project structure and the technology used.
+- Use the `@workspace` command and describe the changes you want to make to the subtitle
 
 </details>
 
@@ -151,13 +151,13 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat and insert the following prompt:
 
   ```
-  @workspace Change colors and contrast of the subtitle in the banner
+  @workspace Change the subtitle on the homepage to make it easier to read for people with bad eyesight. Show me the exact HTML that I need to change.
   ```
 
-- GitHub understands that the subtitle is too dark on the dark background and suggests a lighter color for the subtitle
+- To make the subtitle on the homepage easier to read for people with bad eyesight, you can increase the font size and change the color to a higher contrast. Here is the exact HTML you need to change in the `wright-brothers-frontend/src/components/Banner.tsx` component.
 
   ```html
-  <p className="text-xl leading-8 text-amber-100">
+  <p className="text-xl leading-8 text-amber-500">
     Journey back to where it all began with the Wright Brothers' historic
     flights.
   </p>
@@ -172,6 +172,15 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - GitHub Copilot will explain that the classes are from the TailwindCSS library and that you can use them to style the components.
 
 - Now, replace the `<p>` element for the subtitle with the generated code
+
+  ```html
+  <p className="text-2xl leading-10 text-amber-100">
+    Journey back to where it all began with the Wright Brothers' historic
+    flights.
+  </p>
+  ```
+
+- This increases the font size to `text-2xl`, the line height to `leading-10`, and changes the text color to `text-amber-100` for better readability.
 
 - Open the browser and check if the subtitle has a better contrast with the background
 
