@@ -322,7 +322,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button
 
   ```
-  @workspace create a form in the add plane page. The form fields are based #file:plane.ts model. Also include validation andsubmit button. There should be a submit button that logs the form data to the console
+  @workspace create a form in the add plane page. The form fields are based #file:plane.ts model. Validate the form fields and display the error messages below the input fields. There should be a submit button that validates the form and logs the form data to the console
   ```
 
 - Make sure to reference `#file:plane.ts` in the prompt. This tells GitHub Copilot to use the plane model defined in the plane.ts file to generate the form fields.
