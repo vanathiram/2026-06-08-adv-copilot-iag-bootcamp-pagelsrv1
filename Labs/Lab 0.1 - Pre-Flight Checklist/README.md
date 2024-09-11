@@ -135,7 +135,7 @@ cd wright-brothers-frontend && npm install && npx playwright install-deps && npx
 
 
 ## Goal
-By the end of this lab, you will be familiar with GitHub Codespaces and GitHub Copilot.
+By the end of this lab, you will be familiar with GitHub Codespaces or Docker Containers and GitHub Copilot.
 
 ## Hints
 
