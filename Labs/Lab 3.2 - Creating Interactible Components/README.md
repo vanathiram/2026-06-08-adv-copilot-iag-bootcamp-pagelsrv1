@@ -186,7 +186,6 @@ Create a new page for adding a new plane to the application:
 - The page should contain a form to add a new plane.
 - The form should contain validation and the user should be able to submit the form.
 - The page should be styled to match the design of the application.
-- The form should not submit yet as the backend is not implemented yet.
 
 <br/>
 
@@ -223,7 +222,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- After adding the empty page, ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button. Also tell Copilot that there should be no submit yet as we don't have the backend yet.
+- After adding the empty page, ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button.
 
 </details>
 
@@ -323,7 +322,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button
 
   ```
-  @workspace create a form in the add plane page. The form fields are based #file:plane.ts model. Also include validation andsubmit button. There should be submit yet as we don't have thebackend yet.
+  @workspace create a form in the add plane page. The form fields are based #file:plane.ts model. Also include validation andsubmit button. There should be a submit button that logs the form data to the console
   ```
 
 - Make sure to reference `#file:plane.ts` in the prompt. This tells GitHub Copilot to use the plane model defined in the plane.ts file to generate the form fields.
