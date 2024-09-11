@@ -179,14 +179,14 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-## Task 2: Create Add Plane Page
+## Task 2: Create an Add Plane Form
 
 Create a new page for adding a new plane to the application:
 
 - The page should contain a form to add a new plane.
 - The form should contain validation and the user should be able to submit the form.
-- The form should not submit yet as the backend is not implemented yet.
 - The page should be styled to match the design of the application.
+- The form should not submit yet as the backend is not implemented yet.
 
 <br/>
 
@@ -251,6 +251,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <details>
   <summary>Click to open Expert Solution</summary>
 
+- Important in this solution we are going to break the task into smaller tasks and solve them one by one.
+
+- Let's start by creating an empty page for adding a new plane and making it accessible via the /add-plane route
+
 - Open GitHub Copilot Chat and insert the following prompt:
 
   ```
@@ -259,7 +263,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 - GitHub Copilot will provide a step-by-step guide on how to create the new page accessible via the /add-plane route:
 
-  1. Create the New Page Component: Create a new file named AddPlanePage.tsx in the wright-brothers-frontend/src/pages/ directory. This file will contain the component for the new page.
+  1. Create the New Page Component: Create a new file named `AddPlanePage.tsx` in the wright-brothers-frontend/src/pages/ directory. This file will contain the component for the new page.
 
   2. Implement the AddPlanePage Component: In the AddPlanePage.tsx file, implement the basic structure of the page component.
 
@@ -578,6 +582,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
     );
   }
   ```
+
+- Replace the HTML content of the `AddPlanePage.tsx` file with the generated code
+
+- Run the frontend application to check if the form is styled to match the design of the `PlaneList.tsx` component
 
 </details>
 
