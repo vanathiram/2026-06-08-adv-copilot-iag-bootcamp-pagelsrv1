@@ -30,8 +30,6 @@ Use GitHub Copilot to create an Add Plane button component with different states
 - The button should navigate to the /add-plane route when clicked
 - The button respects the accessibility guidelines
 
-The UX Designed also provided the following images of the look and feel of the button:
-
 <br/>
 
 ---
