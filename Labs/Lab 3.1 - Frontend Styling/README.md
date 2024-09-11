@@ -362,7 +362,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat and insert the following prompt:
 
   ```
-  @workspace Change the list of planes to a grid layout
+  @workspace Change the list of planes to a grid layout. Make sure that it is responsive for different screen sizes.
   ```
 
 - GitHub Copilot will suggest to change the list of planes to a grid layout inside the `wright-brothers-frontend/src/components/PlaneList.tsx` component:
