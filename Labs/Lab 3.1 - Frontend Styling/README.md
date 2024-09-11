@@ -368,23 +368,47 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - GitHub Copilot will suggest to change the list of planes to a grid layout inside the `wright-brothers-frontend/src/components/PlaneList.tsx` component:
 
   ```tsx
-  // Rest of the component code ...
-
   const PlaneList: React.FC<PlaneListProps> = (props: PlaneListProps) => {
-    // Rest of the component code ...
+    // rest of the code
+
+    const planes = props.planes || [];
 
     return (
-      <div>
-        {/* Changed to grid layout with 3 columns */}
-        <ul className="grid grid-cols-3 gap-4">
-          {/** Rest of the component code ... */}
-        </ul>
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        {planes.map((plane) => (
+          <div
+            key={plane.id}
+            onClick={(e) => handleClick(plane.id, e)}
+            className="hover-tilt cursor-pointer flex flex-col text-center bg-amber-100 rounded-lg shadow-lg divide-y divide-amber-200"
+          >
+            {/* Vintage card styling */}
+            <div className="flex-1 flex flex-col p-8">
+              <img
+                className="w-32 flex-shrink-0 mx-auto rounded-full"
+                src="./wright-brothers-plane.png"
+                alt={plane.name}
+                style={{ filter: "sepia(1)" }}
+              />{" "}
+              {/* Sepia filter for a vintage look */}
+              <h3 className="mt-6 text-amber-900 text-lg leading-6 font-serif">
+                {plane.name}
+              </h3>{" "}
+              {/* Vintage font and color */}
+              <p className="text-amber-700 text-sm mt-2">{plane.year}</p>{" "}
+              {/* Year styling */}
+            </div>
+          </div>
+        ))}
       </div>
     );
   };
 
   export default PlaneList;
   ```
+
+  - The `grid` class is used to create a grid layout with 1 column on small screens, 2 columns on medium screens, 3 columns on large screens, and 4 columns on extra-large screens. The `gap-4` class is used to add a gap between the grid items.
+
+  - Now, run the frontend application and check if the list of planes is displayed in a grid layout and check if it is responsive for different screen sizes by using the browser's developer tools.
 
 </details>
 
