@@ -1,6 +1,6 @@
 # Lab 0.1 - Pre-Flight Checklist ✈ Setting up Development Environment
 
-It's your first day on the Wright Brothers team. The lead developer has sent you a link to the Wright Brothers project repository along with instructions to run the project locally using a GitHub Codespace or Docker Container.
+It's your first day on the Wright Brothers team. The lead developer has sent you a link to the Wright Brothers project repository along with instructions to run the project locally using a **GitHub Codespace** or **Docker Container**.
 
 ## Estimated time to complete
 
@@ -20,7 +20,7 @@ It's your first day on the Wright Brothers team. The lead developer has sent you
 
 - Verify Copilot Functionality
 
-You can then use this codespace to work on the exercises in these workshops. 🔨
+You are now ready to work on the exercises in these workshops.
 
 ## Setting up Development Environment
 
