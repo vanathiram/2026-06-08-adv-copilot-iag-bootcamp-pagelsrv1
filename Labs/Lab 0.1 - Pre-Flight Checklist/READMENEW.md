@@ -92,10 +92,12 @@ Docker is a platform that allows you to develop, ship, and run applications in c
 
 - Open the Folder in a Dev Container:
 
-    - Click on the green button in the bottom-left corner of Visual Studio Code.
+    - Click on the **Dev Container** button in the left panel of Visual Studio Code.
 
-    - Select Remote-Containers: Open Folder in Container....
-Choose the repository folder you cloned.
+    - Select **Open Folder in Container**.
+        - Choose the repository folder you cloned.
+
+    - The container will be built and started. This may take a few minutes.
 
 #### Configuration Files Overview
 
@@ -110,6 +112,10 @@ Choose the repository folder you cloned.
 ```bash
 cd wright-brothers-frontend && npm install && npx playwright install-deps && npx playwright install
 ```
+
+> [!NOTE]
+> The Dev Container extension will build the container based on the Dockerfile in the repository. Be patient; this may take a few minutes.
+
 #### Access the Application
 
 - Ports defined in forwardPorts will be forwarded to your local machine, allowing you to access the application running in the container via localhost.
