@@ -52,9 +52,9 @@ Your Codespace is being created. After a few minutes, you will be able to see yo
 
 Docker is a platform that allows you to develop, ship, and run applications in containers. Containers are lightweight, standalone, and executable packages that include everything needed to run an application: code, runtime, system tools, libraries, and settings. Containers isolate applications from each other and from the underlying infrastructure, ensuring that they run consistently in any environment.
 
-### Create a Container Locally for Repository 💻
+### Create a Docker Container Locally for Repository 💻
 
-#### Step-by-Step Instructions to Use the .devcontainer Locally
+- First, we are going to create a Docker Container that you will use throughout this workshop.
 
 **Ensure Prerequisites:**
 
