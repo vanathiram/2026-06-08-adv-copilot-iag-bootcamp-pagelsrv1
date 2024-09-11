@@ -261,6 +261,14 @@ Below you can find the solution to the task. The expert solution is a step-by-st
   @workspace create a new empty page for adding a new plane and make it accessible via the /add-plane route
   ```
 
+- With this prompt GitHub Copilot gives a very generic solution, even giving wrong suggestions. We need to give GitHub Copilot a bit more information to generate the correct code.
+
+- Open GitHub Copilot Chat and insert the same prompt and reference the `App.tsx` file, because that is where the routes are defined:
+
+  ```
+  @workspace create a new empty page for adding a new plane and make it accessible via the /add-plane route. #file:App.tsx
+  ```
+
 - GitHub Copilot will provide a step-by-step guide on how to create the new page accessible via the /add-plane route:
 
   1. Create the New Page Component: Create a new file named `AddPlanePage.tsx` in the wright-brothers-frontend/src/pages/ directory. This file will contain the component for the new page.
