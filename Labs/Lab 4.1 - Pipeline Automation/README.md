@@ -200,7 +200,7 @@ Below you can find an expert solution to the task at hand.
 
 ## Task 2: Automate the build process for the frontend application
 
-In this task, you will create another build pipeline for the frontend application. This pipeline contain some additional steps compared to the backend pipeline, like uploading the build files as an artifact and deploying it to GitHub Pages.
+In this task, you will create another build pipeline for the frontend application. This pipeline contain some additional steps compared to the backend pipeline, like uploading the build files as an artifact.
 
 Create a build pipeline for the frontend application using GitHub Copilot. The build pipeline should do the following:
 - Install dependencies
