@@ -13,22 +13,28 @@ try {
     
     # Iterate over each state entry
     foreach ($state in $states) {
-        # The country code is in the 2nd element of each state array
-        $countryCode = $state[2]
+        # The country is the 2nd element in each state array
+        $country = $state[2]
         
-        if ($countryCode) {
-            if ($countryAirplaneCount.ContainsKey($countryCode)) {
-                $countryAirplaneCount[$countryCode]++
+        if ($country) {
+            if ($countryAirplaneCount.ContainsKey($country)) {
+                $countryAirplaneCount[$country]++
             } else {
-                $countryAirplaneCount[$countryCode] = 1
+                $countryAirplaneCount[$country] = 1
             }
         }
     }
     
-    # Print the aggregated results
-    foreach ($country in $countryAirplaneCount.Keys) {
-        Write-Output "$country - $($countryAirplaneCount[$country])"
-    }
+    # Convert the aggregation results to JSON
+    $jsonResult = $countryAirplaneCount | ConvertTo-Json
+    
+    # Define the output file path
+    $outputFilePath = "AirplanesPerCountry.json"
+    
+    # Save the JSON to a file
+    $jsonResult | Out-File -FilePath $outputFilePath -Encoding utf8
+    
+    Write-Output "Aggregation results saved to $outputFilePath"
     
 } catch {
     Write-Error "Error fetching flight data: $_"
