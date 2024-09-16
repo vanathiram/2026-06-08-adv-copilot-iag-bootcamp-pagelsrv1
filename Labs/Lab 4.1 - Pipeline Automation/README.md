@@ -200,7 +200,7 @@ Below you can find an expert solution to the task at hand.
 
 ## Task 2: Automate the build process for the frontend application
 
-In this task, you will create another build pipeline for the frontend application. This pipeline contain some additional steps compared to the backend pipeline, like uploading the build files as an artifact.
+In this task, you will create another build pipeline for the frontend application. This pipeline contain some additional steps compared to the backend pipeline.
 
 Create a build pipeline for the frontend application using GitHub Copilot. The build pipeline should do the following:
 - Install dependencies
@@ -208,7 +208,6 @@ Create a build pipeline for the frontend application using GitHub Copilot. The b
 - Install Playwright dependencies
 - Run the playwright tests
 - Build the frontend project for production
-- Upload the build files as an artifact to the pipeline
 
 <br/>
 
@@ -273,7 +272,6 @@ Below you can find an expert solution to the task at hand.
   - Install Playwright dependencies
   - Run the playwright tests
   - Build the frontend project for production
-  - Upload the build files as an artifact to the pipeline
   ```
 
 - GitHub Copilot will suggest the following YAML file:
@@ -321,12 +319,6 @@ Below you can find an expert solution to the task at hand.
         - name: Build frontend project for production
           run: npm run build:prod
           working-directory: wright-brothers-frontend
-
-        - name: Upload build files as artifact
-          uses: actions/upload-artifact@v3
-          with:
-            name: frontend-build
-            path: wright-brothers-frontend/dist
   ```
 
 - Create a new file `.github/workflows/frontend-build.yml` with the suggested YAML file in the root of your repository.
