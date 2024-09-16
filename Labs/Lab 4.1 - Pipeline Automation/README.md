@@ -97,6 +97,15 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
+- Tell GitHub Copilot explicitily that the backend project is a .NET 8.0 project. This will help GitHub Copilot to suggest the correct commands to build and test the project.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 3</summary>
+
 - Make sure to run the pipeline locally using `act` to ensure that it works as expected.
 
 </details>
@@ -195,8 +204,8 @@ In this task, you will create another build pipeline for the frontend applicatio
 
 Create a build pipeline for the frontend application using GitHub Copilot. The build pipeline should do the following:
 - Install dependencies
-- Build the frontend project for production
 - Run the tests
+- Build the frontend project for production
 - Upload the build files as an artifact to the pipeline
 
 <br/>
@@ -233,7 +242,7 @@ Below you can find hints that can help you to solve the task at hand.
   <summary>Click to open Hint 3</summary>
 
 
-- Ask GitHub Copilot how and where the pipelines are running and how to see the results.
+- Make sure to run the pipeline locally using `act` to ensure that it works as expected.
 
 </details>
 
@@ -258,8 +267,8 @@ Below you can find an expert solution to the task at hand.
   ```
   @workspace Create a build pipeline for the frontend application. The build pipeline should do the following:
   - Install dependencies
-  - Build the frontend project for production
   - Run the tests
+  - Build the frontend project for production
   - Upload the build files as an artifact to the pipeline
   ```
 
@@ -307,23 +316,15 @@ Below you can find an expert solution to the task at hand.
 
 - Create a new file `.github/workflows/frontend-pipeline.yaml` with the suggested YAML file in the root of your repository.
 
-- Make sure to commit the `.github/workflows` directory to the `main` branch.
+- Now you will run the pipeline locally using `act`. Act is a tool that allows you to run GitHub Actions locally. It's already installed for your current environment. If you are using your local machine, you can install it by following the instructions on the [https://nektosact.com/installation/index.html](https://nektosact.com/installation/index.html).
 
-- Open the terminal and run the following command to push the changes to the remote repository:
+- Let's now run the frontend pipeline locally using the following command:
 
   ```bash
-  git add .github/workflows/frontend-pipeline.yaml
-  git commit -m "Add frontend build pipeline"
-  git push origin main
+  act -W .github/workflows/frontend-pipeline.yaml --quiet
   ```
 
-- Ask GitHub Copilot how and where the workflows are running and how to see the results.
-
-- Follow the instructions to see the results of the workflows.
-
-- You should now see an overview of all the workflows that have been run, including the backend build pipeline.
-
-- To see the build artifacts, click on the latest build in the Actions tab and download the artifacts.
+- ✔️ All the steps in the pipeline should run successfully.
 
 </details>
 
