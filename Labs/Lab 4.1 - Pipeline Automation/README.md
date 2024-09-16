@@ -175,14 +175,14 @@ Below you can find an expert solution to the task at hand.
 
  - Note: GitHub Copilot managed to create this pipeline by reading the README.md file of the backend project, to analyse it's a .NET 8.0 project and the information about building and testing the project.
 
-- Create a new file `.github/workflows/backend-pipeline.yaml` with the suggested YAML file in the root of your repository.
+- Create a new file `.github/workflows/backend-build.yml` with the suggested YAML file in the root of your repository.
 
 - Now you will run the pipeline locally using `act`. Act is a tool that allows you to run GitHub Actions locally. It's already installed for your current environment. If you are using your local machine, you can install it by following the instructions on the [https://nektosact.com/installation/index.html](https://nektosact.com/installation/index.html).
 
 - Let's now run the backend pipeline locally using the following command:
 
   ```bash
-  act -W .github/workflows/backend-pipeline.yaml --quiet
+  act -W .github/workflows/backend-build.yml --quiet
   ```
 
 - ✔️ All the steps in the pipeline should run successfully.
@@ -204,7 +204,9 @@ In this task, you will create another build pipeline for the frontend applicatio
 
 Create a build pipeline for the frontend application using GitHub Copilot. The build pipeline should do the following:
 - Install dependencies
-- Run the tests
+- Install Playwright
+- Install Playwright dependencies
+- Run the playwright tests
 - Build the frontend project for production
 - Upload the build files as an artifact to the pipeline
 
@@ -267,7 +269,9 @@ Below you can find an expert solution to the task at hand.
   ```
   @workspace Create a build pipeline for the frontend application. The build pipeline should do the following:
   - Install dependencies
-  - Run the tests
+  - Playwright Install
+  - Install Playwright dependencies
+  - Run the playwright tests
   - Build the frontend project for production
   - Upload the build files as an artifact to the pipeline
   ```
@@ -275,10 +279,13 @@ Below you can find an expert solution to the task at hand.
 - GitHub Copilot will suggest the following YAML file:
 
   ```yaml
-  name: Frontend Build and Deploy
+  name: Frontend Build Pipeline
 
   on:
     push:
+      branches:
+        - main
+    pull_request:
       branches:
         - main
 
@@ -287,11 +294,11 @@ Below you can find an expert solution to the task at hand.
       runs-on: ubuntu-latest
 
       steps:
-        - name: Checkout repository
-          uses: actions/checkout@v2
+        - name: Checkout code
+          uses: actions/checkout@v3
 
         - name: Set up Node.js
-          uses: actions/setup-node@v2
+          uses: actions/setup-node@v3
           with:
             node-version: '18'
 
@@ -299,29 +306,37 @@ Below you can find an expert solution to the task at hand.
           run: npm install
           working-directory: wright-brothers-frontend
 
-        - name: Build the project for production
-          run: npm run build:prod
+        - name: Playwright Install
+          run: npx playwright install
           working-directory: wright-brothers-frontend
 
-        - name: Run tests
+        - name: Install Playwright dependencies
+          run: npx playwright install-deps
+          working-directory: wright-brothers-frontend
+
+        - name: Run Playwright tests
           run: npm run test-ct
           working-directory: wright-brothers-frontend
 
-        - name: Upload build artifacts
-          uses: actions/upload-artifact@v2
+        - name: Build frontend project for production
+          run: npm run build:prod
+          working-directory: wright-brothers-frontend
+
+        - name: Upload build files as artifact
+          uses: actions/upload-artifact@v3
           with:
-            name: build-artifacts
+            name: frontend-build
             path: wright-brothers-frontend/dist
   ```
 
-- Create a new file `.github/workflows/frontend-pipeline.yaml` with the suggested YAML file in the root of your repository.
+- Create a new file `.github/workflows/frontend-build.yml` with the suggested YAML file in the root of your repository.
 
 - Now you will run the pipeline locally using `act`. Act is a tool that allows you to run GitHub Actions locally. It's already installed for your current environment. If you are using your local machine, you can install it by following the instructions on the [https://nektosact.com/installation/index.html](https://nektosact.com/installation/index.html).
 
 - Let's now run the frontend pipeline locally using the following command:
 
   ```bash
-  act -W .github/workflows/frontend-pipeline.yaml --quiet
+  act -W .github/workflows/frontend-build.yml --quiet
   ```
 
 - ✔️ All the steps in the pipeline should run successfully.
