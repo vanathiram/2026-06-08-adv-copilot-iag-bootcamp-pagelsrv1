@@ -124,6 +124,8 @@ Below you can find an expert solution to the task at hand.
   - Install dependencies
   - Build the backend project
   - Run the tests
+
+  The backend project is a .NET 8.0 project.
   ```
 
 - GitHub Copilot will suggest the following YAML file:
