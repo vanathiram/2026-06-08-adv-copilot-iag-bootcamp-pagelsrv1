@@ -66,7 +66,12 @@ How do I run GitHub Action workflows and where can I find the results?
 
 ## Task 1: Automate the build process for the backend application
 
-Create a build and testing pipeline for the backend application that installs dependencies, builds the backend project, and runs the tests. Consider how to integrate automated tests into the GitHub Actions workflow to ensure code quality before deployment and explore setting up continuous deployment to automatically deploy successful builds to the production server.
+Create a build and testing pipeline for the backend application. The pipeline should automate the following:
+- Install dependencies
+- Builds the backend project
+- Run the tests
+
+Consider using GitHub Actions for the workflow to ensure code quality before deployment.
 
 <br/>
 
@@ -157,30 +162,21 @@ Below you can find an expert solution to the task at hand.
         run: dotnet test --no-build wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj
   ```
 
-> [!NOTE]
-> GitHub Copilot managed to create this pipeline by reading the README.md file of the backend project, to analyse it's a .NET 8.0 project and the information about building and testing the project.
+ - Note: GitHub Copilot managed to create this pipeline by reading the README.md file of the backend project, to analyse it's a .NET 8.0 project and the information about building and testing the project.
 
 - Create a new file `.github/workflows/backend-pipeline.yaml` with the suggested YAML file in the root of your repository.
 
-- Make sure to commit the `.github/workflows` directory to the `main` branch.
+- Now you will run the pipeline locally using `act`. Act is a tool that allows you to run GitHub Actions locally. It's already installed for your current environment. If you are using your local machine, you can install it by following the instructions on the [https://nektosact.com/installation/index.html](https://nektosact.com/installation/index.html).
 
-- Open the terminal and run the following command to push the changes to the remote repository:
+- Let's now run the backend pipeline locally using the following command:
 
   ```bash
-  git add .github/workflows/backend-pipeline.yaml
-  git commit -m "Add backend build pipeline"
-  git push origin main
+  act -W .github/workflows/backend-pipeline.yaml --quiet
   ```
 
-- Visit the Actions tab in your GitHub repository to see the build pipeline in action.
+- ✔️ All the steps in the pipeline should run successfully.
 
-- Go to url `https://github.com/Technical-Bootcamp/<Your_repository>/actions`
-
-Replace `<Your_repository>` with the name of your repository.
-
-- You should now see an overview of all the workflows that have been run, including the backend build pipeline.
-
-//TODO Screenshot of this page
+- An alternative way to run the pipeline is to push the changes to the remote repository and see the pipeline in action.
 
 </details>
 
