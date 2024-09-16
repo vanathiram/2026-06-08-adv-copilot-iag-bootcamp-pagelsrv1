@@ -12,14 +12,7 @@ RUN apt-get install -y nodejs
 RUN apt-get update && apt-get install -y python3 python3-pip
 
 # Install act to run GitHub Actions locally
-RUN curl -s https://api.github.com/repos/nektos/act/releases/latest \
-    | grep "browser_download_url.*linux_amd64.tar.gz" \
-    | cut -d : -f 2,3 \
-    | tr -d \" \
-    | wget -qi - \
-    && tar -xzf act_Linux_x86_64.tar.gz \
-    && mv act /usr/local/bin/ \
-    && rm act_Linux_x86_64.tar.gz
+RUN curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/nektos/act/master/install.sh | sudo bash
 
 # [Optional] Uncomment this section to install additional OS packages.
 # RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \
