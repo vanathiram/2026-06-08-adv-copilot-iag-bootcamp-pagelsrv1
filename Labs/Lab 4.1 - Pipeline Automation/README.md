@@ -68,8 +68,8 @@ How do I run GitHub Action workflows and where can I find the results?
 
 Create a build and testing pipeline for the backend application. The pipeline should automate the following:
 - Install dependencies
-- Builds the backend project
 - Run the tests
+- Build the backend project
 
 Consider using GitHub Actions for the workflow to ensure code quality before deployment.
 
@@ -122,8 +122,8 @@ Below you can find an expert solution to the task at hand.
   ```
   @workspace Create a build pipeline for the backend application. The build pipeline should do the following:
   - Install dependencies
-  - Build the backend project
   - Run the tests
+  - Build the backend project
 
   The backend project is a .NET 8.0 project.
   ```
