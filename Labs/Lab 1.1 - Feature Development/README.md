@@ -207,6 +207,18 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <details>
   <summary>Click to open Expert Solution</summary>
 
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 1.1 - Task 1 Video](../../Videos/Lab1.1-Task1-thumbnail.png)](../../Videos/Lab1.1-Task1.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
+
 - Open GitHub Copilot Chat and type the following question:
 
   ```sh
