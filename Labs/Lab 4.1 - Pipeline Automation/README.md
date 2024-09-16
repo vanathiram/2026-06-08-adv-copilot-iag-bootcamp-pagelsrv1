@@ -97,7 +97,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Make sure to commit the `.github/workflows` directory to the `main` branch. Visit the Actions tab in your GitHub repository to see the build pipeline in action.
+- Make sure to run the pipeline locally using `act` to ensure that it works as expected.
 
 </details>
 
