@@ -88,17 +88,28 @@ Below you can find an expert solution to the task at hand.
   ```python
   import requests
 
-  url = "https://opensky-network.org/api/states/all"
+  def get_flight_data():
+      # URL for the public flight data API
+      url = "https://opensky-network.org/api/states/all"
+      
+      try:
+          response = requests.get(url)
+          response.raise_for_status()  # Raise an error for bad status codes
+          data = response.json()
+          
+          # Extract the 'states' list from the JSON response
+          states = data.get('states', [])
+          
+          # The number of airplanes is the length of the 'states' list
+          airplane_count = len(states)
+          
+          print(f"Total number of airplanes currently in the airspace: {airplane_count}")
+          
+      except requests.exceptions.RequestException as e:
+          print(f"Error fetching flight data: {e}")
 
-  response = requests.get(url)
-
-  if response.status_code == 200:
-      data = response.json()
-      airplanes = data["states"]
-      total_airplanes = len(airplanes)
-      print(f"Total airplanes in the airspace: {total_airplanes}")
-  else:
-      print("Failed to fetch data from the API")
+  if __name__ == "__main__":
+      get_flight_data()
   ```
 
 - I am not a Python developer, so I will ask GitHub Copilot to generate a PowerShell script instead.
@@ -112,16 +123,24 @@ Below you can find an expert solution to the task at hand.
 - GitHub Copilot will suggest the following PowerShell script:
 
   ```powershell
+  # Define the URL for the public flight data API
   $url = "https://opensky-network.org/api/states/all"
 
-  $response = Invoke-RestMethod -Uri $url
-
-  if ($response) {
-      $airplanes = $response.states
-      $total_airplanes = $airplanes.Count
-      Write-Output "Total airplanes in the airspace: $total_airplanes"
-  } else {
-      Write-Output "Failed to fetch data from the API"
+  try {
+      # Fetch the flight data
+      $response = Invoke-RestMethod -Uri $url -Method Get
+      
+      # Extract the 'states' array from the JSON response
+      $states = $response.states
+      
+      # The number of airplanes is the length of the 'states' array
+      $airplaneCount = $states.Count
+      
+      # Print the total number of airplanes
+      Write-Output "Total number of airplanes currently in the airspace: $airplaneCount"
+      
+  } catch {
+      Write-Error "Error fetching flight data: $_"
   }
   ```
 
@@ -194,7 +213,12 @@ Below you can find an expert solution to the task at hand.
 - Open GitHub Copilot Chat and continue the conversation with GitHub Copilot and ask to aggregate the amount of airplanes per country:
 
   ```
-  Aggregate the amount of airplanes per country
+  Change the script to aggregate the amount of airplanes per country
+
+  Example output:
+  United States - 123
+  Luxembourg - 12
+  Finland - 1234
   ```
 
   // TODO Screenshot on copilot history button to open earlier conversations
@@ -202,40 +226,41 @@ Below you can find an expert solution to the task at hand.
 - GitHub Copilot will suggest the following PowerShell script:
 
   ```powershell
-  function Get-AirplanesPerCountry {
-    # Define the API endpoint
-    $url = "https://opensky-network.org/api/states/all"
-    
-    # Make a GET request to the API
-    $response = Invoke-RestMethod -Uri $url -Method Get
-    
-    # Check if the request was successful
-    if ($response) {
-        # Initialize a hashtable to store the count of airplanes per country
-        $countryCounts = @{}
-        
-        # Extract the country information for each airplane
-        foreach ($state in $response.states) {
-            $country = $state[2]  # The country is at index 2 in the state array
-            
-            if ($countryCounts.ContainsKey($country)) {
-                $countryCounts[$country] += 1
-            } else {
-                $countryCounts[$country] = 1
-            }
-        }
-        
-        # Print the aggregated results
-        foreach ($country in $countryCounts.Keys) {
-            Write-Output "$country: $($countryCounts[$country])"
-        }
-    } else {
-        Write-Output "Failed to retrieve data from the API"
-    }
-  }
+  # Define the URL for the public flight data API
+  $url = "https://opensky-network.org/api/states/all"
 
-  # Call the function
-  Get-AirplanesPerCountry
+  try {
+      # Fetch the flight data
+      $response = Invoke-RestMethod -Uri $url -Method Get
+      
+      # Extract the 'states' array from the JSON response
+      $states = $response.states
+      
+      # Initialize a hashtable to store the count of airplanes per country code
+      $countryCounts = @{}
+      
+      # Iterate over each state entry
+      foreach ($state in $states) {
+          # The country code is the second element in each state array
+          $countryCode = $state[2]
+          
+          if ($countryCode) {
+              if ($countryCounts.ContainsKey($countryCode)) {
+                  $countryCounts[$countryCode] += 1
+              } else {
+                  $countryCounts[$countryCode] = 1
+              }
+          }
+      }
+      
+      # Print the aggregated results
+      foreach ($country in $countryCounts.Keys) {
+          Write-Output "$country - $($countryCounts[$country])"
+      }
+      
+  } catch {
+      Write-Error "Error fetching flight data: $_"
+  }
   ```
 
 - Copy the PowerShell script to a new file `get-airplanes-per-country.ps1` in the root of your repository.
@@ -249,9 +274,9 @@ Below you can find an expert solution to the task at hand.
 - The script should output the amount of airplanes per country in the airspace in the following format:
 
   ```
-  US: 1234
-  CA: 567
-  MX: 890
+  United States - 3241
+  Luxembourg - 31
+  Finland - 48
   ...
   ```
 
