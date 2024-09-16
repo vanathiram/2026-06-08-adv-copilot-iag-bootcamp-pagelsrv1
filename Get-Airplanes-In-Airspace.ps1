@@ -25,16 +25,10 @@ try {
         }
     }
     
-    # Convert the aggregation results to JSON
-    $jsonResult = $countryAirplaneCount | ConvertTo-Json
-    
-    # Define the output file path
-    $outputFilePath = "AirplanesPerCountry.json"
-    
-    # Save the JSON to a file
-    $jsonResult | Out-File -FilePath $outputFilePath -Encoding utf8
-    
-    Write-Output "Aggregation results saved to $outputFilePath"
+    # Print the results
+    foreach ($country in $countryAirplaneCount.Keys) {
+        Write-Output "$country - $($countryAirplaneCount[$country])"
+    }
     
 } catch {
     Write-Error "Error fetching flight data: $_"
