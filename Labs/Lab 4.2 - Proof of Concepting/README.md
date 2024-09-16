@@ -342,43 +342,47 @@ Below you can find an expert solution to the task at hand.
 - GitHub Copilot will suggest the following PowerShell script:
 
   ```powershell
-  function Get-AirplanesPerCountry {
-    # Define the API endpoint
-    $url = "https://opensky-network.org/api/states/all"
-    
-    # Make a GET request to the API
-    $response = Invoke-RestMethod -Uri $url -Method Get
-    
-    # Check if the request was successful
-    if ($response) {
-        # Initialize a hashtable to store the count of airplanes per country
-        $countryCounts = @{}
-        
-        # Extract the country information for each airplane
-        foreach ($state in $response.states) {
-            $country = $state[2]  # The country is at index 2 in the state array
-            
-            if ($countryCounts.ContainsKey($country)) {
-                $countryCounts[$country] += 1
-            } else {
-                $countryCounts[$country] = 1
-            }
-        }
-        
-        # Convert the hashtable to JSON
-        $json = $countryCounts | ConvertTo-Json
-        
-        # Save the JSON to a file
-        $json | Out-File -FilePath "airplanes_per_country.json"
-        
-        Write-Output "Aggregated results saved to airplanes_per_country.json"
-    } else {
-        Write-Output "Failed to retrieve data from the API"
-    }
-  }
+  # Define the URL for the public flight data API
+  $url = "https://opensky-network.org/api/states/all"
 
-  # Call the function
-  Get-AirplanesPerCountry
+  try {
+      # Fetch the flight data
+      $response = Invoke-RestMethod -Uri $url -Method Get
+      
+      # Extract the 'states' array from the JSON response
+      $states = $response.states
+      
+      # Initialize a hashtable to store the count of airplanes per country
+      $countryAirplaneCount = @{}
+      
+      # Iterate over each state entry
+      foreach ($state in $states) {
+          # The country is the 2nd element in each state array
+          $country = $state[2]
+          
+          if ($country) {
+              if ($countryAirplaneCount.ContainsKey($country)) {
+                  $countryAirplaneCount[$country]++
+              } else {
+                  $countryAirplaneCount[$country] = 1
+              }
+          }
+      }
+      
+      # Convert the hashtable to JSON
+      $jsonResult = $countryAirplaneCount | ConvertTo-Json
+      
+      # Define the output file path
+      $outputFilePath = "airplanes_per_country.json"
+      
+      # Save the JSON to a file
+      $jsonResult | Out-File -FilePath $outputFilePath -Encoding utf8
+      
+      Write-Output "Results saved to $outputFilePath"
+      
+  } catch {
+      Write-Error "Error fetching flight data: $_"
+  }
   ```
 
 - Copy the PowerShell script to the already existing `get-airplanes-per-country.ps1` in the root of your repository.
