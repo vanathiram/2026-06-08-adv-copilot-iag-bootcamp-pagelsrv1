@@ -80,7 +80,7 @@ Below you can find an expert solution to the task at hand.
 - Open GitHub Copilot Chat and insert the following prompt:
 
   ```
-  @workspace Create a script that reads the total amount of airplanes that are currently in the airspace.
+  Create a script that reads the total amount of airplanes that are currently in the airspace.
   ```
 
 - GitHub Copilot will suggest the following Python script:
