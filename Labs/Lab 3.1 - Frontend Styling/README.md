@@ -148,6 +148,19 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <details>
   <summary>Click to open Expert Solution</summary>
 
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 3.1 - Task 1 Video](../../Videos/Lab3.1-Task1-thumbnail.png)](../../Videos/Lab3.1-Task3.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
+
 - Open GitHub Copilot Chat and insert the following prompt:
 
   ```
@@ -252,6 +265,18 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <details>
   <summary>Click to open Expert Solution</summary>
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 3.1 - Task 2 Video](../../Videos/Lab3.1-Task2-thumbnail.png)](../../Videos/Lab3.1-Task2.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Open GitHub Copilot Chat and insert the following prompt:
 
@@ -358,6 +383,18 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <details>
   <summary>Click to open Expert Solution</summary>
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 3.1 - Task 3 Video](../../Videos/Lab3.1-Task3-thumbnail.png)](../../Videos/Lab3.1-Task3.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Open GitHub Copilot Chat and insert the following prompt:
 

@@ -132,6 +132,18 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <details>
   <summary>Click to open Expert Solution</summary>
 
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 2.2 - Task 1 Video](../../Videos/Lab2.2-Task1-thumbnail.png)](../../Videos/Lab2.2-Task1.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
+
 - Open `wright-brothers-backend/WrightBrothersApi.Tests/Controllers/PlanesControllerTests.cs` class inside your editor
 
 - Also make sure that the `wright-brothers-backend/WrightBrothersApi/Controllers/PlanesController.cs` class is open in the editor
@@ -254,6 +266,19 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <details>
   <summary>Click to open Expert Solution</summary>
+
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 2.2 - Task 2 Video](../../Videos/Lab2.2-Task2-thumbnail.png)](../../Videos/Lab2.2-Task2.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 In this solution we will use GitHub Copilot Chat to generate all the test method names for the `PlanesController` class and after use GitHub Copilot Completions to implement the tests.
 
@@ -423,6 +448,19 @@ Below you can find hints that can help you to solve the task at hand.
 
 <details>
   <summary>Click to open Expert Solution</summary>
+
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 2.2 - Task 3 Video](../../Videos/Lab2.2-Task3-thumbnail.png)](../../Videos/Lab2.2-Task3.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Open GitHub Copilot Chat and input the following prompt:
 
