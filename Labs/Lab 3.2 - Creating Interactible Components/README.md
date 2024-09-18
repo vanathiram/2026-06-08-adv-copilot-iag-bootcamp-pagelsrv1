@@ -90,7 +90,6 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <details>
   <summary>Click to open Expert Solution</summary>
 
-
 <br/>
 
 **Click the thumbnail below to watch the expert solution video:**
@@ -262,6 +261,32 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <details>
   <summary>Click to open Expert Solution</summary>
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+**NOTE: This expert solution is divided into two parts:**
+
+Part 1:
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 3.2 - Task 2 - Part 1 Video](../../Videos/Lab3.2-Task2-Part1-thumbnail.png)](../../Videos/Lab3.2-Task2-Part1.mp4)
+
+</div>
+
+
+Part 2:
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 3.2 - Task 2 - Part 1 - Video](../../Videos/Lab3.2-Task2-Part2-thumbnail.png)](../../Videos/Lab3.2-Task2-Part2.mp4)
+
+</div>
+
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Important in this solution we are going to break the task into smaller tasks and solve them one by one.
 

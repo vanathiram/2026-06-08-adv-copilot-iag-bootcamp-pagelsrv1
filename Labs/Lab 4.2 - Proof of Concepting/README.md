@@ -75,7 +75,19 @@ This API provides the current state vector for all aircraft in the airspace. The
 Below you can find an expert solution to the task at hand.
 
 <details>
-  <summary>Click to open Solution</summary>
+  <summary>Click to open Expert Solution</summary>
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 4.2 - Task 1 Video](../../Videos/Lab4.2-Task1-thumbnail.png)](../../Videos/Lab4.2-Task1.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Open GitHub Copilot Chat and insert the following prompt:
 
@@ -208,7 +220,19 @@ Below you can find hints that can help you to solve the task at hand.
 Below you can find an expert solution to the task at hand.
 
 <details>
-  <summary>Click to open Solution</summary>
+  <summary>Click to open Expert Solution</summary>
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 4.2 - Task 2 Video](../../Videos/Lab4.2-Task2-thumbnail.png)](../../Videos/Lab4.2-Task2.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Open GitHub Copilot Chat and continue the conversation with GitHub Copilot and ask to aggregate the amount of airplanes per country:
 
@@ -330,7 +354,19 @@ Below you can find hints that can help you to solve the task at hand.
 Below you can find an expert solution to the task at hand.
 
 <details>
-  <summary>Click to open Solution</summary>
+  <summary>Click to open Expert Solution</summary>
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 4.2 - Task 3 Video](../../Videos/Lab4.2-Task3-thumbnail.png)](../../Videos/Lab4.2-Task3.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Open GitHub Copilot Chat and continue the conversation with GitHub Copilot and ask to parse the results of the aggregation to JSON and save it to a file:
 

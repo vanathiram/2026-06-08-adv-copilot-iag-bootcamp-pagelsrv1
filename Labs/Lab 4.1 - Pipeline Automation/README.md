@@ -124,7 +124,19 @@ Below you can find an expert solution to the task at hand.
 > GitHub Copilot will likely suggest old versions of Actions. Make sure to update the versions to the latest ones. You can find the latest versions on the [GitHub Actions Marketplace](https://github.com/marketplace?type=actions)
 
 <details>
-  <summary>Click to open Solution</summary>
+  <summary>Click to open Expert Solution</summary>
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 4.1 - Task 1 Video](../../Videos/Lab4.1-Task1-thumbnail.png)](../../Videos/Lab4.1-Task1.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Open GitHub Copilot Chat and insert the following prompt:
 
@@ -261,7 +273,19 @@ Below you can find an expert solution to the task at hand.
 > GitHub Copilot will likely suggest old versions of Actions. Make sure to update the versions to the latest ones. You can find the latest versions on the [GitHub Actions Marketplace](https://github.com/marketplace?type=actions)
 
 <details>
-  <summary>Click to open Solution</summary>
+  <summary>Click to open Expert Solution</summary>
+
+<br/>
+
+**Click the thumbnail below to watch the expert solution video:**
+
+<div style="max-width: 400px;">
+
+  [![Click to Watch Lab 4.1 - Task 2 Video](../../Videos/Lab4.1-Task2-thumbnail.png)](../../Videos/Lab4.1-Task2.mp4)
+
+</div>
+
+**Below is the step-by-step guide on how the expert would solve the task:**
 
 - Open GitHub Copilot Chat and insert the following prompt:
 
