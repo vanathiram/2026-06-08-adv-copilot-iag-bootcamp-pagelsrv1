@@ -197,10 +197,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
      Now visit the URL provided by the Python server (e.g., http://localhost:8000) to see the code coverage report in the browser.
 
     ### Summary
-    <img src="../../Images/screenshot-coveragereport-1.png" width="500">
+    <img src="../../Images/screenshot-coveragereport-1.png" width="600">
 
     ### Coverage
-    <img src="../../Images/screenshot-coveragereport-2.png" width="500">
+    <img src="../../Images/screenshot-coveragereport-2.png" width="600">
 
 </details>
 
