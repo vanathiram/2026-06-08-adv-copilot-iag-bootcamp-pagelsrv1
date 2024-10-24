@@ -10,7 +10,7 @@ In the team inbox you find a message from the UX Designers with a screenshot of 
 
 ## As Is Situation
 
-<img src="../../images/frontend-home-as-is.png" width="500">
+<img src="../../Images/frontend-home-as-is.png" width="500">
 
 ## To Be Situation
 
@@ -20,7 +20,7 @@ The UX Designers have provided the following description of the elements that ne
 2. Change colors and contrast of the subtitle
 3. Change the list of planes to a grid layout
 
-<img src="../../images/frontend-home-to-be.png" width="500">
+<img src="../../Images/frontend-home-to-be.png" width="500">
 
 
 ## Learning objectives
@@ -90,7 +90,7 @@ Explore frontend technologies while enhancing usability and accessibility.
 
 The subtitle of the banner is hard to read because of the low contrast with the background. Change colors and contrast of the subtitle using GitHub Copilot to make it more accessible people with bad eyesight.
 
-<img src="../../images/screenshot-banner-subtitle.png" width="500">
+<img src="../../Images/screenshot-banner-subtitle.png" width="500">
 
 <br/>
 
