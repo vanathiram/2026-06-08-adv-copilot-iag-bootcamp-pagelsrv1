@@ -10,4 +10,4 @@ To help speed up this process, we'll use GitHub Copilot. This AI tool will assis
 
 ## Getting Started
 
-Continue to [Lab 0.1 - Pre-Flight Checklist](./Labs/Lab%200.1%20-%20Pre-Flight%20Checklist/README.md) to set up the project and run it locally using GitHub Copilot. Let's get ready for takeoff! 🛫
+Continue to [Lab 0.1 - Pre-Flight Checklist](/Labs/Lab%200.1%20-%20Pre-Flight%20Checklist/README.md) to set up the project and run it locally using GitHub Copilot. Let's get ready for takeoff! 🛫
