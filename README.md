@@ -1,7 +1,4 @@
-# 📢 Repository Archived
-
-## This repository has been moved to the **Xebia.com organization**.  
-## If you need access, please contact **Randy**, **Thijs**, **Matt**, or **Rob**.
+## 📢 Repository Archived
 
 > [!IMPORTANT]  
 > This repository has been moved to the **Xebia.com organization**.
