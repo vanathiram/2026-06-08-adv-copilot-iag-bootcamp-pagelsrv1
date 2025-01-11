@@ -1,9 +1,3 @@
-## 📢 Repository Archived
-
-> [!IMPORTANT]  
-> This repository has been moved to the **Xebia.com organization**.
-> If you need access, please contact **Randy**, **Thijs**, **Matt**, or **Rob**.
-
 # Copilot Advanced Workshop
 
 Welcome to the Copilot Advanced Workshop, where we embark on an exciting journey into the world of coding, guided by GitHub Copilot, our trusty navigator much like an airplane's copilot. Imagine yourself as a pilot, akin to the pioneering Wright Brothers, stepping into the cockpit of modern software development. GitHub Copilot, your co-pilot, is here to assist you in navigating the vast and often turbulent skies of coding challenges.
