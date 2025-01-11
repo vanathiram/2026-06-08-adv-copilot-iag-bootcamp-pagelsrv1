@@ -1,8 +1,10 @@
 # 📢 Repository Archived
 
-## This repository has been archived and moved to the **Xebia.com organization**.  
+## This repository has been moved to the **Xebia.com organization**.  
+## If you need access, please contact **Randy**, **Thijs**, **Matt**, or **Rob**.
 
 > [!IMPORTANT]  
+> This repository has been moved to the **Xebia.com organization**.
 > If you need access, please contact **Randy**, **Thijs**, **Matt**, or **Rob**.
 
 # Copilot Advanced Workshop
