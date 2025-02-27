@@ -83,7 +83,7 @@ What are unit tests and how can I write them in .NET?
 
 ## Task 1: Add missing test using GitHub Copilot Completions
 
-Add the missing test cases for the `GetById` method for `PlanesController` class using GitHub Copilot Completions
+Add the missing test cases for the `GetById` method for `PlanesController` class using GitHub Copilot Completions.
 
 <br/>
 
@@ -98,7 +98,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Use GitHub Copilot Completions to try and create the missing test case for the `GetById` method inside the `PlanesController` class
+- In `#file:PlanesControllerTests.cs`, append tests covering all missing edge cases for the `GetById()` method, ensuring they follow the file’s existing style.
 
 </details>
 
@@ -220,7 +220,7 @@ public class PlanesControllerTests
 
 ## Task 2: Add all missing tests using GitHub Copilot Chat
 
-Add all missing tests with edge cases for the `PlanesController` class using GitHub Copilot Chat
+Add all the missing tests with edge cases for the `PlanesController` class using GitHub Copilot Chat
 
 <br/>
 
@@ -237,9 +237,8 @@ Below you can find hints that can help you to solve the task at hand.
 
 - Ask GitHub Copilot Chat all the test cases including edge cases for the `PlanesController` class.
 
-- Use `#selection` inside Copilot Chat with all content of PlanesController selected inside the editor to make sure Copilot has all the information it needs to generate the tests and edge cases.
-
-- NOTE: With `#selection` GitHub Copilot will use all the current selected content as context for the chat prompt
+> [!NOTE]
+> By selecting specific content in your editor, GitHub Copilot will use the selected content as context for generating suggestions and completions.
 
 - Copilot doesn't generate all tests at once. You might want to split the task into smaller tasks.
 
@@ -250,7 +249,16 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Ask GitHub Copilot to generate a list of all the `test method names` for the selected content of the `PlanesController` class.
+- Ask GitHub Copilot: Generate a list of all the `test method names` for the selected content of the `PlanesController` class.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 3</summary>
+
+- Ask GitHub Copilot: In `#file:PlanesControllerTests.cs`, append tests covering all missing edge cases for the PlanesController class, ensuring they follow the file’s existing style.
 
 </details>
 
@@ -287,11 +295,11 @@ In this solution we will use GitHub Copilot Chat to generate all the test method
 - Press `Ctrl + A` to select all the content of the `PlanesController` class
 
 ```
-Create all the unit tests including edge cases for #selection. Use XUnit and FluentAssertions.
+Create all the unit tests including edge cases for this. Use XUnit and FluentAssertions.
 ```
 
 > [!NOTE]
-> With `#selection` GitHub Copilot will use all the current selected content as context for the chat prompt
+> By selecting specific content in your editor, GitHub Copilot will use the selected content as context for generating suggestions and completions.
 
 - Go to the `PlanesControllerTests.cs` file and paste all the generated test method names
 

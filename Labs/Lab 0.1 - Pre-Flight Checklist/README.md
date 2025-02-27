@@ -140,7 +140,7 @@ By the end of this lab, you will be familiar with GitHub Codespaces or Docker Co
 Before starting off we'd like to give you some hints to help you get in flight quickly:
 
 - Use the `/help` command to get a list of available commands in GitHub Copilot Chat.
-- When talking to Copilot use `#...` to pass relevant context. E.g. `#selection` or `#file` or `#editor`.
+- When talking to Copilot use `#...` to pass relevant context. E.g. `#file` or `#editor`.
 
 ### Congratulations you've made it to the end! &#9992;
 

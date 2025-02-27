@@ -60,6 +60,13 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
+<details>
+  <summary>Click to open Hint 4</summary>
+
+- Trying making the Codespace Port 1903 Public on the `Ports` tab. <Right-click> on port 1903, change port visibility.
+
+</details>
+
 <br/>
 
 ---
