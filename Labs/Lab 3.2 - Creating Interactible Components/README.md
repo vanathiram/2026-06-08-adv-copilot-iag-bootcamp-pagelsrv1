@@ -79,6 +79,48 @@ Below you can find hints that can help you to solve the task at hand.
 
 <br/>
 
+<details>
+  <summary>Click to open Hint 5</summary>
+
+<br/>
+
+- Use Copilot Edits to create the new component.
+
+- Open GitHub Copilot Edits, click `+` to clear prompt history.
+
+- Click the `+ Add files` button, then select these to add them to the working set:
+    - `PlaneList.tsx`
+
+- Copy/Paste the following in the edits chat window:
+
+    ```
+    Create a new button component called AddPlaneButton and route the button to the "/new-plane" page
+
+    ## Design
+    - Create new component named "AddPlaneButton.tsx" in the src/components folder.
+    - Create a button that is in the same style as #file:PlaneList.tsx
+    - Button text is "Add Plane"
+    - Add a plus icon left of the text
+    - Spacing on the top and bottom of the button
+    - Elevate the button when hovered
+    - Update the HomePage.tsx file by adding the following:
+      - a new import statement near the top of the file to import the AddPlaneButton component.
+      - Add the AddPlaneButton component below the Banner component inside the PageContent component.
+
+    ## Technical Requirements
+    - Create a new button component
+    - use "@heroicons/react/24/solid" for the plus icon
+    ```
+- Review the updates in the file editor.
+
+- You can choose to `Accept` the changes in the file editor or the `Working Set` window.
+
+- Click `Accept` to save the changes, then click `Done` in the `Copilot Edits` window to complete this task.
+
+</details>
+
+<br/>
+
 ---
 
 <br/>
@@ -87,8 +129,10 @@ Below you can find hints that can help you to solve the task at hand.
 
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
 
+<br/>
+
 <details>
-  <summary>Click to open Expert Solution</summary>
+  <summary>Click to open Expert Solution 2</summary>
 
 <br/>
 
@@ -182,7 +226,6 @@ Below you can find the solution to the task. The expert solution is a step-by-st
   <AddPlaneButton disabled />
   ```
 
-
 </details>
 
 <br/>
@@ -246,6 +289,47 @@ Below you can find hints that can help you to solve the task at hand.
 - Validate the form by filling in the form fields and check if the validation works as expected
 
 - Lastly, style the form to match the design of one of the components e.g. the `PlaneList.tsx` or `AddPlaneButton.tsx` component
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 5</summary>
+
+- Use Copilot Edits to create the new page.
+
+- Open GitHub Copilot Edits, click `+` to clear prompt history.
+
+- Click the `+ Add files` button, then select these to add them to the working set:
+    - `PlaneList.tsx`
+    - `Plane.cs`
+
+- Copy/Paste the following in the edits chat window:
+    ```
+    Create a form in the AddPlanePage.tsx file based on the plane model for a POST to http://localhost:1903/planes
+    
+    ## Design
+    - New input fields should be in file AddPlanePage.tsx
+    - Apply tailwind classes to match the design of #file:PlaneList.tsx
+    - Every input should have a label
+
+    ## Technical Requirements
+
+    - Create all the fields based on file #file:Plane.cs
+    - Use Formik for form handling
+    - Use Yup for validations
+    - Every input should have an ID
+    - Redirect back to the home page after successful submission
+    - Give me a complete solution. Do not skip any form fields.
+
+    ```
+
+- Review the updates in the file editor.
+
+- You can choose to `Accept` the changes in the file editor or the `Working Set` window.
+
+- Click `Accept` to save the changes, then click `Done` in the `Copilot Edits` window to complete this task.
 
 </details>
 
@@ -653,7 +737,6 @@ Part 2:
 
 4. Any other features you would like to add to the frontend application
 
-<br/>
 
 ### Congratulations you've made it to the end! &#9992;
 
