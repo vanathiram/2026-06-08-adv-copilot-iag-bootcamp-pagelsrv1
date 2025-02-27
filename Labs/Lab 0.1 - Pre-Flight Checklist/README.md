@@ -38,10 +38,6 @@ GitHub Codespaces is a feature that allows you to code directly in the browser. 
 
 - First, we are going to create a Codespace that you will use throughout this workshop.
 
-- Locate the repository by replacing `[workshopname]-[yourhandle]` in the URL below with your information.
-
-    - `https://github.com/Technical-Bootcamp/[workshopname]-[yourhandle]`.
-
 - Locate the `Code` tab near the top menu.
 
 - Click the green `Code` button, then click on `Codespaces`, click the `+`, (create a codespace on main).
@@ -49,6 +45,8 @@ GitHub Codespaces is a feature that allows you to code directly in the browser. 
 <img src="../../Images/screenshot-codespace-setup.png" width="700">
 
 Your Codespace is being created. After a few minutes, you will be able to see your Codespace in the browser.
+
+### Congratulations you've made it to the end! &#9992;
 
 ## Using Docker Container
 
