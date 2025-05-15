@@ -6,7 +6,7 @@ Welcome to the Wright Brothers API project! This document provides you with all 
 
 Before running the Wright Brothers API, you'll need to have the following installed on your machine:
 
-- **.NET 8.0**: The project is built using the .NET 8.0 framework, so you'll need to have it installed on your machine. You can download it from the [.NET website](https://dotnet.microsoft.com/download/dotnet/8.0).
+- **.NET 9.0**: The project is built using the .NET 8.0 framework, so you'll need to have it installed on your machine. You can download it from the [.NET website](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ## Running the backend API
 
