@@ -26,6 +26,11 @@ Here are the reproduction steps:
 
 1. Run the backend project locally
 2. Go to the browser and navigate to `http://localhost:1903/flights/2`
+
+  ```
+  http://localhost:1903/flights/2
+  ```
+
 3. Notice that it returned the flight with the id of `3` instead of `2`
 
 **Hints**
@@ -73,10 +78,10 @@ Below you can find hints that can help you to solve the task at hand.
 
 <br/>
 
-**Expert solution**
+**Expert solutions**
 
 <details>
-  <summary>Click to open Expert Solution</summary>
+  <summary>Click to open Expert Solution 1</summary>
 
 
 <br/>
@@ -115,6 +120,19 @@ Below you can find hints that can help you to solve the task at hand.
       ```
 
   2. After you make the changes, run the backend project locally and follow the reproduction steps to verify that the bug is fixed.
+
+</details>
+
+<br/>
+<details>
+  <summary>Click to open Expert Solution 2</summary>
+  Use Copilot Agent mode with prompt
+
+```
+There's a bug in the FlightsController. When I go to /flights/2, the app returns the wrong flight — it shows the flight with ID 3 instead of 2.
+
+Please investigate and fix the bug so that the correct flight is returned when requesting by ID. Make any updates necessary to resolve this.
+```
 
 </details>
 

@@ -130,12 +130,12 @@ Below you can find hints that can help you to solve the task at hand.
 
 <br/>
 
-**Expert solution**
+**Expert solutions**
 
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
 
 <details>
-  <summary>Click to open Expert Solution</summary>
+  <summary>Click to open Expert Solution 1</summary>
 
 
 <br/>
@@ -201,6 +201,26 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
     ### Coverage
     <img src="../../Images/screenshot-coveragereport-2.png" width="600">
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Expert Solution 2</summary>
+  Use Copilot Agent mode with prompt
+
+  ```
+  Show me code coverage for my backend in the browser
+  ```
+
+  or
+
+  ```
+  Install any required .NET tools for code coverage (like Coverlet and ReportGenerator), run the backend tests with coverage enabled, generate a browser-friendly report, and open it for me.
+  ```
+
+- Simply <right-click> on *.html file and select "Show Preview".
 
 </details>
 

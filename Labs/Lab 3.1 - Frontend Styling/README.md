@@ -88,7 +88,7 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 
 Explore frontend technologies while enhancing usability and accessibility.
 
-The subtitle of the banner is hard to read because of the low contrast with the background. Change colors and contrast of the subtitle using GitHub Copilot to make it more accessible people with bad eyesight.
+The subtitle of the banner is hard to read because of the low contrast with the background. Change colors and contrast of the subtitle using GitHub Copilot to make it more accessible to users with visual impairments.
 
 <img src="../../Images/screenshot-banner-subtitle.png" width="500">
 
@@ -137,6 +137,31 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
+<br/>
+
+<details>
+  <summary>Click to open Hint 4</summary>
+- In the terminal, run the frontend application to see the subtitle on the homepage.
+
+```
+cd wright-brothers-frontend
+npm install
+npm run frontend
+```
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 5</summary>
+  Use Copilot Agent mode with prompt
+
+```bash
+Change the subtitle on the homepage to make it easier for people to read.
+```
+
+</details>
+
 ---
 
 <br/>
@@ -164,10 +189,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat and insert the following prompt:
 
   ```
-  @workspace Change the subtitle on the homepage to make it easier to read for people with bad eyesight. Show me the exact HTML that I need to change.
+  @workspace Change the subtitle on the homepage to make it easier to read for people. Show me the exact HTML that I need to change.
   ```
 
-- To make the subtitle on the homepage easier to read for people with bad eyesight, you can increase the font size and change the color to a higher contrast. Here is the exact HTML you need to change in the `wright-brothers-frontend/src/components/Banner.tsx` component.
+- To make the subtitle on the homepage easier to read for people, you can increase the font size and change the color to a higher contrast. Here is the exact HTML you need to change in the `wright-brothers-frontend/src/components/Banner.tsx` component.
 
   ```html
   <p className="text-xl leading-8 text-amber-500">
@@ -254,6 +279,17 @@ Below you can find hints that can help you to solve the task at hand.
 </details>
 
 <br/>
+
+<details>
+  <summary>Click to open Hint 5</summary>
+  Use Copilot Agent mode with prompt
+
+```
+The title of the banner is currently aligned to the left. Center the title and subtitle of the banner that is displayed on the homepage of the application.
+```
+
+</details>
+
 
 ---
 
@@ -371,18 +407,17 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
 
 ---
 
 <br/>
 
-**Expert solution**
+**Expert solutions**
 
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
 
 <details>
-  <summary>Click to open Expert Solution</summary>
+  <summary>Click to open Expert Solution 1</summary>
 
 <br/>
 
@@ -451,6 +486,18 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
+<details>
+  <summary>Click to open Expert Solution 2</summary>
+  Use Copilot Agent mode with prompt
+
+```
+Create a new button component named "AddPlaneButton " and route the button to the "/new-plane" page from the HomePage. Use the same style as component named PlaneList.tsx
+```
+
+</details>
+
+<br/>
+
 ## Optional - Bonus Tasks
 
 > [!CAUTION]
@@ -463,6 +510,18 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 2. Change the font of the title in the banner
 
 3. Any other changes you would like to make to the frontend application
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 1</summary>
+  Use Copilot Agent mode with prompt
+
+```
+Add a new feature to the frontend application that allows users to view details, edit details, and delete a plane from the application using a modal form.
+```
+
+</details>
 
 <br/>
 
