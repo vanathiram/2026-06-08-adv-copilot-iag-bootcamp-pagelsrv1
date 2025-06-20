@@ -6,7 +6,7 @@ In the team inbox you find a message from the UX Designers with a screenshot of 
 
 ## Estimated time to complete
 
-- 25 min
+- 20 min
 
 ## As Is Situation
 
@@ -157,7 +157,7 @@ npm run frontend
   Use Copilot Agent mode with prompt
 
 ```bash
-Change the subtitle on the homepage to make it easier for people to read.
+Change the subtitle on the homepage to make it more accessible to users with visual impairments.
 ```
 
 </details>
@@ -280,27 +280,16 @@ Below you can find hints that can help you to solve the task at hand.
 
 <br/>
 
-<details>
-  <summary>Click to open Hint 5</summary>
-  Use Copilot Agent mode with prompt
-
-```
-The title of the banner is currently aligned to the left. Center the title and subtitle of the banner that is displayed on the homepage of the application.
-```
-
-</details>
-
-
 ---
 
 <br/>
 
-**Expert solution**
+**Expert solutions**
 
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
 
 <details>
-  <summary>Click to open Expert Solution</summary>
+  <summary>Click to open Expert Solution 1</summary>
 
 <br/>
 
@@ -363,6 +352,16 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 </details>
 
 <br/>
+
+<details>
+  <summary>Click to open Expert Solution 2</summary>
+  Use Copilot Agent mode with prompt
+
+```
+The title of the banner is currently aligned to the left. Center the title and subtitle of the banner that is displayed on the homepage of the application.
+```
+
+</details>
 
 ---
 

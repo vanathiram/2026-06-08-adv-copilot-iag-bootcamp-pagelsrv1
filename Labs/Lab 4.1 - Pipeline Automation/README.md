@@ -4,7 +4,7 @@ After finishing up the frontend changes locally on your machine, you are wonderi
 
 ## Estimated time to complete
 
-- 25 min
+- 20 min
 
 ## Learning objectives
 

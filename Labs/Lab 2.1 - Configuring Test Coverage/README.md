@@ -68,23 +68,15 @@ What tools or libraries can I use to generate test coverage reports for a .NET p
 
 ---
 
-<br/>
 
 Now you know the importance of test coverage and how to generate test coverage reports for a .NET project. Let's move on to the next task.
-
-<br/>
-
 
 
 ## Task 1: Gather coverage reporting for the backend project
 
 Your task is to gather coverage reporting for the backend project and display the code coverage in the browser to see which parts of the code are not being tested.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -97,16 +89,12 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 <details>
   <summary>Click to open Hint 2</summary>
 
 - Follow GitHub Copilot's guidance on how to add a code coverage tool to your project.
 
 </details>
-
-<br/>
 
 <details>
   <summary>Click to open Hint 3</summary>
@@ -208,19 +196,22 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <details>
   <summary>Click to open Expert Solution 2</summary>
-  Use Copilot Agent mode with prompt
+  
+  - Use Copilot Agent mode with prompt
 
-  ```
-  Show me code coverage for my backend in the browser
-  ```
+Option 1:
 
-  or
+    ```
+    Show me code coverage for my backend in the browser
+    ```
 
-  ```
-  Install any required .NET tools for code coverage (like Coverlet and ReportGenerator), run the backend tests with coverage enabled, generate a browser-friendly report, and open it for me.
-  ```
+ Option 2:
 
-- Simply <right-click> on *.html file and select "Show Preview".
+    ```
+    Install any required .NET tools for code coverage (like Coverlet and ReportGenerator), run the backend tests with coverage enabled, generate a browser-friendly report, and open it for me.
+    ```
+
+- Simply **right-click** on *.html file and select "Show Preview".
 
 </details>
 

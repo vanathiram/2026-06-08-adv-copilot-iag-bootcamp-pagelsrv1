@@ -4,7 +4,7 @@ You did it, you have successfully created automation for your application to val
 
 ## Estimated time to complete
 
-- 30 min
+- 20 min
 
 ## Learning objectives
 

@@ -8,7 +8,7 @@ You start by writing a simple comment in the code editor describing the function
 
 ## Estimated time to complete
 
-- 30 min
+- 20 min
 
 ## Learning objectives
 

@@ -4,7 +4,7 @@ Looking at the code coverage you noticed that the project is below 20%, which ca
 
 ## Estimated time to complete
 
-- 30 min
+- 20 min
 
 ## Learning objectives
 

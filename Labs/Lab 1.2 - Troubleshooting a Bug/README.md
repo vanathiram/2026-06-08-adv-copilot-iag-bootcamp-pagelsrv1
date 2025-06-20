@@ -44,8 +44,6 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 <details>
   <summary>Click to open Hint 2</summary>
 
