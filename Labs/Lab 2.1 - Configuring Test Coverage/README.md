@@ -185,10 +185,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
      Now visit the URL provided by the Python server (e.g., http://localhost:8000) to see the code coverage report in the browser.
 
     ### Summary
-    <img src="../../Images/screenshot-coveragereport-1.png" width="600">
-
-    ### Coverage
-    <img src="../../Images/screenshot-coveragereport-2.png" width="600">
+    <img src="../../Images/screenshot-coveragereport.png" width="700">
 
 </details>
 
@@ -202,7 +199,8 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 Option 1:
 
     ```
-    Show me code coverage for my backend in the browser
+    Show me code coverage HTML report for my backend project unit tests and display in the browser.
+    - Print the URL so I can click to view the demo.
     ```
 
  Option 2:
