@@ -97,7 +97,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Tell GitHub Copilot explicitily that the backend project is a .NET 8.0 project. This will help GitHub Copilot to suggest the correct commands to build and test the project.
+- Tell GitHub Copilot explicitly that the backend project is a .NET 10.0 project. This will help GitHub Copilot to suggest the correct commands to build and test the project.
 
 </details>
 
@@ -146,7 +146,7 @@ Below you can find an expert solution to the task at hand.
   - Run the tests
   - Build the backend project
 
-  The backend project is a .NET 8.0 project.
+  The backend project is a .NET 10.0 project.
   ```
 
 - GitHub Copilot will suggest the following YAML file:
@@ -173,7 +173,7 @@ Below you can find an expert solution to the task at hand.
       - name: Set up .NET
         uses: actions/setup-dotnet@v3
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: '10.0.x'
 
       - name: Restore dependencies
         run: dotnet restore wright-brothers-backend/WrightBrothersApi.sln
@@ -185,7 +185,7 @@ Below you can find an expert solution to the task at hand.
         run: dotnet test --no-build wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj
   ```
 
- - Note: GitHub Copilot managed to create this pipeline by reading the README.md file of the backend project, to analyse it's a .NET 8.0 project and the information about building and testing the project.
+ - Note: GitHub Copilot managed to create this pipeline by reading the README.md file of the backend project, to analyse it's a .NET 10.0 project and the information about building and testing the project.
 
 - Create a new file `.github/workflows/backend-build.yml` with the suggested YAML file in the root of your repository.
 

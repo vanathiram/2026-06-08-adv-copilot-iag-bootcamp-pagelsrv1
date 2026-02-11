@@ -148,6 +148,8 @@ cd wright-brothers-frontend
 npm install
 npm run frontend
 ```
+
+- Alternatively, you can right-click on the `index.html` file in VS Code and select "Show Preview" or use a Live Server extension to preview the page.
 </details>
 
 <br/>

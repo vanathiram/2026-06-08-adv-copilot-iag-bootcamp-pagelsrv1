@@ -201,7 +201,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Copy/Paste the following in the edits chat window:
 
     ```
-    Create a new button component called AddPlaneButton and route the button to the "/new-plane" page
+    Create a new button component called AddPlaneButton and route the button to the "/add-plane" page
 
     ## Design
     - Create new component named "AddPlaneButton.tsx" in the src/components folder.

@@ -99,7 +99,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- The code coverage report output is saved to a folder in the project.
+- The code coverage report output is saved to a folder in the test project directory (e.g., `wright-brothers-backend/WrightBrothersApi.Tests/coveragereport`). The exact path will be shown after running the coverage tool.
 
 - You can use the following command to serve the code coverage report in the browser (if you have Python installed):
 
@@ -146,13 +146,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 - GitHub Copilot will provide a step by step guide that you can follow to gather coverage reporting for the WebApi project:
 
-  1. Add a Code Coverage Tool: For a .NET project like your backend (`wright-brothers-backend/WrightBrothersApi/WrightBrothersApi.csproj`), you can use a tool like Coverlet. Coverlet is a cross-platform code coverage library for .NET, which can integrate with the test framework and generate coverage reports.
-
-  2. Install Coverlet: You can add Coverlet to your project by adding a package reference to your test project file (`wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj`). Use the following command in your terminal:
-
-     ```sh
-     dotnet add wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj package coverlet.msbuild
-     ```
+  1. Add a Code Coverage Tool: For a .NET project like your backend (`wright-brothers-backend/WrightBrothersApi/WrightBrothersApi.csproj`), you can use a tool like Coverlet. Coverlet is a cross-platform code coverage library for .NET 10.0, which can integrate with the test framework and generate coverage reports.
 
   3. Run Tests with Coverage: After installing Coverlet, you can run your tests with coverage collection by using the following command:
 

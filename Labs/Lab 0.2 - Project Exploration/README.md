@@ -23,7 +23,7 @@ You start looking around in the project and notice that you have no idea what th
 
 ## Task 1: Explore the project
 
-In this task, you will explore the project manually without using GitHub Copilot. This is intentional because the focus is on understanding the structure and components of the project.
+In this task, you will explore the project manually **without** using GitHub Copilot. This is intentional because the focus is on understanding the structure and components of the project.
 
 Find the answer to the following questions by exploring the project:
 
@@ -46,7 +46,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Look for `README.md` files in the project that might contain information about the project structure, technology used and tools needed to run the project.
+- Look for `README.md` files in the project root and in both the `wright-brothers-backend` and `wright-brothers-frontend` directories that might contain information about the project structure, technology used and tools needed to run the project.
 
 </details>
 
@@ -175,14 +175,12 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat and insert the following question:
 
   ```sh
-  @workspace What projects are there and what are their purposes?
+  @workspace List all the projects and their purposes?
   ```
 
 - With the `@workspace` command, it understood the directory structure and it found `README.md` file references to explain the project structure and purpose.
 
 - You can find the references used in the `Used References` section inside GitHub Copilot Chat.
-
-  <img src="../../Images/screenshot-workspaceusedreferences.png" width="300">
 
 - Repeat the same process for the following questions:
 
@@ -223,8 +221,8 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 - How does the current deployment process work?
   
 2. Any other questions you can think of that would be useful to understand the project better.
-- What are the potential performance degrations in file FlightController?
-- Are there any known security vulnerabilities or concerns in file PlanesController?
+- What are the potential performance issues in `#FlightsController.cs`?
+- Are there any known security vulnerabilities or concerns in file `#PlanesController.cs`?
 
 ### Congratulations you've made it to the end! &#9992;
 

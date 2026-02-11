@@ -6,7 +6,7 @@ Welcome to the Wright Brothers API project! This document provides you with all 
 
 Before running the Wright Brothers API, you'll need to have the following installed on your machine:
 
-- **.NET 9.0**: The project is built using the .NET 9.0 framework, so you'll need to have it installed on your machine. You can download it from the [.NET website](https://dotnet.microsoft.com/download/dotnet/9.0).
+- **.NET 10.0**: The project is built using the .NET 10.0 framework, so you'll need to have it installed on your machine. You can download it from the [.NET website](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ## Running the backend API
 
@@ -45,7 +45,7 @@ This will run all the tests in the project and output the results to the console
 
 This project makes use of several tools and technologies:
 
-- **.NET 8.0**: The project is built using the .NET 8.0 framework, which provides a robust platform for developing high-performance web applications.
+- **.NET 10.0**: The project is built using the .NET 10.0 framework, which provides a robust platform for developing high-performance web applications.
 
 - **Swagger**: Swagger has been integrated to automatically generate an OpenAPI document for the API. This allows for easy testing and exploration of the API endpoints. You can access the Swagger UI by navigating to `/swagger` on your running API instance.
 
