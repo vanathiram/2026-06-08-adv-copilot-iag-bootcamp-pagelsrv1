@@ -1,6 +1,6 @@
 # Lab 3.2 - In-Flight Entertainment ✈ Creating Interactible Components with GitHub Copilot
 
-Besides the style changes, there is also a feature proposed for adding new planes to the application. The UX Designers have provided multiple Images of different states of the button to be used for adding new planes to the application. The Images show the default, active, hover, and disabled state of the button. When clicking the button, a pop-up should appear with a form to add a new plane.
+Besides the style changes, there is also a feature proposed for adding new planes to the application. You need to create an interactive button component that allows users to add new planes. The button should have appropriate visual states (default, hover, and active) to provide good user feedback. When clicking the button, users should be navigated to a form page where they can add a new plane.
 
 ## Estimated time to complete
 
@@ -19,12 +19,13 @@ previous Lab 3.1 should have provided you with the necessary information to unde
 
 ## Task 1: Create an interactive button
 
-Use GitHub Copilot to create an Add Plane button component with different states provided by the UX Designers:
+Use GitHub Copilot to create an Add Plane button component with the following requirements:
 
 - Create a button that is in the same style as the Planes List component
 - Button text is "Add Plane"
 - Add a plus icon left of the text
 - Spacing on the top and bottom of the button
+- Include appropriate visual states (hover, active)
 - The button respects the accessibility guidelines
 
 <br/>
@@ -40,7 +41,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to create a button component with the different states provided by the UX Designers
+- Ask GitHub Copilot to create a button component with appropriate interactive states (hover, active) that matches the existing design style
 
 </details>
 
@@ -114,7 +115,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
   - The button respects the accessibility guidelines
   ```
 
-- GitHub Copilot will suggest to create a button component with the different states provided by the UX Designers:
+- GitHub Copilot will suggest to create a button component with appropriate interactive states (hover, focus, etc.):
 
   ```tsx
   import React from "react";
@@ -191,14 +192,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-- Use Copilot Edits to create the new component.
-
-- Open GitHub Copilot Edits, click `+` to clear prompt history.
-
-- Click the `+ Add files` button, then select these to add them to the working set:
-    - `PlaneList.tsx`
-
-- Copy/Paste the following in the edits chat window:
+- Use Copilot Agent mode with the following prompt:
 
     ```
     Create a new button component called AddPlaneButton and route the button to the "/add-plane" page
@@ -218,11 +212,8 @@ Below you can find the solution to the task. The expert solution is a step-by-st
     - Create a new button component
     - use "@heroicons/react/24/solid" for the plus icon
     ```
-- Review the updates in the file editor.
 
-- You can choose to `Accept` the changes in the file editor or the `Working Set` window.
-
-- Click `Accept` to save the changes, then click `Done` in the `Copilot Edits` window to complete this task.
+- Review the proposed changes and accept them to complete the task.
 
 </details>
 
@@ -678,15 +669,8 @@ Part 2:
 <details>
   <summary>Click to open Expert Solution 2</summary>
 
-- Use Copilot Edits to create the new page.
+- Use Copilot Agent mode with the following prompt:
 
-- Open GitHub Copilot Edits, click `+` to clear prompt history.
-
-- Click the `+ Add files` button, then select these to add them to the working set:
-    - `PlaneList.tsx`
-    - `Plane.cs`
-
-- Copy/Paste the following in the edits chat window:
     ```
     Create a form in the AddPlanePage.tsx file based on the plane model for a POST to http://localhost:1903/planes
     
@@ -706,11 +690,7 @@ Part 2:
 
     ```
 
-- Review the updates in the file editor.
-
-- You can choose to `Accept` the changes in the file editor or the `Working Set` window.
-
-- Click `Accept` to save the changes, then click `Done` in the `Copilot Edits` window to complete this task.
+- Review the proposed changes and accept them to complete the task.
 
 </details>
 

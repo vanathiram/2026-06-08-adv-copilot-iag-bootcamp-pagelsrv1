@@ -266,7 +266,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 <details>
   <summary>Click to open Hint 4</summary>
-- Try using GitHub Copilot Agent Mode to generate all the test method names for the `PlanesController` class.
+- Try using Copilot Agent mode to generate all the test method names for the `PlanesController` class.
 
 </details>
 
@@ -422,7 +422,7 @@ namespace WrightBrothersApi.Tests
 
 <details>
   <summary>Click to open Expert Solution 2</summary>
-- Try using GitHub Copilot Agent Mode to generate all the test method names for the `PlanesController` class.
+- Try using Copilot Agent mode to generate all the test method names for the `PlanesController` class.
 
 ```
 Append tests to the PlanesControllerTests file covering all missing edge cases for the PlanesController class, ensuring they follow the file’s existing style. Once updated, run all the tests and recreate the html report
