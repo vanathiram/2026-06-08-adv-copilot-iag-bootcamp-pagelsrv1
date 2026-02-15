@@ -81,10 +81,10 @@ This lab will explore the principles of wing and tail design, including practica
 
 - Get started here ✈ [Lab 3.1 - Frontend Styling](./Labs/Lab%203.1%20-%20Frontend%20Styling/README.md)
 
-### Lab 3.2 - In-Flight Entertainment ✈ Creating Interactible Components with GitHub Copilot
+### Lab 3.2 - In-Flight Entertainment ✈ Creating Interactable Components with GitHub Copilot
 This lab will focus on developing and integrating in-flight entertainment systems, covering both front-end and API integration aspects.
 
-- Get started here ✈ [Lab 3.2 - Creating Interactible Components](./Labs/Lab%203.2%20-%20Creating%20Interactible%20Components/README.md)
+- Get started here ✈ [Lab 3.2 - Creating Interactable Components](./Labs/Lab%203.2%20-%20Creating%20Interactable%20Components/README.md)
 
 ## Challenge 4 - Streamlining Automation
 
