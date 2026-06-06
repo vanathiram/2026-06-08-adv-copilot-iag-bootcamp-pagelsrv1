@@ -404,15 +404,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 2.2 - Task 3 Video](../../Videos/Lab2.2-Task3-thumbnail.png)](../../Videos/Lab2.2-Task3.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
+**Step-by-step guide:**
 
 - Open GitHub Copilot Chat and input the following prompt:
 
