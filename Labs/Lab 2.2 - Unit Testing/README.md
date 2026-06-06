@@ -12,75 +12,6 @@ Looking at the code coverage you noticed that the project is below 20%, which ca
 - Use GitHub Copilot to explore edge cases in the code
 - Use GitHub Copilot to generate missing tests for the project
 
-## Task 0: Aerial surveillance
-
-In this Lab 2.2, you will use GitHub Copilot to help you write unit tests for the project. GitHub Copilot can help with understanding the concept of unit tests and how to write them in .NET.
-
-Your task is to gather intelligence on unit testing concepts and how to write unit tests in .NET using GitHub Copilot.
-
-<br/>
-
----
-
-<br/>
-
-**Surveillance Intelligence Gathering**
-
-Below you can find example questions that you can ask GitHub Copilot to help you get insights on unit testing concepts and how to write unit tests in .NET:
-
-<details>
-  <summary>Click to open Surveillance Intelligence 1</summary>
-
-- Open GitHub Copilot Chat and ask for insights on unit testing concepts and how to write unit tests in .NET
-
-```
-What are unit tests and how can I write them in .NET?
-```
-
-</details>
-
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 2</summary>
-
-- Open GitHub Copilot Chat and ask what technology is used to write unit tests in the current backend project
-
-```
-What technology is used to write unit tests in the current backend project?
-```
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 3</summary>
-
-- Open GitHub Copilot Chat and ask where to implement a unit test in the current backend project
-
-```
-Where can I add a unit test in the current backend project?
-```
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 4</summary>
-
-- Open GitHub Copilot Chat and ask how to run the unit tests in the current backend project
-
-```
-How can I run the unit tests in the current backend project?
-```
-
-</details>
-
-<br/>
-
 ## Task 1: Add missing test using GitHub Copilot Completions
 
 Add the missing test cases for the `GetById` method for `PlanesController` class using GitHub Copilot Completions.
@@ -98,7 +29,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- In `#file:PlanesControllerTests.cs`, append tests covering all missing edge cases for the `GetById()` method, ensuring they follow the file’s existing style.
+- Use Copilot Chat with this prompt:
+
+  ```
+  In #file:PlanesControllerTests.cs, append tests covering all missing edge cases for the GetById() method, ensuring they follow the file's existing style.
+  ```
 
 </details>
 
@@ -247,7 +182,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Ask GitHub Copilot: Generate a list of all the `test method names` for the selected content of the `PlanesController` class.
+- Use Copilot Chat to generate a list of test method names first:
+
+  ```
+  Generate a list of all the test method names for the PlanesController class.
+  ```
 
 </details>
 
@@ -256,15 +195,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Ask GitHub Copilot: In `#file:PlanesControllerTests.cs`, append tests covering all missing edge cases for the PlanesController class, ensuring they follow the file’s existing style.
+- Use Copilot Chat with this prompt to generate all the missing tests:
 
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 4</summary>
-- Try using Copilot Agent mode to generate all the test method names for the `PlanesController` class.
+  ```
+  In #file:PlanesControllerTests.cs, append tests covering all missing edge cases for the PlanesController class, ensuring they follow the file's existing style.
+  ```
 
 </details>
 
@@ -483,8 +418,6 @@ Generate a test class for #file:FlightController. Use the same coding style as t
 
 - Copilot will generate a scaffold test class `FlightControllerTests` for the `FlightController` class. The scaffold will contain a single implemented test method and uses the same coding style as the `PlanesControllerTests` class.
 
-<img src="../../Images/screenshot-createnewtestclass.png" width="500">
-
 
 ```csharp
 using Microsoft.AspNetCore.Mvc;
@@ -544,7 +477,7 @@ Note: that the initialized `FlightController` class is different from the `Plane
 
 <br/>
 
-## Task 4: Run code coverage report again
+## Task 3: Run code coverage report again
 
 Run code coverage report again to see if the coverage has improved
 
@@ -561,7 +494,29 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-Follow steps from previous challenge to run code coverage report again to see if the coverage has improved.
+Follow steps from the previous lab to run code coverage report again to see if the coverage has improved.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- Run the test command with coverage collection from the repo root:
+
+  ```
+  dotnet test wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura
+  ```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 3</summary>
+
+- After generating the report, compare the coverage percentage to the initial run. Adding tests in Tasks 1 and 2 should produce a substantial improvement.
 
 </details>
 

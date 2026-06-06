@@ -106,6 +106,19 @@ Get familiar with the Copilot CLI interactive session.
 
 <br/>
 
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- You can ask Copilot to explore a specific file:
+
+  ```
+  Summarize wright-brothers-backend/WrightBrothersApi/Controllers/PlanesController.cs
+  ```
+
+</details>
+
+<br/>
+
 ---
 
 <br/>
@@ -153,7 +166,24 @@ In Task 0 you explored the project. Now use Copilot CLI to find and fix the `Fli
 <details>
   <summary>Click to open Hint 1</summary>
 
-- If Copilot CLI asks for clarification, provide it: *"The bug is that GET /flights/2 returns a flight with ID 3. The fix should use FirstOrDefault instead of ElementAt."*
+- If Copilot CLI asks for clarification, provide it:
+
+  ```
+  The bug is that GET /flights/2 returns a flight with ID 3. The fix should use FirstOrDefault instead of ElementAt.
+  ```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- If Copilot applies the fix but you want to verify it's correct, ask:
+
+  ```
+  Explain exactly why ElementAt(id) causes the wrong result and confirm the FirstOrDefault fix is correct.
+  ```
 
 </details>
 
@@ -210,7 +240,11 @@ Now commit your fix and open a pull request — all from the Copilot CLI session
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Make sure you are on a branch other than `main` before asking Copilot to create a PR. If needed, ask Copilot: *"Create a new branch called fix/flight-repository-bug and switch to it first."*
+- Make sure you are on a branch other than `main` before asking Copilot to create a PR. If needed, ask:
+
+  ```
+  Create a new branch called fix/flight-repository-bug and switch to it first.
+  ```
 
 </details>
 
@@ -277,6 +311,15 @@ Copilot CLI has its own Plan Mode. Use it to plan a pagination feature for `GET 
   <summary>Click to open Hint 1</summary>
 
 - If you can't find CLI Plan Mode, try typing `/plan` directly in the session prompt.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- Compare the CLI plan output to what Plan Mode in VS Code produces for the same feature. The reasoning should be identical — only the surface (terminal vs. chat panel) is different.
 
 </details>
 

@@ -12,66 +12,6 @@ In your previous project, you focused heavily on testing and ensured at least 80
 
 - Use GitHub Copilot to help with no coding tasks
 
-## Task 0: Aerial surveillance
-
-In this Lab 2.1, you will use GitHub Copilot to Report on Test Coverage in the backend project. GitHub Copilot can help with understanding the concept of test coverage and why it is important. Also you can learn about tools and libraries that can be used to generate test coverage reports and display them in the browser.
-
-Your task is to use GitHub Copilot to gather intelligence on test coverage concepts and tools that can be used to generate test coverage reports for a .NET project.
-
-<br/>
-
----
-
-<br/>
-
-**Surveillance Intelligence Gathering**
-
-Below you can find example questions that you can ask GitHub Copilot to help you get insights on test coverage concepts and tools:
-
-<details>
-  <summary>Click to open Surveillance Intelligence 1</summary>
-
-- Open GitHub Copilot Chat and ask for insights on test coverage concepts and why it is important
-
-```
-What is test coverage and why is it important?
-```
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 2</summary>
-
-- Open GitHub Copilot Chat and ask for insights on tools and libraries that are used to test the backend
-
-```
-What code testing tools are in place for the backend?
-```
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 3</summary>
-
-- Open GitHub Copilot Chat and ask for insights on tools and libraries that can be used to generate test coverage reports for a .NET project
-
-```
-What tools or libraries can I use to generate test coverage reports for a .NET project?
-```
-
-</details>
-
-<br/>
-
----
-
-
-Now you know the importance of test coverage and how to generate test coverage reports for a .NET project. Let's move on to the next task.
-
-
 ## Task 1: Gather coverage reporting for the backend project
 
 Your task is to gather coverage reporting for the backend project and display the code coverage in the browser to see which parts of the code are not being tested.
@@ -85,7 +25,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot Chat how to get insights in code coverage in the backend project and how to display the code coverage in the browser
+- Ask GitHub Copilot Chat how to get insights in code coverage in the backend project and how to display the code coverage in the browser:
+
+  ```
+  How do I configure test coverage for my .NET backend project and display the results in the browser?
+  ```
 
 </details>
 

@@ -10,13 +10,6 @@ When you are testing the new feature and exploring other features in the project
 
 - 20 min
 
-## Task 0: Aerial surveillance
-
-In this Lab 1.2, you will use GitHub Copilot Chat to help you fix a bug in the backend project. This Lab does not require Aerial surveillance. The 
-previous Lab 1.1 should have provided you with the necessary information to understand the project and fix the bug.
-
-<br/>
-
 ## Task 1: Troubleshooting a bug
 
 You discovered a bug in the project where it returns the wrong flight by id.

@@ -27,63 +27,6 @@ The UX Designers have provided the following description of the elements that ne
 
 - Use GitHub Copilot to style the frontend of the project acting like a UX Designer
 
-## Task 0: Aerial surveillance
-
-In this Lab 3.1, you will use GitHub Copilot to style the frontend of the project. GitHub Copilot can act like a UX Designer. You will explore frontend technologies while enhancing usability and accessibility. You will use GitHub Copilot to change colors and contrast.
-
-Your task is to gather intelligence using GitHub Copilot on the frontend project structure and technology used in the project and how to run the frontend application. Also ask what GitHub Copilot knows about web accessibility and design principles.
-
-<br/>
-
----
-
-<br/>
-
-**Surveillance Intelligence Gathering**
-
-Below you can find example questions that you can ask GitHub Copilot to help you get insights on the frontend related topics:
-
-<details>
-  <summary>Click to open Surveillance Intelligence 1</summary>
-
-- Open GitHub Copilot Chat and ask for insights on the frontend project structure and technology used in the project
-
-```
-What is the frontend project structure and technology used in the project?
-```
-
-- Ask Follow-up questions about every individual technology to learn more about it
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 2</summary>
-
-- Open GitHub Copilot Chat and ask for insights on how to run the frontend application
-
-```
-How do I run the frontend application?
-```
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 3</summary>
-
-- Open GitHub Copilot Chat and ask for insights on web accessibility and design principles
-
-```
-What do you know about web accessibility and design principles?
-```
-
-</details>
-
-<br/>
-
 ## Task 1: Change colors and contrast of the subtitle
 
 Explore frontend technologies while enhancing usability and accessibility.
@@ -109,7 +52,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot how to run the frontend application
+- Ask GitHub Copilot how to run the frontend application:
+
+  ```
+  How do I run the frontend application locally?
+  ```
 
 - Open the browser and navigate to the homepage.
 
@@ -131,34 +78,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Describe what changes you want to make to the subtitle in Copilot Chat (Agent Mode).
+- Describe what changes you want to make to the subtitle in Copilot Chat (Agent Mode):
 
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 4</summary>
-- In the terminal, run the frontend application to see the subtitle on the homepage.
-
-```
-cd wright-brothers-frontend
-npm install
-npm run frontend
-```
-
-- Alternatively, you can right-click on the `index.html` file in VS Code and select "Show Preview" or use a Live Server extension to preview the page.
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 5</summary>
-  Use Copilot Agent mode with prompt
-
-```bash
-Change the subtitle on the homepage to make it more accessible to users with visual impairments.
-```
+  ```
+  Change the subtitle on the homepage to have better color contrast for accessibility.
+  ```
 
 </details>
 
@@ -246,29 +170,13 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Describe to GitHub Copilot that you want to center the title and subtitle of the banner
+- Describe to GitHub Copilot that you want to center the title and subtitle of the banner:
+
+  ```
+  Center the title and subtitle of the banner on the homepage.
+  ```
 
 </details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 3</summary>
-
-- Describe to GitHub Copilot that you want to center the title and subtitle of the banner
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 4</summary>
-
-- It can be hard to understand the changes made by GitHub Copilot. Tell Copilot to show the exact HTML that you need to change
-
-</details>
-
-<br/>
 
 ---
 
@@ -364,7 +272,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to change the list of planes to a grid layout
+- Ask GitHub Copilot to change the list of planes to a grid layout:
+
+  ```
+  Change the list of planes to a grid layout.
+  ```
 
 </details>
 
@@ -373,7 +285,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Describe to GitHub Copilot that you want to change the list of planes to a grid layout
+- Use `#file:PlaneList.tsx` to give Copilot the style context:
+
+  ```
+  Change the list of planes in #file:PlaneList.tsx to a responsive grid layout.
+  ```
 
 </details>
 
@@ -457,11 +373,12 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <details>
   <summary>Click to open Expert Solution 2</summary>
-  Use Copilot Agent mode with prompt
 
-```
-Create a new button component named "AddPlaneButton " and route the button to the "/new-plane" page from the HomePage. Use the same style as component named PlaneList.tsx
-```
+- Use Copilot Agent mode with prompt:
+
+  ```
+  Change the list of planes to a grid layout. Make it responsive: 1 column on small screens, 2 on medium, 3 on large. Match the existing card style in PlaneList.tsx.
+  ```
 
 </details>
 

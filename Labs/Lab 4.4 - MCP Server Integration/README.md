@@ -93,6 +93,19 @@ Get oriented with what the MCP server can do.
 
 <br/>
 
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- If Copilot lists tools but you want to confirm MCP is involved (not just built-in Copilot knowledge), ask:
+
+  ```
+  Which of those tools come from the GitHub MCP server versus your built-in capabilities?
+  ```
+
+</details>
+
+<br/>
+
 ---
 
 <br/>
@@ -154,7 +167,13 @@ Use Agent Mode + MCP to query issues and pull requests without leaving VS Code.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- You can follow up with: *"Which of those issues are related to the backend?"* — Copilot will reason over the issue titles and descriptions to filter them for you.
+- You can follow up with:
+
+  ```
+  Which of those issues are related to the backend?
+  ```
+
+  Copilot will reason over the issue titles and descriptions to filter them for you.
 
 </details>
 
@@ -208,7 +227,11 @@ Use Agent Mode to review a source file and automatically create a GitHub issue f
 <details>
   <summary>Click to open Hint 1</summary>
 
-- If you want Copilot to focus on a specific aspect, refine the prompt: *"Focus only on missing input validation and error handling in PlanesController.cs."*
+- If you want Copilot to focus on a specific aspect, refine the prompt:
+
+  ```
+  Focus only on missing input validation and error handling in PlanesController.cs.
+  ```
 
 </details>
 
@@ -217,7 +240,11 @@ Use Agent Mode to review a source file and automatically create a GitHub issue f
 <details>
   <summary>Click to open Hint 2</summary>
 
-- You can ask Copilot to preview the issue body before creating it: *"Show me the issue title and body before you create it."*
+- You can ask Copilot to preview the issue body before creating it:
+
+  ```
+  Show me the issue title and body before you create it.
+  ```
 
 </details>
 
@@ -279,7 +306,11 @@ Use Agent Mode to bridge open issues with the codebase and draft a comment.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- If Copilot lists too many issues to be useful, add a filter: *"Focus only on issues that mention controller, endpoint, or API in their title or description."*
+- If Copilot lists too many issues to be useful, add a filter:
+
+  ```
+  Focus only on issues that mention controller, endpoint, or API in their title or description.
+  ```
 
 </details>
 

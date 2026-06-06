@@ -12,11 +12,6 @@ Besides the style changes, there is also a feature proposed for adding new plane
 
 - Achieve a task by breaking it down into smaller tasks and solving them one by one
 
-## Task 0: Aerial surveillance
-
-In this Lab 3.2, you will use GitHub Copilot to create Interactable components for the frontend project. This Lab does not require Aerial surveillance. The 
-previous Lab 3.1 should have provided you with the necessary information to understand the frontend project.
-
 ## Task 1: Create an interactive button
 
 Use GitHub Copilot to create an Add Plane button component with the following requirements:
@@ -41,7 +36,12 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to create a button component with appropriate interactive states (hover, active) that matches the existing design style
+- Ask GitHub Copilot to create a button component with appropriate interactive states (hover, active) that matches the existing design style:
+
+  ```
+  Create a button component in the same style as #file:PlaneList.tsx with text "Add Plane",
+  a plus icon on the left, hover and active states, and accessibility support.
+  ```
 
 </details>
 
@@ -59,20 +59,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Ask GitHub Copilot to add the button component to the homepage of the application
+- Ask GitHub Copilot to add the button component to the homepage of the application:
 
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 4</summary>
-
-- Make sure to run the frontend application and check if the button component is displayed correctly.
-
-- Hover over the button to check if the button is elevated when hovered
-
-- Make the button disabled and check if the button is grayed out and not interactable
+  ```
+  Add the AddPlaneButton component to the homepage below the Banner component.
+  ```
 
 </details>
 
@@ -232,7 +223,11 @@ Below you can find hints that can help you to solve the task at hand.
 
 - This single task is too much to ask GitHub Copilot to generate in one go. Break it down into smaller tasks and solve them one by one.
 
-- First, ask GitHub Copilot to create a new empty page for adding a new plane and make it accessible via the /add-plane route
+- First, ask GitHub Copilot to create a new empty page for adding a new plane and make it accessible via the /add-plane route:
+
+  ```
+  Create a new empty page for adding a new plane and make it accessible via the /add-plane route. #file:App.tsx
+  ```
 
 </details>
 
@@ -252,18 +247,12 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- After adding the empty page, ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button.
+- After adding the empty page, ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button:
 
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 4</summary>
-
-- Validate the form by filling in the form fields and check if the validation works as expected
-
-- Lastly, style the form to match the design of one of the components e.g. the `PlaneList.tsx` or `AddPlaneButton.tsx` component
+  ```
+  Create a form in AddPlanePage.tsx based on the plane model for a POST to http://localhost:1903/planes.
+  Include validation and a submit button.
+  ```
 
 </details>
 
@@ -511,7 +500,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Lastly, style the form to match the design of the `PlaneList.tsx` component
 
   ```
-  @workspace give me the styled html for the the add plane form to match the design of the #file:PlaneList.tsx component
+  Give me the styled html for the add plane form to match the design of the #file:PlaneList.tsx component
   ```
 
 - Sometimes Copilot does not generate the complete form. In that case, try to ask Copilot to generate the form again.

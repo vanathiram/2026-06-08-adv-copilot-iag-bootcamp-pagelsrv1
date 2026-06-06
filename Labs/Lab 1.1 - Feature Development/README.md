@@ -1,10 +1,6 @@
 # Lab 1.1 - Retrofit and Upgrade ✈ Feature Development with GitHub Copilot
 
-You have joined the Wright Brothers team as a new member and are excited to contribute your expertise. In your first meeting, you discover that the team uses a different technology stack than you're accustomed to, and you are surprised to be immediately assigned a task to add a new feature. All team members are busy with their own tasks and important meetings. The lead developer mentions that they recently started using GitHub Copilot, which has been a game-changer for the team, helping them understand the project and add new features. The meeting ends, leaving you to figure out how to add the new feature on your own.
-
-With a good understanding of the project structure and how to run it locally, you are ready to begin. You check the project backlog and find the assigned user story, which involves adding a feature that allows users to update a plane in the project. However, as you explore the project, you realize there is no existing code related to updating a plane.
-
-You start by writing a simple comment in the code editor describing the functionality you need. Instantly, GitHub Copilot generates the corresponding code for you. Encouraged by this success, you turn to GitHub Copilot Chat and describe the feature in detail. Within moments, it provides the necessary code snippets and integrates them across different parts of the project. With GitHub Copilot's assistance, you quickly implement the feature, amazed at how efficiently it has streamlined your coding process.
+You've been assigned your first task on the Wright Brothers team — add new features to the API using GitHub Copilot Completions and Agent Mode.
 
 ## Estimated time to complete
 
@@ -16,18 +12,22 @@ You start by writing a simple comment in the code editor describing the function
 
 - By describing a feature to GitHub Copilot Chat, it can generate code for you in all the necessary places.
 
-## Use GitHub Copilot
+## Task 0: Orient yourself with Ask Mode
 
-This workshop is dedicated to learning GitHub Copilot. If you already know how to approach the problem independently, please still use GitHub Copilot completions and chat to solve the tasks, as this is essential for the hands-on labs.
+Before writing any code, use Copilot to understand the domain and codebase.
 
-## Task 0: Aerial surveillance
+- Open Copilot Chat and set the mode to **Ask**.
+- Ask the following, one at a time:
 
-> [!NOTE]
-> This workshop is focused on learning how to use GitHub Copilot. If you are new to coding or the technology stack, start by using GitHub Copilot for exploring the project to understand its structure and components, as outlined in this task.
+  ```
+  What is this project about — what's the domain, tech stack, and overall functionality?
+  ```
 
-In this Lab 1.1, you will add features to the backend project using GitHub Copilot Completions and GitHub Copilot Chat. You will run the project locally and interact with the API to test the new features.
+  ```
+  What endpoints does PlanesController expose and how is data stored?
+  ```
 
-Your task is to use GitHub Copilot to gather intelligence and understand the project structure and components.
+- Notice how Ask Mode references specific files in its answers without making any changes.
 
 <br/>
 
@@ -35,17 +35,15 @@ Your task is to use GitHub Copilot to gather intelligence and understand the pro
 
 <br/>
 
-**Surveillance Intelligence Gathering**
-
-Below you can find example questions that you can ask GitHub Copilot to help you understand the backend project:
+**Hints**
 
 <details>
-  <summary>Click to open Surveillance Intelligence 1</summary>
+  <summary>Click to open Hint 1</summary>
 
-- Open GitHub Copilot Chat and ask about the backend project structure.
+- If you want more detail on any part of the answer, follow up directly:
 
   ```
-  What is the structure of the backend project?
+  How does PlaneRepository store data and what are the limitations of that approach?
   ```
 
 </details>
@@ -53,46 +51,9 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 <br/>
 
 <details>
-  <summary>Click to open Surveillance Intelligence 2</summary>
+  <summary>Click to open Hint 2</summary>
 
-- Open GitHub Copilot Chat and ask about the programming languages and frameworks used in the project.
-
-  ```
-  What programming languages and frameworks are used in the backend project and how do they relate to the [Java|Python] framework that I am familiar with.
-  ```
-
-- Make sure to replace `[Java|Python]` with the programming language you are familiar with.
-
-- Ask follow-up questions if you want to understands more shared concepts.
-
-</details>
-
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 3</summary>
-
-- Open GitHub Copilot Chat and ask about the programming languages and frameworks used in the project.
-
-  ```
-  How do I run the backend project and what is the correct directory to run the project?
-  ```
-
-</details>
-
-
-<br/>
-
-
-<details>
-  <summary>Click to open Surveillance Intelligence 4</summary>
-
-- Open GitHub Copilot Chat and ask about the programming languages and frameworks used in the project.
-
-  ```
-  After running the backend project, how do I access the API and how do I make changes to the API methods?
-  ```
+- Make sure the mode dropdown at the bottom of Copilot Chat shows **Ask** — not Agent or Plan.
 
 </details>
 
@@ -102,7 +63,22 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 
 <br/>
 
-Now that you have explored the project, you are ready to start adding new features using GitHub Copilot Completions and GitHub Copilot Chat.
+**Expert Solution**
+
+<details>
+  <summary>Click to open Expert Solution</summary>
+
+- Ask Mode will explain: this is a Wright Brothers aviation history API built with ASP.NET Core (.NET 10), using in-memory repository classes, with a React + TypeScript frontend.
+
+- `PlanesController` exposes: `GET /planes`, `GET /planes/{id}`, `POST /planes`, `PUT /planes/{id}`, and `POST /planes/calculateFlightPath`.
+
+- Understanding the structure before adding features is exactly how experienced developers use Copilot — explore first, implement second.
+
+</details>
+
+<br/>
+
+---
 
 <br/>
 

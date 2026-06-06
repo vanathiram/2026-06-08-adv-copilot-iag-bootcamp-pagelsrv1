@@ -49,6 +49,51 @@ Before planning, explore what you're working with.
 
 - Notice how Ask Mode answers questions and shows references — but does not suggest or make any changes.
 
+<br/>
+
+---
+
+<br/>
+
+**Hints**
+
+<details>
+  <summary>Click to open Hint 1</summary>
+
+- If an answer is too brief, follow up with:
+
+  ```
+  Are there any gaps in the current API — missing CRUD operations or filtering capabilities?
+  ```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- Make sure the mode dropdown at the bottom of Copilot Chat shows **Ask** — not Agent or Plan. Ask Mode answers only; it does not modify files.
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+**Expert Solution**
+
+<details>
+  <summary>Click to open Expert Solution</summary>
+
+- Ask Mode should tell you: `PlanesController` exposes `GET /planes`, `GET /planes/{id}`, `POST /planes`, and `PUT /planes/{id}`. The `Plane` model has `Id`, `Name`, `Year`, `Description`, `RangeInKm`, and `LastUpdated` properties. There is no year-filter endpoint — that gap is exactly what Task 1's plan will address.
+
+</details>
+
+<br/>
+
 ---
 
 ## Task 1: Plan a New Feature — Query Planes by Year
@@ -98,7 +143,11 @@ The product team has asked for an endpoint that returns planes manufactured in a
 <details>
   <summary>Click to open Hint 1</summary>
 
-- If Copilot's plan is too vague, add more context: *"The existing pattern uses IFlightRepository — follow the same pattern for planes."*
+- If Copilot's plan is too vague, add more context:
+
+  ```
+  The existing pattern uses IFlightRepository — follow the same pattern for planes.
+  ```
 
 </details>
 
@@ -107,7 +156,11 @@ The product team has asked for an endpoint that returns planes manufactured in a
 <details>
   <summary>Click to open Hint 2</summary>
 
-- You can ask Plan Mode to explain any part of its plan in more detail before you implement it. For example: *"Explain why IPlaneRepository needs a new method rather than filtering in the controller."*
+- You can ask Plan Mode to explain any part of its plan in more detail before you implement it. For example:
+
+  ```
+  Explain why IPlaneRepository needs a new method rather than filtering in the controller.
+  ```
 
 </details>
 
@@ -183,7 +236,24 @@ The team has flagged that `POST /planes` accepts any payload without validation 
 <details>
   <summary>Click to open Hint 1</summary>
 
-- If you want to see Plan Mode explore multiple approaches, ask: *"Show me two different ways to implement this validation and compare them."*
+- If you want to see Plan Mode explore multiple approaches, ask:
+
+  ```
+  Show me two different ways to implement this validation and compare them.
+  ```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- Push Plan Mode to reason about error responses:
+
+  ```
+  Should validation errors be returned as a 400 Bad Request with field-level messages, or as a generic error? What does ASP.NET Core do automatically?
+  ```
 
 </details>
 

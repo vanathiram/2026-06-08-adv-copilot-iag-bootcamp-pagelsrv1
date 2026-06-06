@@ -12,11 +12,6 @@ You did it, you have successfully created automation for your application to val
 
 - Use GitHub Copilot to generate scripts to achieve a functional goal
 
-## Task 0: Aerial surveillance
-
-In this Lab 4.2, you will use GitHub Copilot to help with Proof of Concepting. This Lab does not require Aerial surveillance. The 
-previous Labs should have provided you with all the necessary information to understand the concepts and complete the tasks.
-
 ## Task 1
 
 Create a script that reads public flight data and counts the total number of airplanes currently in the airspace.
@@ -150,7 +145,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to aggregate the amount of airplanes per country
+- Ask GitHub Copilot to aggregate the amount of airplanes per country:
+
+  ```
+  Change the script to aggregate the amount of airplanes per country
+  ```
 
 
 </details>
@@ -274,7 +273,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to parse the results of the aggregation to JSON and save it to a file
+- Ask GitHub Copilot to parse the results of the aggregation to JSON and save it to a file:
+
+  ```
+  Parse the results of the aggregation to JSON and save it to a file named airplanes-per-country.json
+  ```
 
 </details>
 

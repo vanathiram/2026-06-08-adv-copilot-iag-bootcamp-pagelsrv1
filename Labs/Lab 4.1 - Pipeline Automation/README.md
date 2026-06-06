@@ -15,55 +15,6 @@ After finishing up the frontend changes locally on your machine, you are wonderi
 - Learn how to set up continuous deployment to automatically deploy successful builds to the production server.
 
 
-## Task 0: Aerial surveillance
-
-In this Lab 4.1, you will use GitHub Copilot to automate the build and deployment process of the frontend and backend projects.
-
-Your task is to gather intelligence using GitHub Copilot about why it is important to automate the build and deployment process. You will also learn about GitHub Actions and how to use it to automate the build process.
-
-**Surveillance Intelligence Gathering**
-
-Below you can find example questions that you can ask GitHub Copilot to help you get insights on pipelines and automation.
-
-<details>
-  <summary>Click to open Surveillance Intelligence 1</summary>
-
-- Open GitHub Copilot Chat and ask for insights on why it is important to automate the build and deployment process.
-
-```
-Why is it important to automate the build and deployment process?
-```
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 2</summary>
-
-- Open GitHub Copilot Chat and ask for insights on GitHub Actions and how it can be used to automate the build process.
-
-```
-What are GitHub Actions and how can it be used to automate the build process?
-```
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Surveillance Intelligence 3</summary>
-
-- Open GitHub Copilot Chat and ask how to run GitHub Action workflows and where to find the results.
-
-```
-How do I run GitHub Action workflows and where can I find the results?
-```
-
-</details>
-
-<br/>
-
 ## Task 1: Extend the backend CI pipeline with code coverage
 
 The repository already has a minimal CI pipeline in `.github/workflows/backend-ci.yml` that builds and runs tests. Your task is to **extend** it with the following:
@@ -87,7 +38,12 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Open `.github/workflows/backend-ci.yml` and ask Copilot in Agent Mode to extend it.
+- Open `.github/workflows/backend-ci.yml` and ask Copilot in Agent Mode to extend it:
+
+  ```
+  Extend .github/workflows/backend-ci.yml to collect code coverage during the test run,
+  fail if coverage drops below 20%, and upload the report as a GitHub Actions artifact.
+  ```
 
 </details>
 
@@ -194,7 +150,12 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to use `GitHub Actions` to create a build pipeline for the frontend project.
+- Ask GitHub Copilot to use `GitHub Actions` to create a build pipeline for the frontend project:
+
+  ```
+  Create a GitHub Actions workflow for the frontend application that installs dependencies,
+  installs Playwright, runs Playwright tests, and builds the project for production.
+  ```
 
 </details>
 
