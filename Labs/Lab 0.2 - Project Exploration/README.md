@@ -119,9 +119,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Open GitHub Copilot Chat
-
-- Use the `/help` command to get a list of available commands that could help you to answer all the questions.
+- Open GitHub Copilot Chat and make sure the mode is set to **Ask** (select from the dropdown at the bottom of the chat panel).
 
 </details>
 
@@ -130,15 +128,13 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Open GitHub Copilot Chat and use the `@workspace` command to ask GitHub Copilot. `@workspace` command is used to search through the most relevant project files in order to answer your question.
-
-- For example:
+- Ask questions in plain English — no special prefixes needed. For example:
 
   ```
-  @workspace question comes here
+  What projects are in this repository and what is each one for?
   ```
 
-- Make sure that `@workspace` is the first word in the message.
+  Copilot will search the workspace automatically.
 
 </details>
 
@@ -147,7 +143,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Ask the questions one by one to get more detailed information about every individual question.
+- Ask the questions one by one to get more detailed answers for each topic.
 
 </details>
 
@@ -164,41 +160,31 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <details>
   <summary>Click to open Expert Solution</summary>
 
-- Open GitHub Copilot Chat and type the following question:
+- Open GitHub Copilot Chat. Make sure the mode dropdown (bottom of the chat panel) is set to **Ask**.
 
-  ```sh
-  /help
+- Type each question in plain English, one at a time:
+
+  ```
+  What projects are in this repository and what is each one for?
   ```
 
-- After typing the `/help` command, there is a list of available commands. It also shows the `@workspace` command that can be used to ask about your workspace.
-
-- Open GitHub Copilot Chat and insert the following question:
-
-  ```sh
-  @workspace List all the projects and their purposes?
+  ```
+  What programming language and framework does the backend use?
   ```
 
-- With the `@workspace` command, it understood the directory structure and it found `README.md` file references to explain the project structure and purpose.
-
-- You can find the references used in the `Used References` section inside GitHub Copilot Chat.
-
-- Repeat the same process for the following questions:
-
-  ```sh
-  @workspace What programming languages / frameworks are used for the backend?
+  ```
+  What programming language and framework does the frontend use?
   ```
 
-  ```sh
-  @workspace What programming languages / frameworks are used for the frontend?
+  ```
+  How do I run the backend project?
   ```
 
-  ```sh
-  @workspace How to run the backend project?
+  ```
+  How do I run the frontend project?
   ```
 
-  ```sh
-  @workspace How to run the frontend project?
-  ```
+- Copilot searches the workspace automatically and shows the source references it used in the **Used References** section. Compare the time and effort it took to get answers manually (Task 1) vs. using Ask Mode (Task 2).
 
 </details>
 

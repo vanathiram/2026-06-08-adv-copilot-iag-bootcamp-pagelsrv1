@@ -64,14 +64,15 @@ How do I run GitHub Action workflows and where can I find the results?
 
 <br/>
 
-## Task 1: Automate the build process for the backend application
+## Task 1: Extend the backend CI pipeline with code coverage
 
-Create a build and testing pipeline for the backend application. The pipeline should automate the following:
-- Install dependencies
-- Run the tests
-- Build the backend project
+The repository already has a minimal CI pipeline in `.github/workflows/backend-ci.yml` that builds and runs tests. Your task is to **extend** it with the following:
 
-Consider using GitHub Actions for the workflow to ensure code quality before deployment.
+- Collect code coverage during the test run (Coverlet / Cobertura format)
+- Fail the build if coverage drops below 20%
+- Upload the coverage report as a GitHub Actions artifact so the team can download it
+
+Consider using GitHub Actions and the existing `backend-ci.yml` as your starting point.
 
 <br/>
 
@@ -86,9 +87,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to use `GitHub Actions` or a pipeline tool of your choice to create a build pipeline for the backend project.
-
-- Note: Preferably, use GitHub Actions as it is integrated with GitHub and you can see the build pipeline. Feel free to experiment with other pipeline tools as well.
+- Open `.github/workflows/backend-ci.yml` and ask Copilot in Agent Mode to extend it.
 
 </details>
 
@@ -97,7 +96,9 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Tell GitHub Copilot explicitly that the backend project is a .NET 10.0 project. This will help GitHub Copilot to suggest the correct commands to build and test the project.
+- Use `CollectCoverage=true` and `CoverletOutputFormat=cobertura` flags with `dotnet test`.
+
+- Use the `actions/upload-artifact@v4` action to publish the coverage report.
 
 </details>
 
@@ -106,7 +107,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Make sure to run the pipeline locally using `act` to ensure that it works as expected.
+- Push your changes to GitHub and watch the pipeline run in the **Actions** tab of the repository.
 
 </details>
 
@@ -121,85 +122,44 @@ Below you can find hints that can help you to solve the task at hand.
 Below you can find an expert solution to the task at hand.
 
 > [!IMPORTANT]
-> GitHub Copilot will likely suggest old versions of Actions. Make sure to update the versions to the latest ones. You can find the latest versions on the [GitHub Actions Marketplace](https://github.com/marketplace?type=actions)
+> GitHub Copilot may suggest outdated Action versions. Always use the latest: `actions/checkout@v4`, `actions/setup-dotnet@v4`, `actions/upload-artifact@v4`.
 
 <details>
   <summary>Click to open Expert Solution</summary>
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 4.1 - Task 1 Video](../../Videos/Lab4.1-Task1-thumbnail.png)](../../Videos/Lab4.1-Task1.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and insert the following prompt:
+- Open `.github/workflows/backend-ci.yml` and use Copilot Agent Mode with this prompt:
 
   ```
-  @workspace Create a build pipeline for the backend application. The build pipeline should do the following:
-  - Install dependencies
-  - Run the tests
-  - Build the backend project
+  Extend .github/workflows/backend-ci.yml to:
+  1. Collect code coverage during dotnet test using Coverlet in Cobertura format
+  2. Fail the build if line coverage is below 20%
+  3. Upload the coverage XML as a GitHub Actions artifact named "coverage-report"
 
-  The backend project is a .NET 10.0 project.
+  Use actions/checkout@v4, actions/setup-dotnet@v4, and actions/upload-artifact@v4.
   ```
 
-- GitHub Copilot will suggest the following YAML file:
+- The extended `dotnet test` step should look like:
 
   ```yaml
-  name: CI Pipeline
+  - name: Run tests with coverage
+    run: >
+      dotnet test --no-build
+      wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj
+      /p:CollectCoverage=true
+      /p:CoverletOutputFormat=cobertura
+      /p:Threshold=20
+      /p:ThresholdType=line
 
-  on:
-    push:
-      branches:
-        - main
-    pull_request:
-      branches:
-        - main
-
-  jobs:
-    build-and-test:
-      runs-on: ubuntu-latest
-
-      steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
-
-      - name: Set up .NET
-        uses: actions/setup-dotnet@v3
-        with:
-          dotnet-version: '10.0.x'
-
-      - name: Restore dependencies
-        run: dotnet restore wright-brothers-backend/WrightBrothersApi.sln
-
-      - name: Build the project
-        run: dotnet build --no-restore wright-brothers-backend/WrightBrothersApi.sln
-
-      - name: Run tests
-        run: dotnet test --no-build wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj
+  - name: Upload coverage report
+    uses: actions/upload-artifact@v4
+    with:
+      name: coverage-report
+      path: wright-brothers-backend/WrightBrothersApi.Tests/coverage.cobertura.xml
   ```
 
- - Note: GitHub Copilot managed to create this pipeline by reading the README.md file of the backend project, to analyse it's a .NET 10.0 project and the information about building and testing the project.
-
-- Create a new file `.github/workflows/backend-build.yml` with the suggested YAML file in the root of your repository.
-
-- Now you will run the pipeline locally using `act`. Act is a tool that allows you to run GitHub Actions locally. It's already installed for your current environment. If you are using your local machine, you can install it by following the instructions on the [https://nektosact.com/installation/index.html](https://nektosact.com/installation/index.html).
-
-- Let's now run the backend pipeline locally using the following command:
-
-  ```bash
-  act -W .github/workflows/backend-build.yml --quiet
-  ```
-
-- ✔️ All the steps in the pipeline should run successfully.
-
-- An alternative way to run the pipeline is to push the changes to the remote repository and see the pipeline in action.
+- Push your changes and observe the pipeline run in the **Actions** tab on GitHub.
 
 </details>
 
@@ -254,8 +214,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-
-- Make sure to run the pipeline locally using `act` to ensure that it works as expected.
+- Push your changes to GitHub and check the **Actions** tab to watch the pipeline run.
 
 </details>
 
@@ -277,28 +236,19 @@ Below you can find an expert solution to the task at hand.
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 4.1 - Task 2 Video](../../Videos/Lab4.1-Task2-thumbnail.png)](../../Videos/Lab4.1-Task2.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and insert the following prompt:
+- Open GitHub Copilot Chat (Agent Mode) and enter the following prompt:
 
   ```
-  @workspace Create a build pipeline for the frontend application. The build pipeline should do the following:
-  - Install dependencies
-  - Playwright Install
-  - Install Playwright dependencies
-  - Run the playwright tests
-  - Build the frontend project for production
+  Create a GitHub Actions build pipeline for the frontend application. The pipeline should:
+  - Install Node.js 22 dependencies
+  - Install Playwright and its dependencies
+  - Run the Playwright component tests
+  - Build the frontend for production
+
+  Use actions/checkout@v4 and actions/setup-node@v4.
   ```
 
-- GitHub Copilot will suggest the following YAML file:
+- GitHub Copilot will suggest a YAML file similar to this:
 
   ```yaml
   name: Frontend Build Pipeline
@@ -317,12 +267,12 @@ Below you can find an expert solution to the task at hand.
 
       steps:
         - name: Checkout code
-          uses: actions/checkout@v3
+          uses: actions/checkout@v4
 
         - name: Set up Node.js
-          uses: actions/setup-node@v3
+          uses: actions/setup-node@v4
           with:
-            node-version: '18'
+            node-version: '22'
 
         - name: Install dependencies
           run: npm install
@@ -340,22 +290,14 @@ Below you can find an expert solution to the task at hand.
           run: npm run test-ct
           working-directory: wright-brothers-frontend
 
-        - name: Build frontend project for production
+        - name: Build frontend for production
           run: npm run build:prod
           working-directory: wright-brothers-frontend
   ```
 
-- Create a new file `.github/workflows/frontend-build.yml` with the suggested YAML file in the root of your repository.
+- Create `.github/workflows/frontend-build.yml` with this content.
 
-- Now you will run the pipeline locally using `act`. Act is a tool that allows you to run GitHub Actions locally. It's already installed for your current environment. If you are using your local machine, you can install it by following the instructions on the [https://nektosact.com/installation/index.html](https://nektosact.com/installation/index.html).
-
-- Let's now run the frontend pipeline locally using the following command:
-
-  ```bash
-  act -W .github/workflows/frontend-build.yml --quiet
-  ```
-
-- ✔️ All the steps in the pipeline should run successfully.
+- Push your changes to GitHub and watch the pipeline run in the **Actions** tab.
 
 </details>
 

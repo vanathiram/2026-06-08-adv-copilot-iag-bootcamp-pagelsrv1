@@ -63,13 +63,6 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<details>
-  <summary>Click to open Hint 4</summary>
-
-- Trying making the Codespace Port 1903 Public on the `Ports` tab. <Right-click> on port 1903, change port visibility.
-
-</details>
-
 <br/>
 
 ---
@@ -81,55 +74,276 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Expert Solution 1</summary>
 
-
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 1.2 - Task 1 Video](../../Videos/Lab1.2-Task1-thumbnail.png)](../../Videos/Lab1.2-Task1.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and explain the issue and reproduction steps:
+- Open GitHub Copilot Chat (Ask Mode or Agent Mode) and describe the bug with reproduction steps:
 
   ```
-  @workspace I found a bug in the project where it returns the wrong flight by id. Here are the reproduction steps:
+  I found a bug in the project where it returns the wrong flight by id.
+  Here are the reproduction steps:
   1. Run the backend project locally
-  2. Go to the browser and navigate to http://localhost:1903/flights/2
-  3. I noticed that it returned the flight with the id of 3 instead of 2
+  2. Navigate to http://localhost:1903/flights/2
+  3. It returns the flight with id 3 instead of 2
 
-  Can you help me fix this bug?
+  Can you help me find and fix this bug?
   ```
 
-- GitHub Copilot will provide a solution to fix the bug.
+- GitHub Copilot will identify the root cause in `FlightRepository.cs`. The `GetFlightById` method uses `Flights.ElementAt(id)` which retrieves by **index** (zero-based) rather than by the `Id` property. Flight ID 2 is at index 1 — so `/flights/1` is fine, but `/flights/2` returns the element at index 2, which has ID 3.
 
-  1.  To fix this bug, you should modify the `GetFlightById` method in the FlightRepository to search for a flight by its Id property. Here's how you can do it:
+- The fix:
 
-      ```csharp
-      // In wright-brothers-backend/WrightBrothersApi/Repositories/FlightRepository.cs
-      public Flight GetFlightById(int id)
-      {
-          return Flights.FirstOrDefault(f => f.Id == id);
-      }
-      ```
+  ```csharp
+  // In wright-brothers-backend/WrightBrothersApi/Repositories/FlightRepository.cs
+  public Flight GetFlightById(int id)
+  {
+      return Flights.FirstOrDefault(f => f.Id == id);
+  }
+  ```
 
-  2. After you make the changes, run the backend project locally and follow the reproduction steps to verify that the bug is fixed.
+- After applying the fix, run the backend and verify `GET /flights/2` now returns the flight with ID 2.
 
 </details>
 
 <br/>
 <details>
   <summary>Click to open Expert Solution 2</summary>
-  Use Copilot Agent mode with prompt
 
+  Use Copilot Agent Mode with prompt:
+
+  ```
+  There's a bug in the FlightsController. When I go to /flights/2, the app returns the wrong flight — it shows the flight with ID 3 instead of 2.
+
+  Please investigate and fix the bug so that the correct flight is returned when requesting by ID. Make any updates necessary to resolve this.
+  ```
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+## Task 2: The Disappearing Plane Bug
+
+After fixing the flight bug, you test the planes API. You add a new plane via `POST /planes` and get a `201 Created` response. But when you call `GET /planes` immediately after — the new plane is gone.
+
+Your task is to reproduce this bug, identify the root cause, and fix it.
+
+**Reproduction steps:**
+
+1. Run the backend project locally
+2. Call `POST /planes` with a new plane body:
+
+    ```json
+    {
+      "id": 99,
+      "name": "Wright Model B",
+      "year": 1910,
+      "description": "Improved version of the Model A.",
+      "rangeInKm": 60
+    }
+    ```
+
+3. You receive `201 Created` — success!
+4. Now call `GET /planes`
+5. Notice the new plane is **not in the list**
+
+<br/>
+
+---
+
+<br/>
+
+**Hints**
+
+<details>
+  <summary>Click to open Hint 1</summary>
+
+- Use the REST Client extension (or Swagger at `http://localhost:1903/swagger`) to reproduce the steps above.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- Once reproduced, open Copilot Chat and describe the problem:
+
+  ```
+  I add a plane via POST /planes and get 201 Created, but when I call GET /planes immediately after,
+  the new plane is not in the list. Why is this happening? Where is the data going?
+  ```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 3</summary>
+
+- Look at how `PlanesController` stores its data vs how `FlightsController` stores its data. What's different about them?
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+**Expert Solution**
+
+<details>
+  <summary>Click to open Expert Solution</summary>
+
+- Use Copilot Agent Mode with the following prompt:
+
+  ```
+  There's a bug in PlanesController. I add a plane via POST /planes and get 201 Created,
+  but when I call GET /planes the new plane is not there. The data disappears between requests.
+
+  Please investigate the root cause and fix it. Look at how FlightsController handles data
+  persistence for a reference pattern to follow.
+  ```
+
+- **Root cause:** The original `PlanesController` stored planes in `private readonly List<Plane> Planes = new List<Plane> { ... }` — an **instance field**. ASP.NET Core creates a new controller instance for every HTTP request. Each new request gets a fresh list initialized from the hardcoded values, so any `POST` writes are immediately discarded when the request ends.
+
+- **Fix:** Introduce `IPlaneRepository` and `PlaneRepository`, register it as a **singleton** in `Program.cs`, and inject it into `PlanesController` — exactly as `IFlightRepository` is used in `FlightsController`.
+
+  ```csharp
+  // Program.cs — add after the FlightRepository registration
+  builder.Services.AddSingleton<IPlaneRepository, PlaneRepository>();
+  ```
+
+  ```csharp
+  // PlanesController.cs — constructor injection
+  public PlanesController(ILogger<PlanesController> logger, IPlaneRepository planeRepository)
+  {
+      _logger = logger;
+      _planeRepository = planeRepository;
+  }
+  ```
+
+- After applying the fix, the singleton repository instance persists across requests and the plane data survives between calls.
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+## Task 3: Implement Missing API Endpoints
+
+The frontend application makes API calls that don't have corresponding backend implementations. This means the plane detail page and the aerodynamics features will fail silently or throw errors in Lab 3.
+
+Your task is to find the missing endpoints by examining the frontend service files and implement them in the backend.
+
+> [!NOTE]
+> The `IPlaneRepository` you created in Task 2 now gives you the perfect foundation to add the `calculateFlightPath` endpoint.
+
+<br/>
+
+---
+
+<br/>
+
+**Hints**
+
+<details>
+  <summary>Click to open Hint 1</summary>
+
+- Look at `wright-brothers-frontend/src/services/FlightService.ts` — what endpoints does it call that might not exist in the backend?
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- Look at `wright-brothers-frontend/src/services/PlaneService.ts` — same question.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 3</summary>
+
+- Once you've identified the missing endpoints, use Copilot Agent Mode to implement them:
+
+  ```
+  The frontend service files call backend endpoints that don't exist yet.
+  Examine wright-brothers-frontend/src/services/FlightService.ts and
+  wright-brothers-frontend/src/services/PlaneService.ts to identify the missing endpoints,
+  then implement them in the correct backend controllers.
+  ```
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+**Expert Solution**
+
+<details>
+  <summary>Click to open Expert Solution</summary>
+
+**Missing endpoint 1:** `POST /flights/{planeId}/calculateAerodynamics` — called by `FlightService.ts`
+
+Add to `FlightsController.cs`:
+
+```csharp
+[HttpPost("{planeId}/calculateAerodynamics")]
+public ActionResult<object> CalculateAerodynamics(int planeId)
+{
+    var flights = _flightRepository.GetAllFlights();
+    var totalFlights = Math.Max(1, flights.Count);
+    var liftToDragRatio = Math.Round(4.0 + (totalFlights * 0.5), 2);
+    var dragCoefficient = Math.Round(0.045 - (totalFlights * 0.002), 4);
+    var stallSpeedKph = Math.Round(28.0 + (planeId * 2.5), 1);
+
+    return Ok(new
+    {
+        planeId,
+        liftToDragRatio,
+        dragCoefficient,
+        stallSpeedKph,
+        maxSpeedKph = Math.Round(stallSpeedKph * 1.8, 1)
+    });
+}
 ```
-There's a bug in the FlightsController. When I go to /flights/2, the app returns the wrong flight — it shows the flight with ID 3 instead of 2.
 
-Please investigate and fix the bug so that the correct flight is returned when requesting by ID. Make any updates necessary to resolve this.
+**Missing endpoint 2:** `POST /planes/calculateFlightPath` — called by `PlaneService.ts`
+
+Add to `PlanesController.cs`:
+
+```csharp
+[HttpPost("calculateFlightPath")]
+public ActionResult<object> CalculateFlightPath([FromBody] Plane plane)
+{
+    if (plane == null) return BadRequest("Plane data is required.");
+
+    var waypointCount = Math.Max(2, plane.RangeInKm / 10);
+    var cruisingAltitudeMeters = plane.Year < 1910 ? 150 : 3000;
+    var estimatedSpeedKph = plane.Year < 1910 ? 48 : 120;
+
+    return Ok(new
+    {
+        planeName = plane.Name,
+        totalRangeKm = plane.RangeInKm,
+        estimatedSpeedKph,
+        cruisingAltitudeMeters,
+        waypointCount
+    });
+}
 ```
 
 </details>

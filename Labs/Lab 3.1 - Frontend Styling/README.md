@@ -49,7 +49,7 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 - Open GitHub Copilot Chat and ask for insights on the frontend project structure and technology used in the project
 
 ```
-@workspace What is the frontend project structure and technology used in the project?
+What is the frontend project structure and technology used in the project?
 ```
 
 - Ask Follow-up questions about every individual technology to learn more about it
@@ -64,7 +64,7 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 - Open GitHub Copilot Chat and ask for insights on how to run the frontend application
 
 ```
-@workspace How to run the frontend application?
+How do I run the frontend application?
 ```
 
 </details>
@@ -77,7 +77,7 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 - Open GitHub Copilot Chat and ask for insights on web accessibility and design principles
 
 ```
-@workspace What do you know about web accessibility and design principles?
+What do you know about web accessibility and design principles?
 ```
 
 </details>
@@ -89,8 +89,6 @@ Below you can find example questions that you can ask GitHub Copilot to help you
 Explore frontend technologies while enhancing usability and accessibility.
 
 The subtitle of the banner is hard to read because of the low contrast with the background. Change colors and contrast of the subtitle using GitHub Copilot to make it more accessible to users with visual impairments.
-
-<img src="../../Images/screenshot-banner-subtitle.png" width="500">
 
 <br/>
 
@@ -133,7 +131,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Use the `@workspace` command and describe the changes you want to make to the subtitle
+- Describe what changes you want to make to the subtitle in Copilot Chat (Agent Mode).
 
 </details>
 
@@ -178,20 +176,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 3.1 - Task 1 Video](../../Videos/Lab3.1-Task1-thumbnail.png)](../../Videos/Lab3.1-Task3.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and insert the following prompt:
+- Open GitHub Copilot Chat (Agent Mode) and enter the following prompt:
 
   ```
-  @workspace Change the subtitle on the homepage to make it easier to read for people. Show me the exact HTML that I need to change.
+  Change the subtitle on the homepage to make it easier to read for people. Show me the exact HTML that I need to change.
   ```
 
 - To make the subtitle on the homepage easier to read for people, you can increase the font size and change the color to a higher contrast. Here is the exact HTML you need to change in the `wright-brothers-frontend/src/components/Banner.tsx` component.
@@ -206,7 +194,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - If you are not familiar with the (TailwindCSS) classes used, ask GitHub Copilot to explain this technology:
 
   ```
-  @workspace I don't understand where the css classes come from. Can you explain this to me?
+  I don't understand where the css classes come from. Can you explain this to me?
   ```
 
 - GitHub Copilot will explain that the classes are from the TailwindCSS library and that you can use them to style the components.
@@ -267,7 +255,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Use the `@workspace` command and describe the changes you want to make to the title and subtitle in the banner
+- Describe to GitHub Copilot that you want to center the title and subtitle of the banner
 
 </details>
 
@@ -295,20 +283,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 3.1 - Task 2 Video](../../Videos/Lab3.1-Task2-thumbnail.png)](../../Videos/Lab3.1-Task2.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and insert the following prompt:
+- Open GitHub Copilot Chat (Agent Mode) and enter the following prompt:
 
   ```
-  @workspace Center the title and subtitle inside the banner. Tell me the exact HTML that I need to change.
+  Center the title and subtitle inside the banner. Tell me the exact HTML that I need to change.
   ```
 
 - GitHub Copilot will suggest to add one of the following to the `div` element that need to be centered. `className="flex flex-col items-center justify-center"` or `className="text-center"`
@@ -395,7 +373,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Don't forget to use the `@workspace` command to describe the changes you want to make to the list of planes
+- Describe to GitHub Copilot that you want to change the list of planes to a grid layout
 
 </details>
 
@@ -422,20 +400,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 3.1 - Task 3 Video](../../Videos/Lab3.1-Task3-thumbnail.png)](../../Videos/Lab3.1-Task3.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and insert the following prompt:
+- Open GitHub Copilot Chat (Agent Mode) and enter the following prompt:
 
   ```
-  @workspace Change the list of planes to a grid layout. Make sure that it is responsive for different screen sizes.
+  Change the list of planes to a grid layout. Make sure that it is responsive for different screen sizes.
   ```
 
 - GitHub Copilot will suggest to change the list of planes to a grid layout inside the `wright-brothers-frontend/src/components/PlaneList.tsx` component:

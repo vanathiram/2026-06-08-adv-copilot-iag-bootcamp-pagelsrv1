@@ -19,7 +19,10 @@ previous Labs should have provided you with all the necessary information to und
 
 ## Task 1
 
-Create a script that reads public flight data and count the total amount of airplanes that are currently in the airspace using GitHub Copilot
+Create a script that reads public flight data and counts the total number of airplanes currently in the airspace.
+
+> [!NOTE]
+> The OpenSky Network API (`https://opensky-network.org/api/states/all`) **no longer allows anonymous access** — it returns `401 Unauthorized` for unauthenticated requests. This is intentional. Your task includes discovering this error and adding a graceful fallback so the script still demonstrates the feature without requiring credentials.
 
 <br/>
 
@@ -34,13 +37,17 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to use the Public OpenSky API to get the data of the airplanes in the airspace. GitHub Copilot understands the API and can generate a script that reads the data.
+- Ask GitHub Copilot to create a script using the OpenSky API:
 
 ```
 https://opensky-network.org/api/states/all
 ```
 
-This API provides the current state vector for all aircraft in the airspace. The data is updated every 5 seconds. A state vector consists of the following parameters. With this information, you can calculate the distance between two aircrafts, the speed of an aircraft, the altitude of an aircraft, etc.
+Run the script. You will receive a `401 Unauthorized` error. This is expected — OpenSky requires authentication for this endpoint. Use Agent Mode to add a fallback:
+
+```
+The OpenSky API returns 401 for anonymous requests. Add a SAMPLE_STATES fallback array with at least 5 realistic entries that match the OpenSky state vector format, so the script still runs and demonstrates the feature.
+```
 
 </details>
 
@@ -79,95 +86,43 @@ Below you can find an expert solution to the task at hand.
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 4.2 - Task 1 Video](../../Videos/Lab4.2-Task1-thumbnail.png)](../../Videos/Lab4.2-Task1.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and insert the following prompt:
+- Open GitHub Copilot Chat and enter the following prompt:
 
   ```
-  Create a script that reads the total amount of airplanes that are currently in the airspace.
+  Create a PowerShell script that reads the total number of airplanes currently in the airspace
+  using the OpenSky API (https://opensky-network.org/api/states/all).
+  If the API returns a 401 error, fall back to SAMPLE_STATES — a hardcoded array with at least
+  5 realistic OpenSky state vector entries — and print the total count using the sample data.
   ```
 
-- GitHub Copilot will suggest the following Python script:
-
-  ```python
-  import requests
-
-  def get_flight_data():
-      # URL for the public flight data API
-      url = "https://opensky-network.org/api/states/all"
-      
-      try:
-          response = requests.get(url)
-          response.raise_for_status()  # Raise an error for bad status codes
-          data = response.json()
-          
-          # Extract the 'states' list from the JSON response
-          states = data.get('states', [])
-          
-          # The number of airplanes is the length of the 'states' list
-          airplane_count = len(states)
-          
-          print(f"Total number of airplanes currently in the airspace: {airplane_count}")
-          
-      except requests.exceptions.RequestException as e:
-          print(f"Error fetching flight data: {e}")
-
-  if __name__ == "__main__":
-      get_flight_data()
-  ```
-
-- I am not a Python developer, so I will ask GitHub Copilot to generate a PowerShell script instead.
-
-- Ask GitHub Copilot a follow-up question to generate a PowerShell script:
-
-  ```
-  Create the same script in PowerShell
-  ```
-
-- GitHub Copilot will suggest the following PowerShell script:
+- GitHub Copilot will generate a PowerShell script with a fallback. The key pattern looks like:
 
   ```powershell
-  # Define the URL for the public flight data API
-  $url = "https://opensky-network.org/api/states/all"
+  # Fallback sample data when OpenSky API returns 401
+  $SAMPLE_STATES = @(
+      @("abc123", "N12345 ", "US", 1717200000, 1717200000, -87.6298, 41.8781, 10000, $false, 250, 45, $null, $null, $null, "1234", $false, 0),
+      @("def456", "BA0117 ", "GB", 1717200000, 1717200000, -0.4543, 51.4775, 11000, $false, 270, 90, $null, $null, $null, "5600", $false, 0),
+      @("ghi789", "LH0400 ", "DE", 1717200000, 1717200000, 8.5622, 50.0379, 9000, $false, 220, 180, $null, $null, $null, "3400", $false, 0),
+      @("jkl012", "AF0001 ", "FR", 1717200000, 1717200000, 2.3522, 48.8566, 12000, $false, 300, 270, $null, $null, $null, "6700", $false, 0),
+      @("mno345", "KL0601 ", "NL", 1717200000, 1717200000, 4.9041, 52.3676, 8000, $false, 200, 0, $null, $null, $null, "2100", $false, 0)
+  )
 
+  $url = "https://opensky-network.org/api/states/all"
   try {
-      # Fetch the flight data
-      $response = Invoke-RestMethod -Uri $url -Method Get
-      
-      # Extract the 'states' array from the JSON response
+      $response = Invoke-RestMethod -Uri $url -Method Get -ErrorAction Stop
       $states = $response.states
-      
-      # The number of airplanes is the length of the 'states' array
-      $airplaneCount = $states.Count
-      
-      # Print the total number of airplanes
-      Write-Output "Total number of airplanes currently in the airspace: $airplaneCount"
-      
   } catch {
-      Write-Error "Error fetching flight data: $_"
+      Write-Warning "OpenSky API unavailable (likely 401). Using sample data."
+      $states = $SAMPLE_STATES
   }
+
+  Write-Output "Total airplanes in the airspace: $($states.Count)"
   ```
 
-- Copy the PowerShell script to a new file `get-airplanes.ps1` in the root of your repository.
-
-- Open a terminal and run the script by executing the following command:
+- Copy the script to `get-airplanes.ps1` in the root of your repository and run it:
 
   ```bash
   pwsh get-airplanes.ps1
-  ```
-
-- The script should output the total amount of airplanes in the airspace.
-
-  ```
-  Total airplanes in the airspace: 11192
   ```
 
 </details>
@@ -224,17 +179,7 @@ Below you can find an expert solution to the task at hand.
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 4.2 - Task 2 Video](../../Videos/Lab4.2-Task2-thumbnail.png)](../../Videos/Lab4.2-Task2.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and continue the conversation with GitHub Copilot and ask to aggregate the amount of airplanes per country:
+- Continue the conversation with Copilot and ask to aggregate the amount of airplanes per country:
 
   ```
   Change the script to aggregate the amount of airplanes per country
@@ -358,17 +303,7 @@ Below you can find an expert solution to the task at hand.
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 4.2 - Task 3 Video](../../Videos/Lab4.2-Task3-thumbnail.png)](../../Videos/Lab4.2-Task3.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and continue the conversation with GitHub Copilot and ask to parse the results of the aggregation to JSON and save it to a file:
+- Continue the conversation and ask to save results to JSON:
 
   ```
   Parse the results of the aggregation to JSON and save it to a file
@@ -437,22 +372,111 @@ Below you can find an expert solution to the task at hand.
 
 <br/>
 
-## Optional - Bonus Tasks
+## Task 4: Build a Visual Flight Tracker with Leaflet.js
 
-> [!CAUTION]
-> Please be aware that this challenge does not include guardrails or provided solutions. You are encouraged to navigate and solve the tasks independently, which will help enhance your problem-solving skills and deepen your understanding of the frameworks and technologies involved.
+The team wants a visual proof of concept — an HTML page that shows aircraft on a map. Your task is to use Agent Mode to generate a self-contained `flight_leaflet_demo.html` file that:
 
-For if you have time left and full of curiosity, you can try these bonus tasks:
+- Displays a Leaflet.js world map
+- Has a country dropdown to filter aircraft by origin country
+- Renders circle markers for each aircraft colored by whether the plane is on the ground (green) or airborne (blue)
+- Includes a tooltip on each marker showing callsign, country, altitude, and speed
+- Uses embedded `SAMPLE_STATES` fallback data when the OpenSky API is unavailable (401)
 
-1. Create a script that reads the JSON file generated in the previous task and visualizes the data using a chart (e.g., bar chart) to show the number of airplanes per country. You can use a tool like PowerShell with the PSWriteHTML module or a Python script with matplotlib or plotly.
-Automate Data Collection:
+<br/>
 
-2. Set up a scheduled task to run the PowerShell script at regular intervals (e.g., every hour) to collect and store the data over time. This can help in analyzing trends and patterns in air traffic.
-Enhance Data with Additional Information:
+---
 
-3. Extend the script to include additional information about each airplane, such as its altitude, speed, and heading. This data can be included in the JSON file and used for more detailed analysis or visualization.
+<br/>
 
-4. Anything else you can think of that would be interesting to explore with the data collected from the API.
+**Hints**
+
+<details>
+  <summary>Click to open Hint 1</summary>
+
+- Use Copilot Agent Mode with a detailed prompt describing all the requirements above. The more specific you are, the better the generated code.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- Include `SAMPLE_STATES` in the prompt: tell Copilot to embed fallback data for at least 5 countries so the demo works without any API key or credentials.
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+**Expert Solution**
+
+<details>
+  <summary>Click to open Expert Solution</summary>
+
+- Use Copilot Agent Mode with this prompt:
+
+  ```
+  Create a self-contained flight_leaflet_demo.html file that:
+  1. Uses Leaflet.js (CDN) to display a world map centered at [20, 0] zoom 2
+  2. Has a country dropdown that filters visible aircraft by origin country
+  3. Tries to fetch live data from https://opensky-network.org/api/states/all
+     - If the fetch fails (e.g., 401), falls back to SAMPLE_STATES
+  4. SAMPLE_STATES must have at least 5 entries covering different countries (US, GB, DE, FR, NL)
+     Each entry follows the OpenSky format: [icao24, callsign, origin_country, ..., longitude, latitude, ..., on_ground, velocity, ...]
+  5. Renders a circleMarker for each aircraft:
+     - Blue if airborne (on_ground == false)
+     - Green if on ground (on_ground == true)
+  6. Tooltip shows: callsign, country, altitude (meters), speed (m/s)
+  7. The file must work by opening it directly in a browser with no server needed
+  ```
+
+- Open the generated `flight_leaflet_demo.html` in your browser. You should see a map with colored markers. The country dropdown filters the markers.
+
+</details>
+
+<br/>
+
+---
+
+<br/>
+
+## Task 5 (Bonus): Authenticated OpenSky Requests
+
+The sample data is useful for demos, but to get real live data you need to authenticate with OpenSky.
+
+- Create a free account at [https://opensky-network.org/](https://opensky-network.org/)
+- Use Agent Mode to update your script to pass credentials via a Basic Auth header
+
+<br/>
+
+**Expert Solution**
+
+<details>
+  <summary>Click to open Expert Solution</summary>
+
+  ```powershell
+  # Basic auth — replace with your OpenSky credentials
+  $username = "your_username"
+  $password = "your_password"
+  $base64Auth = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("$username`:$password"))
+
+  $url = "https://opensky-network.org/api/states/all"
+  $headers = @{ Authorization = "Basic $base64Auth" }
+
+  $response = Invoke-RestMethod -Uri $url -Method Get -Headers $headers
+  Write-Output "Total airplanes: $($response.states.Count)"
+  ```
+
+  > [!NOTE]
+  > Authenticated requests allow up to 400 API calls per day on a free account. Anonymous requests are no longer supported.
+
+</details>
+
+<br/>
 
 <br/>
 

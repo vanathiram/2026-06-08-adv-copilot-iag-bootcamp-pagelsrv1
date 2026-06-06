@@ -50,9 +50,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Make sure to use `@workspace` to make GitHub Copilot understand that it should generate a button component that matches the frontend project structure.
-
-- Use `#file` command to reference the `PlaneList.tsx` component to make GitHub Copilot understand the style of the button
+- Use `#file` to reference the `PlaneList.tsx` component to make GitHub Copilot understand the style of the button
 
 </details>
 
@@ -93,20 +91,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 3.2 - Task 1 Video](../../Videos/Lab3.2-Task1-thumbnail.png)](../../Videos/Lab3.2-Task1.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and insert the following prompt:
+- Open GitHub Copilot Chat (Agent Mode) and enter the following prompt:
 
   ```
-  @workspace Create a button component and route the button to the add new plane page
+  Create a button component and route the button to the add new plane page
 
   - Create a button that is in the same style as #file:PlaneList.tsx
   - Button text is "Add Plane"
@@ -292,46 +280,14 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
+- Important: break the task into smaller steps.
 
-**NOTE: This expert solution is divided into two parts:**
+- Start by creating an empty page for adding a new plane and making it accessible via the /add-plane route.
 
-Part 1:
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 3.2 - Task 2 - Part 1 Video](../../Videos/Lab3.2-Task2-Part1-thumbnail.png)](../../Videos/Lab3.2-Task2-Part1.mp4)
-
-</div>
-
-
-Part 2:
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 3.2 - Task 2 - Part 1 - Video](../../Videos/Lab3.2-Task2-Part2-thumbnail.png)](../../Videos/Lab3.2-Task2-Part2.mp4)
-
-</div>
-
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Important in this solution we are going to break the task into smaller tasks and solve them one by one.
-
-- Let's start by creating an empty page for adding a new plane and making it accessible via the /add-plane route
-
-- Open GitHub Copilot Chat and insert the following prompt:
+- Open GitHub Copilot Chat (Agent Mode) and enter:
 
   ```
-  @workspace create a new empty page for adding a new plane and make it accessible via the /add-plane route
-  ```
-
-- With this prompt GitHub Copilot gives a very generic solution, even giving wrong suggestions. We need to give GitHub Copilot a bit more information to generate the correct code.
-
-- Open GitHub Copilot Chat and insert the same prompt and reference the `App.tsx` file, because that is where the routes are defined:
-
-  ```
-  @workspace create a new empty page for adding a new plane and make it accessible via the /add-plane route. #file:App.tsx
+  Create a new empty page for adding a new plane and make it accessible via the /add-plane route. #file:App.tsx
   ```
 
 - GitHub Copilot will provide a step-by-step guide on how to create the new page accessible via the /add-plane route:
@@ -388,7 +344,7 @@ Part 2:
 - Ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button
 
   ```
-  @workspace create a form in the add plane page. The form fields are based #file:plane.ts model. Validate the form fields and display the error messages below the input fields. There should be a submit button that validates the form and logs the form data to the console
+  Create a form in the add plane page. The form fields are based on #file:plane.ts model. Validate the form fields and display the error messages below the input fields. There should be a submit button that validates the form and logs the form data to the console.
   ```
 
 - Make sure to reference `#file:plane.ts` in the prompt. This tells GitHub Copilot to use the plane model defined in the plane.ts file to generate the form fields.

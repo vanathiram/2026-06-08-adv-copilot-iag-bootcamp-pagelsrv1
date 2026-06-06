@@ -1,0 +1,57 @@
+Flight Tracker Demo — Leaflet.js Frontend App
+
+
+## Flight Data Leaflet Demo with Country Dropdown
+Steps:
+1. Create a new file named `flight_leaflet_demo.html`.
+
+2. Include a full-screen Leaflet.js map centered initially on the United States (`[37.8, -96], zoom 5`).
+
+3. In the `<head>`, add a `<style>` block to double the tooltip font size:
+   html
+   <style>
+     .leaflet-tooltip {
+       font-size: 2em;
+     }
+   </style>
+
+4. Add a `<select>` dropdown with a few predefined countries (e.g. "United States", "Germany", "Australia", "United Kingdom", "Ireland").
+
+5. Define a simple country lookup containing each country’s center lat/lon and zoom level:
+  - United States → center of USA, zoom 5
+  - United Kingdom → center of UK, zoom 7
+  - Ireland → center of Ireland, zoom 7
+  - Germany → center of Germany, zoom 6
+  - Australia → center of Australia, zoom 5
+
+6. When the user selects a country:
+
+   - Fetch live flight data from:
+
+     ```
+     https://opensky-network.org/api/states/all
+     ```
+   - Filter aircraft to only those whose `origin_country` matches the selected country.
+   - Zoom and center the map on the geographic area of the selected country.
+   - Limit the number of aircraft to 50.
+
+7. Plot aircraft as circular markers at `[latitude, longitude]`.
+
+8. Color each marker:
+
+   * Red if `on_ground === true`.
+   * Blue if `on_ground === false`.
+
+9. Make sure markers remain clearly visible at all zoom levels by using a fixed pixel `radius` (e.g. `radius: 8`).
+
+10. Bind a tooltip to each marker showing:
+
+   - Callsign
+   - Velocity (m/s)
+   - Altitude (m)
+   - Heading (degrees)
+
+11. Gracefully skip any aircraft that lack lat/lon data.
+
+12. 🛑 Stop after completing this so I can review the output before continuing.
+

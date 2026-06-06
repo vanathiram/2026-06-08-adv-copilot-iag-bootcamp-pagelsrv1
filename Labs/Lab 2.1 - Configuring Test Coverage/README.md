@@ -47,7 +47,7 @@ What is test coverage and why is it important?
 - Open GitHub Copilot Chat and ask for insights on tools and libraries that are used to test the backend
 
 ```
-@workspace what code testing tools are in place for the backend
+What code testing tools are in place for the backend?
 ```
 </details>
 
@@ -128,20 +128,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 2.1 - Task 1 Video](../../Videos/Lab2.1-Task1-thumbnail.png)](../../Videos/Lab2.1-Task1.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open GitHub Copilot Chat and ask for insights on code coverage for the backend project
+- Open GitHub Copilot Chat and ask for insights on code coverage for the backend project (Ask Mode):
 
 ```
-@workspace how do I get insights on test coverage for my backend project and how do i display the test coverage in the browser? Use the cobertura outlet
+How do I get insights on test coverage for my .NET backend project and display the results in the browser? Use the cobertura format.
 ```
 
 - GitHub Copilot will provide a step by step guide that you can follow to gather coverage reporting for the WebApi project:
@@ -176,10 +166,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
      Or you can open the `index.html` file in the browser directly.
 
-     Now visit the URL provided by the Python server (e.g., http://localhost:8000) to see the code coverage report in the browser.
-
-    ### Summary
-    <img src="../../Images/screenshot-coveragereport.png" width="700">
+     Now open `coveragereport/index.html` in the browser to see the code coverage report.
 
 </details>
 

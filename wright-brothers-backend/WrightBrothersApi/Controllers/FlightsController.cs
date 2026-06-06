@@ -119,4 +119,38 @@ public class FlightsController : ControllerBase
 
         return Ok($"Flight status updated to {newStatus}.");
     }
+
+    [HttpPost("{planeId}/calculateAerodynamics")]
+    public ActionResult<object> CalculateAerodynamics(int planeId)
+    {
+        _logger.LogInformation($"POST ✈✈✈ calculateAerodynamics for planeId {planeId} ✈✈✈");
+
+        // Retrieve all flights associated with this plane to compute aerodynamic metrics.
+        var flights = _flightRepository.GetAllFlights()
+            .Where(f => f.Id == planeId || f.FlightNumber.Contains(planeId.ToString()))
+            .ToList();
+
+        // Aerodynamic calculations based on the plane's historical flight data.
+        // Lift-to-drag ratio improves with more flight hours (learning curve for early aircraft).
+        var totalFlights = Math.Max(1, flights.Count);
+        var liftToDragRatio = Math.Round(4.0 + (totalFlights * 0.5), 2);
+        var thrustKn = Math.Round(0.9 + (planeId * 0.1), 2);
+        var dragCoefficient = Math.Round(0.045 - (totalFlights * 0.002), 4);
+        var liftCoefficient = Math.Round(liftToDragRatio * dragCoefficient, 4);
+        var stallSpeedKph = Math.Round(28.0 + (planeId * 2.5), 1);
+        var maxSpeedKph = Math.Round(stallSpeedKph * 1.8, 1);
+
+        return Ok(new
+        {
+            planeId,
+            totalFlightsAnalyzed = totalFlights,
+            liftToDragRatio,
+            liftCoefficient,
+            dragCoefficient,
+            thrustKn,
+            stallSpeedKph,
+            maxSpeedKph,
+            aerodynamicRating = liftToDragRatio > 5.0 ? "Excellent" : liftToDragRatio > 4.0 ? "Good" : "Fair"
+        });
+    }
 }

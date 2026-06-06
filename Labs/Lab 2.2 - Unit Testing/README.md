@@ -48,7 +48,7 @@ What are unit tests and how can I write them in .NET?
 - Open GitHub Copilot Chat and ask what technology is used to write unit tests in the current backend project
 
 ```
-@workspace What technology is used to write unit tests in the current backend project?
+What technology is used to write unit tests in the current backend project?
 ```
 
 </details>
@@ -61,7 +61,7 @@ What are unit tests and how can I write them in .NET?
 - Open GitHub Copilot Chat and ask where to implement a unit test in the current backend project
 
 ```
-@workspace where can I add a unit test in the current backend project?
+Where can I add a unit test in the current backend project?
 ```
 
 </details>
@@ -74,7 +74,7 @@ What are unit tests and how can I write them in .NET?
 - Open GitHub Copilot Chat and ask how to run the unit tests in the current backend project
 
 ```
-@workspace how can I run the unit tests in the current backend project?
+How can I run the unit tests in the current backend project?
 ```
 
 </details>
@@ -134,19 +134,9 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
+- Open `wright-brothers-backend/WrightBrothersApi.Tests/Controllers/PlanesControllerTests.cs`
 
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 2.2 - Task 1 Video](../../Videos/Lab2.2-Task1-thumbnail.png)](../../Videos/Lab2.2-Task1.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-- Open `wright-brothers-backend/WrightBrothersApi.Tests/Controllers/PlanesControllerTests.cs` class inside your editor
-
-- Also make sure that the `wright-brothers-backend/WrightBrothersApi/Controllers/PlanesController.cs` class is open in the editor
+- Also open `wright-brothers-backend/WrightBrothersApi/Controllers/PlanesController.cs` in the editor
 
 > [!NOTE]
 > GitHub Copilot will use open files in the editor to enrich the context and provide better completions
@@ -157,12 +147,20 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 public class PlanesControllerTests
 {
     private readonly ILogger<PlanesController> _logger;
+    private readonly IPlaneRepository _planeRepository;
     private readonly PlanesController _planesController;
 
     public PlanesControllerTests()
     {
         _logger = Substitute.For<ILogger<PlanesController>>();
-        _planesController = new PlanesController(_logger);
+        _planeRepository = Substitute.For<IPlaneRepository>();
+        _planeRepository.GetAllPlanes().Returns(new List<Plane>
+        {
+            new Plane { Id = 1, Name = "Wright Flyer", Year = 1903, RangeInKm = 12 },
+            new Plane { Id = 2, Name = "Wright Flyer II", Year = 1904, RangeInKm = 24 },
+            new Plane { Id = 3, Name = "Wright Model A", Year = 1908, RangeInKm = 40 }
+        });
+        _planesController = new PlanesController(_logger, _planeRepository);
     }
 
     [Fact]
@@ -283,24 +281,14 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-**Click the thumbnail below to watch the expert solution video:**
-
-<div style="max-width: 400px;">
-
-  [![Click to Watch Lab 2.2 - Task 2 Video](../../Videos/Lab2.2-Task2-thumbnail.png)](../../Videos/Lab2.2-Task2.mp4)
-
-</div>
-
-**Below is the step-by-step guide on how the expert would solve the task:**
-
-In this solution we will use GitHub Copilot Chat to generate all the test method names for the `PlanesController` class and after use GitHub Copilot Completions to implement the tests.
+In this solution we will use Copilot Agent Mode to generate all missing tests for the `PlanesController` class.
 
 - Open the `wright-brothers-backend/WrightBrothersApi/Controllers/PlanesController.cs` class inside your editor
 
 - Press `Ctrl + A` to select all the content of the `PlanesController` class
 
 ```
-Create all the unit tests including edge cases for this. Use XUnit and FluentAssertions.
+In #file:PlanesControllerTests.cs, append tests covering all missing edge cases for the PlanesController class, ensuring they follow the file's existing style. Use NSubstitute for mocking IPlaneRepository.
 ```
 
 > [!NOTE]
