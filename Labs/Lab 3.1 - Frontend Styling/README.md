@@ -69,7 +69,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Frontend technology evolves rapidly and you might not be familiar with the technology used in the project. Ask GitHub Copilot to help you understand the frontend project structure and the technology used.
+- If you're unfamiliar with the frontend tech stack, ask Copilot to orient you first:
+
+  ```
+  What frontend framework, CSS library, and build tool does this project use? How is the project structured?
+  ```
 
 </details>
 

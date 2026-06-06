@@ -12,7 +12,7 @@ You did it, you have successfully created automation for your application to val
 
 - Use GitHub Copilot to generate scripts to achieve a functional goal
 
-## Task 1
+## Task 1: Count Airplanes in the Airspace
 
 Create a script that reads public flight data and counts the total number of airplanes currently in the airspace.
 
@@ -128,7 +128,7 @@ Below you can find an expert solution to the task at hand.
 
 <br/>
 
-## Task 2
+## Task 2: Aggregate by Country
 
 Adjust the script so that it aggregates per country the amount of airplanes that are currently in the airspace using GitHub Copilot
 
@@ -188,8 +188,6 @@ Below you can find an expert solution to the task at hand.
   Luxembourg - 12
   Finland - 1234
   ```
-
-  // TODO Screenshot on copilot history button to open earlier conversations
 
 - GitHub Copilot will suggest the following PowerShell script:
 
@@ -256,9 +254,9 @@ Below you can find an expert solution to the task at hand.
 
 <br/>
 
-## Task 3
+## Task 3: Save Results to JSON
 
-Parse the results of the aggregration to JSON and Save it to a file using GitHub Copilot
+Parse the results of the aggregation to JSON and save it to a file using GitHub Copilot
 
 <br/>
 

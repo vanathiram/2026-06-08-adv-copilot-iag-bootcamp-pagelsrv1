@@ -52,7 +52,12 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Open GitHub Copilot Chat and explain the issue and reproduction steps.
+- Open GitHub Copilot Chat (Ask Mode) and describe the bug with the exact symptoms:
+
+  ```
+  I found a bug: GET /flights/2 returns the flight with ID 3 instead of ID 2.
+  Can you find the root cause in the repository code?
+  ```
 
 </details>
 

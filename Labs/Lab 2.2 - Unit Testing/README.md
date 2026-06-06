@@ -372,7 +372,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask Copilot to create a new test class for the `FlightController` class and use the same coding style as the `PlanesControllerTests` class
+- Ask Copilot to create a new test class for the `FlightController` class and use the same coding style as the `PlanesControllerTests` class:
+
+  ```
+  Generate a test class for #file:FlightsController.cs using the same coding style as #file:PlanesControllerTests.cs
+  ```
 
 </details>
 
@@ -477,7 +481,7 @@ Note: that the initialized `FlightController` class is different from the `Plane
 
 <br/>
 
-## Task 3: Run code coverage report again
+## Task 4: Run code coverage report again
 
 Run code coverage report again to see if the coverage has improved
 
@@ -494,7 +498,11 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-Follow steps from the previous lab to run code coverage report again to see if the coverage has improved.
+- Make sure `dotnet-reportgenerator-globaltool` is installed. If not, install it first:
+
+  ```sh
+  dotnet tool install -g dotnet-reportgenerator-globaltool
+  ```
 
 </details>
 
@@ -531,11 +539,19 @@ Follow steps from the previous lab to run code coverage report again to see if t
 <details>
   <summary>Click to open Expert Solution</summary>
 
-- Run the command from previous task to run code coverage report again to see if the coverage has improved.
+- Run the tests with coverage collection:
 
-- Open the code coverage report in the browser to see the updated code coverage.
+  ```sh
+  dotnet test wright-brothers-backend/WrightBrothersApi.Tests/WrightBrothersApi.Tests.csproj /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura
+  ```
 
-- You should see a substantial increase in the code coverage percentage after adding all the new tests.
+- Regenerate the HTML report:
+
+  ```sh
+  reportgenerator -reports:wright-brothers-backend/WrightBrothersApi.Tests/coverage.cobertura.xml -targetdir:coveragereport -reporttypes:Html
+  ```
+
+- Open `coveragereport/index.html` in the browser. Coverage should now be well above the 20% threshold — adding tests in Tasks 1–3 typically lifts it from under 20% to 60%+.
 
 </details>
 
