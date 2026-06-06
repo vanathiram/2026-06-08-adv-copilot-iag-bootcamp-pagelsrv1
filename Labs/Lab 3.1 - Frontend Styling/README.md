@@ -414,3 +414,7 @@ Add a new feature to the frontend application that allows users to view details,
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 3.2 • Creating Interactable Components](../Lab%203.2%20-%20Creating%20Interactable%20Components/README.md)

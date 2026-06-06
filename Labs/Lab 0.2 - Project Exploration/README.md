@@ -213,3 +213,7 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 1.0 • Planning with Copilot](../Lab%201.0%20-%20Planning%20with%20Copilot/README.md)

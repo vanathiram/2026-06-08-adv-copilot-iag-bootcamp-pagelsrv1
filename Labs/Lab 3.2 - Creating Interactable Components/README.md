@@ -662,3 +662,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 4.1 • Pipeline Automation](../Lab%204.1%20-%20Pipeline%20Automation/README.md)

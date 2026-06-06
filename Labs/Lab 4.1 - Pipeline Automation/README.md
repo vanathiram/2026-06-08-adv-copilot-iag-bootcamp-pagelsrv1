@@ -290,3 +290,7 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 4.2 • Proof of Concepting](../Lab%204.2%20-%20Proof%20of%20Concepting/README.md)

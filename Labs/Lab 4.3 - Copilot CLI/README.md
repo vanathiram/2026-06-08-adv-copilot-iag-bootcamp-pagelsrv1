@@ -360,3 +360,7 @@ The Plan Mode output in CLI is equivalent to what you'd see in VS Code — the k
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 4.4 • MCP Server Integration](../Lab%204.4%20-%20MCP%20Server%20Integration/README.md)

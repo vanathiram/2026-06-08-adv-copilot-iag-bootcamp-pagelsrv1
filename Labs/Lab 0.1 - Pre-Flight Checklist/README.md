@@ -120,3 +120,7 @@ A few tips to keep in mind throughout the workshop:
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
 
+---
+
+➡️ Continue to [Lab 0.2 • Project Exploration](../Lab%200.2%20-%20Project%20Exploration/README.md)
+

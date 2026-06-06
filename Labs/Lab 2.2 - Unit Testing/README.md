@@ -545,3 +545,7 @@ Follow steps from the previous lab to run code coverage report again to see if t
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 3.1 • Frontend Styling](../Lab%203.1%20-%20Frontend%20Styling/README.md)

@@ -486,3 +486,7 @@ The sample data is useful for demos, but to get real live data you need to authe
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 4.3 • Copilot CLI](../Lab%204.3%20-%20Copilot%20CLI/README.md)

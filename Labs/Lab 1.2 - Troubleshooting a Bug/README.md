@@ -346,3 +346,7 @@ public ActionResult<object> CalculateFlightPath([FromBody] Plane plane)
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 2.1 • Configuring Test Coverage](../Lab%202.1%20-%20Configuring%20Test%20Coverage/README.md)

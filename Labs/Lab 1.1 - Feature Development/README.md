@@ -378,3 +378,7 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 ### Congratulations you've made it to the end! &#9992;
 
 #### And with that, you've now concluded this module. We hope you enjoyed it! &#x1F60A;
+
+---
+
+➡️ Continue to [Lab 1.2 • Troubleshooting a Bug](../Lab%201.2%20-%20Troubleshooting%20a%20Bug/README.md)
