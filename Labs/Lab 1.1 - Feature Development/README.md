@@ -12,22 +12,16 @@ You've been assigned your first task on the Wright Brothers team — add new fea
 
 - By describing a feature to GitHub Copilot Chat, it can generate code for you in all the necessary places.
 
-## Task 0: Orient yourself with Ask Mode
+## Task 0: Bring Your Plan Forward
 
-Before writing any code, use Copilot to understand the domain and codebase.
+In Lab 1.0 you used Plan Mode to design the query-by-year feature. Before writing any code, carry that plan into this lab.
 
-- Open Copilot Chat and set the mode to **Ask**.
-- Ask the following, one at a time:
+- Open your Lab 1.0 Copilot Chat session and **copy the plan** that Plan Mode generated.
+- Open a new Copilot Chat and switch the mode to **Agent**.
+- Paste the plan in and send it. Agent Mode will read it and confirm it understands the scope before making any changes.
 
-  ```
-  What endpoints does PlanesController expose and what does each one do?
-  ```
-
-  ```
-  How does PlaneRepository store data and what are the limitations of that approach?
-  ```
-
-- Notice how Ask Mode references specific files in its answers without making any changes.
+> [!NOTE]
+> You don't need to click **Start Implementation** in Lab 1.0 — pasting the plan text into Agent Mode here achieves the same result. You are in control of when implementation starts.
 
 <br/>
 
@@ -40,10 +34,10 @@ Before writing any code, use Copilot to understand the domain and codebase.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- If you want more detail on any part of the answer, follow up directly:
+- If you closed the Lab 1.0 chat, you can regenerate the plan quickly. Switch to **Plan Mode** and enter:
 
   ```
-  How does PlaneRepository store data and what are the limitations of that approach?
+  Plan the implementation of a GET endpoint on PlanesController that accepts a year query parameter and returns all matching planes. List every file that needs to change.
   ```
 
 </details>
@@ -53,7 +47,7 @@ Before writing any code, use Copilot to understand the domain and codebase.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Make sure the mode dropdown at the bottom of Copilot Chat shows **Ask** — not Agent or Plan.
+- Make sure the mode dropdown shows **Agent** before pasting the plan. Agent Mode will propose file edits — review each one before accepting.
 
 </details>
 
@@ -68,11 +62,9 @@ Before writing any code, use Copilot to understand the domain and codebase.
 <details>
   <summary>Click to open Expert Solution</summary>
 
-- Ask Mode will explain: this is a Wright Brothers aviation history API built with ASP.NET Core (.NET 10), using in-memory repository classes, with a React + TypeScript frontend.
+- Paste the plan from Lab 1.0 into Agent Mode. Agent Mode should confirm it will change: `IPlaneRepository.cs`, `PlaneRepository.cs`, `PlanesController.cs`, and optionally `PlanesControllerTests.cs`.
 
-- `PlanesController` exposes: `GET /planes`, `GET /planes/{id}`, `POST /planes`, `PUT /planes/{id}`, and `POST /planes/calculateFlightPath`.
-
-- Understanding the structure before adding features is exactly how experienced developers use Copilot — explore first, implement second.
+- This is the Plan → Agent handoff workflow. Plan Mode designs the solution; Agent Mode executes it. Using the plan as your prompt gives Agent Mode precise scope and prevents it from making unnecessary changes.
 
 </details>
 
@@ -83,6 +75,9 @@ Before writing any code, use Copilot to understand the domain and codebase.
 <br/>
 
 ## Task 1: Adding a new feature using GitHub Copilot Completions
+
+> [!NOTE]
+> This is the same feature you planned in Lab 1.0. Use that plan as your reference while you implement it here with Copilot Completions.
 
 Add a new feature to the project that queries planes by year.
 
