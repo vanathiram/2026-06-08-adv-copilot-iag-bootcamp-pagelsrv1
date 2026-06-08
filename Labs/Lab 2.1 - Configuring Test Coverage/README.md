@@ -118,23 +118,22 @@ How do I get insights on test coverage for my .NET backend project and display t
 
 <details>
   <summary>Click to open Expert Solution 2</summary>
-  
-  - Use Copilot Agent mode with prompt
 
-Option 1:
+- Use Copilot Agent Mode with one of these prompts:
 
-    ```
-    Show me code coverage HTML report for my backend project unit tests and display in the browser.
-    - Print the URL so I can click to view the demo.
-    ```
+  **Option 1** — let Copilot run it and give you a clickable link:
 
- Option 2:
+  ```
+  Show me a code coverage HTML report for my backend project unit tests and display it in the browser. Print the URL so I can click to view the report.
+  ```
 
-    ```
-    Install any required .NET tools for code coverage (like Coverlet and ReportGenerator), run the backend tests with coverage enabled, generate a browser-friendly report, and open it for me.
-    ```
+  **Option 2** — let Copilot handle the full setup end-to-end:
 
-- Simply **right-click** on *.html file and select "Show Preview".
+  ```
+  Install any required .NET tools for code coverage (like Coverlet and ReportGenerator), run the backend tests with coverage enabled, generate a browser-friendly report, and open it for me.
+  ```
+
+- Once the HTML file is generated, you can also **right-click** it in the Explorer and select **Show Preview** to view it directly in VS Code.
 
 </details>
 
