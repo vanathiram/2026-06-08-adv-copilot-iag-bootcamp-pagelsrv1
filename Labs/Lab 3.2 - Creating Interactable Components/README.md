@@ -23,11 +23,7 @@ Use GitHub Copilot to create an Add Plane button component with the following re
 - Include appropriate visual states (hover, active)
 - The button respects the accessibility guidelines
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -208,11 +204,7 @@ Create a new page for adding a new plane to the application:
 - The form should contain validation and the user should be able to submit the form.
 - The page should be styled to match the design of the application.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -257,8 +249,6 @@ Below you can find hints that can help you to solve the task at hand.
 </details>
 
 ---
-
-<br/>
 
 **Expert solutions**
 
@@ -333,7 +323,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button
 
   ```
-  Create a form in the add plane page. The form fields are based on #file:Plane.ts model. Validate the form fields and display the error messages below the input fields. There should be a submit button that validates the form and logs the form data to the console.
+  Create a form in the add plane page. The form fields are based on #file:Plane.ts model. Validate the form fields and display the error messages below the input fields. On submit, POST the form data to http://localhost:1903/planes and redirect to the home page on success.
   ```
 
 - Make sure to reference `#file:Plane.ts` in the prompt. This tells GitHub Copilot to use the plane model defined in the `Plane.ts` file to generate the form fields.
@@ -607,9 +597,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 </details>
 
-<br/>
-
-<br/>
+---
 
 <details>
   <summary>Click to open Expert Solution 2</summary>

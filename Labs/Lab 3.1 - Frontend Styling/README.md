@@ -106,7 +106,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat (Agent Mode) and enter the following prompt:
 
   ```
-  Change the subtitle on the homepage to make it easier to read for people. Show me the exact HTML that I need to change.
+  In Banner.tsx, change the subtitle text color to have better contrast against the amber background for WCAG accessibility.
   ```
 
 - To make the subtitle on the homepage easier to read for people, you can increase the font size and change the color to a higher contrast. Here is the exact HTML you need to change in the `wright-brothers-frontend/src/components/Banner.tsx` component.
@@ -141,21 +141,13 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 ## Task 2: Center and align elements
 
 The title of the banner is currently aligned to the left. Center the title and subtitle of the banner that is displayed on the homepage of the application.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -183,8 +175,6 @@ Below you can find hints that can help you to solve the task at hand.
 
 ---
 
-<br/>
-
 **Expert solutions**
 
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
@@ -197,7 +187,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Open GitHub Copilot Chat (Agent Mode) and enter the following prompt:
 
   ```
-  Center the title and subtitle inside the banner. Tell me the exact HTML that I need to change.
+  In Banner.tsx, center the title and subtitle inside the banner div.
   ```
 
 - GitHub Copilot will suggest to add one of the following to the `div` element that need to be centered. `className="flex flex-col items-center justify-center"` or `className="text-center"`
@@ -262,11 +252,7 @@ The title of the banner is currently aligned to the left. Center the title and s
 
 Change the list of planes to a grid layout using GitHub Copilot
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
