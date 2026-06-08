@@ -4,7 +4,7 @@ Before writing a single line of code, the lead developer reminds you: *"Plan the
 
 ## Estimated time to complete
 
-- 15 min
+- 20 min
 
 ## Learning Objectives
 
@@ -24,7 +24,7 @@ In the Copilot Chat panel, click the **mode dropdown** at the bottom left of the
 | **Agent** | Implement changes autonomously — reads and edits files, runs commands |
 
 > [!NOTE]
-> In Plan Mode, Copilot reads your files and generates a plan — but it does **not** make any changes. You stay in control. When you're satisfied with the plan, you can click **Start Implementation** to hand off to Agent Mode, or copy the plan and implement it yourself.
+> In Plan Mode, GitHub Copilot reads your files and generates a plan — but it does **not** make any changes. You stay in control. When you're satisfied with the plan, you can click **Start Implementation** to hand off to Agent Mode, or copy the plan and implement it yourself.
 
 ---
 
@@ -129,7 +129,7 @@ The product team has asked for an endpoint that returns planes manufactured in a
   Update the plan to return an empty list with 200 OK instead of 404.
   ```
 
-> [!NOTE]
+> [!WARNING]
 > **Do not click Start Implementation yet.** Lab 1.1 is where you implement this feature. The goal here is to understand Plan Mode's output and iteration loop.
 
 <br/>
@@ -222,8 +222,8 @@ The team has flagged that `POST /planes` accepts any payload without validation 
 
 - Copilot will reason through the options. Notice how Plan Mode is useful for **architectural decisions** — not just listing files.
 
-> [!NOTE]
-> Again, do **not** implement this. The goal is to experience Plan Mode as a design tool. The contrast becomes clear in Lab 1.1 when you use Agent Mode and it just starts editing files immediately.
+> [!WARNING]
+> Again, **Do not click Start Implementation yet.**. The goal is to experience Plan Mode as a design tool. The contrast becomes clear in Lab 1.1 when you use Agent Mode and it just starts editing files immediately.
 
 <br/>
 
