@@ -251,7 +251,7 @@ Below you can find hints that can help you to solve the task at hand.
 
   ```
   Create a form in AddPlanePage.tsx based on the plane model for a POST to http://localhost:1903/planes.
-  Include validation and a submit button.
+  Include validation and a submit button. #file:Plane.ts
   ```
 
 </details>
@@ -333,10 +333,10 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 - Ask GitHub Copilot to create a form in the add plane page. The form fields are based on the plane model. Also include validation and submit button
 
   ```
-  Create a form in the add plane page. The form fields are based on #file:plane.ts model. Validate the form fields and display the error messages below the input fields. There should be a submit button that validates the form and logs the form data to the console.
+  Create a form in the add plane page. The form fields are based on #file:Plane.ts model. Validate the form fields and display the error messages below the input fields. There should be a submit button that validates the form and logs the form data to the console.
   ```
 
-- Make sure to reference `#file:plane.ts` in the prompt. This tells GitHub Copilot to use the plane model defined in the plane.ts file to generate the form fields.
+- Make sure to reference `#file:Plane.ts` in the prompt. This tells GitHub Copilot to use the plane model defined in the `Plane.ts` file to generate the form fields.
 
 - GitHub Copilot will suggest to create a form in the `AddPlanePage.tsx` file based on the plane model:
 

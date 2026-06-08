@@ -36,8 +36,7 @@ The subtitle of the banner is hard to read because of the low contrast with the 
 <br/>
 
 > [!IMPORTANT]
-> Web Content Accessibility Guidelines
-The Web Content Accessibility Guidelines (WCAG) are international standards designed to make web contentaccessible to people with disabilities. Despite their importance, many websites fail to meet these guidelines,leading to significant accessibility barriers. WCAG is built on four principles summarized as POUR: Perceivable,Operable, Understandable, and Robust. These principles ensure that content is perceivable with text alternativesand sufficient contrast, operable through keyboard accessibility and seizure-safe content, understandable withreadable text and predictable navigation, and robust to be compatible with various user agents, including assistive technologies.
+> **WCAG (Web Content Accessibility Guidelines)** are international standards for accessible web content, built on four principles — **Perceivable, Operable, Understandable, Robust** (POUR). A key requirement is sufficient color contrast between text and its background so users with visual impairments can read content clearly.
 
 <br/>
 

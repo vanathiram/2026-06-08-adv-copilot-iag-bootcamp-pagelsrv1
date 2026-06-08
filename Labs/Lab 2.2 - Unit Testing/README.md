@@ -312,7 +312,6 @@ Below you can find hints that can help you to solve the task at hand.
 
 - Use `#file` to include specific files in your Agent Mode prompt
 
-> [!NOTE]
 > `#file` works in Agent Mode — it anchors Copilot to the exact files you want it to read and write.
 
 </details>
