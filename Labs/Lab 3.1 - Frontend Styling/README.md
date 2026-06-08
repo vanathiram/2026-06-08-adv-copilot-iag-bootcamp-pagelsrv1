@@ -246,8 +246,6 @@ The title of the banner is currently aligned to the left. Center the title and s
 
 ---
 
-<br/>
-
 ## Task 3: Change the list of planes to a grid layout
 
 Change the list of planes to a grid layout using GitHub Copilot
@@ -293,8 +291,6 @@ Below you can find hints that can help you to solve the task at hand.
 
 
 ---
-
-<br/>
 
 **Expert solutions**
 

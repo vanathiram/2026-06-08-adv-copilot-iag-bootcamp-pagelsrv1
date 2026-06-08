@@ -32,12 +32,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot to create a button component with appropriate interactive states (hover, active) that matches the existing design style:
-
-  ```
-  Create a button component in the same style as #file:PlaneList.tsx with text "Add Plane",
-  a plus icon on the left, hover and active states, and accessibility support.
-  ```
+- Use `#file` to reference the `PlaneList.tsx` component to make GitHub Copilot understand the style of the button
 
 </details>
 
@@ -46,7 +41,12 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Use `#file` to reference the `PlaneList.tsx` component to make GitHub Copilot understand the style of the button
+- Ask GitHub Copilot to create a button component with appropriate interactive states (hover, active) that matches the existing design style:
+
+  ```
+  Create a button component in the same style as #file:PlaneList.tsx with text "Add Plane",
+  a plus icon on the left, hover and active states, and accessibility support.
+  ```
 
 </details>
 
