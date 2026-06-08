@@ -114,30 +114,114 @@ Below you can find hints that can help you to solve the task at hand.
 
 ---
 
-## Task 2: The Disappearing Plane Bug
+## Task 2: The Wrong Plane Bug
 
-After fixing the flight bug, you test the planes API. You add a new plane via `POST /planes` and get a `201 Created` response. But when you call `GET /planes` immediately after — the new plane is gone.
+After fixing the flight bug, a colleague reports that the planes API has the same problem. When they request a plane by ID, the wrong plane comes back.
 
-Your task is to reproduce this bug, identify the root cause, and fix it.
+Your task is to reproduce the bug, identify the root cause, and fix it.
 
 **Reproduction steps:**
 
 1. Run the backend project locally
-2. Call `POST /planes` with a new plane body:
+2. Navigate to `http://localhost:1903/planes/2`
+
+  ```
+  http://localhost:1903/planes/2
+  ```
+
+3. Notice that it returned the plane with ID `3` instead of ID `2`
+
+---
+
+**Hints**
+
+<details>
+  <summary>Click to open Hint 1</summary>
+
+- First, reproduce the bug by following the reproduction steps.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 2</summary>
+
+- Open Copilot Chat (Ask Mode) and describe the bug:
+
+  ```
+  I found a bug: GET /planes/2 returns the plane with ID 3 instead of ID 2.
+  Can you find the root cause in the repository code?
+  ```
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 3</summary>
+
+- Look at `PlaneRepository.cs` and compare `GetPlaneById` to `GetAllPlanes`. Does it retrieve by **ID** or by **index position**?
+
+</details>
+
+---
+
+**Expert Solution**
+
+<details>
+  <summary>Click to open Expert Solution</summary>
+
+- Use Copilot Agent Mode with the following prompt:
+
+  ```
+  There's a bug in the planes API. GET /planes/2 returns the plane with ID 3 instead of ID 2.
+  Please investigate PlaneRepository and fix the root cause.
+  ```
+
+- **Root cause:** `PlaneRepository.GetPlaneById` uses `Planes.ElementAt(id)` which retrieves by **zero-based index**, not by the `Id` property. `/planes/2` fetches the element at index 2, which has ID 3.
+
+- **Fix:**
+
+  ```csharp
+  public Plane GetPlaneById(int id)
+  {
+      return Planes.FirstOrDefault(p => p.Id == id);
+  }
+  ```
+
+- After applying the fix, verify `GET /planes/2` returns the plane with ID 2.
+
+> [!NOTE]
+> Notice this is the **exact same root cause** as the flight bug in Task 1. The same class of mistake — index vs. ID confusion — appeared in two separate repositories. This is a common off-by-one pattern that Copilot can both introduce and fix. Keep this in mind when reviewing Copilot-generated code.
+
+</details>
+
+---
+
+## Task 3: Missing Input Validation Bug
+
+After fixing the ID bugs, you notice that the planes API accepts completely invalid data without complaint. Sending a plane with a blank name, a year of `0`, and a negative range returns `201 Created` — and the bad data is stored.
+
+Your task is to reproduce this, identify where validation is missing, and fix it.
+
+**Reproduction steps:**
+
+1. Run the backend project locally
+2. Call `POST /planes` with invalid data:
 
     ```json
     {
       "id": 99,
-      "name": "Wright Model B",
-      "year": 1910,
-      "description": "Improved version of the Model A.",
-      "rangeInKm": 60
+      "name": "",
+      "year": 0,
+      "description": "",
+      "rangeInKm": -500
     }
     ```
 
-3. You receive `201 Created` — success!
-4. Now call `GET /planes`
-5. Notice the new plane is **not in the list**
+3. Notice you receive `201 Created` — the API accepted it with no complaint
+4. Call `GET /planes` and confirm the invalid plane is now in the list
 
 ---
 
@@ -155,11 +239,11 @@ Your task is to reproduce this bug, identify the root cause, and fix it.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Once reproduced, open Copilot Chat and describe the problem:
+- Open Copilot Chat (Ask Mode) and describe the problem:
 
   ```
-  I add a plane via POST /planes and get 201 Created, but when I call GET /planes immediately after,
-  the new plane is not in the list. Why is this happening? Where is the data going?
+  POST /planes accepts invalid data — empty name, year of 0, and negative rangeInKm — and returns 201 Created.
+  Where should input validation be added and what rules should it enforce?
   ```
 
 </details>
@@ -169,7 +253,7 @@ Your task is to reproduce this bug, identify the root cause, and fix it.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Look at how `PlanesController` stores its data vs how `FlightsController` stores its data. What's different about them?
+- Look at `PlanesController.cs` — the `Post` method only checks if the request body is `null`. It does not validate any individual fields. That's where the fix belongs.
 
 </details>
 
@@ -183,138 +267,44 @@ Your task is to reproduce this bug, identify the root cause, and fix it.
 - Use Copilot Agent Mode with the following prompt:
 
   ```
-  There's a bug in PlanesController. I add a plane via POST /planes and get 201 Created,
-  but when I call GET /planes the new plane is not there. The data disappears between requests.
-
-  Please investigate the root cause and fix it. Look at how FlightsController handles data
-  persistence for a reference pattern to follow.
+  POST /planes accepts invalid data: empty name, year 0, and negative rangeInKm all return 201 Created.
+  Add input validation to the Post method in PlanesController so that:
+  - Name and Description cannot be blank
+  - Year must be between 1900 and the current year
+  - RangeInKm must be greater than 0
+  Return a 400 Bad Request with a descriptive message for each violation.
   ```
 
-- **Root cause:** The original `PlanesController` stored planes in `private readonly List<Plane> Planes = new List<Plane> { ... }` — an **instance field**. ASP.NET Core creates a new controller instance for every HTTP request. Each new request gets a fresh list initialized from the hardcoded values, so any `POST` writes are immediately discarded when the request ends.
+- **Root cause:** `PlanesController.Post` only guards against a null body — no field-level validation exists.
 
-- **Fix:** Introduce `IPlaneRepository` and `PlaneRepository`, register it as a **singleton** in `Program.cs`, and inject it into `PlanesController` — exactly as `IFlightRepository` is used in `FlightsController`.
-
-  ```csharp
-  // Program.cs — add after the FlightRepository registration
-  builder.Services.AddSingleton<IPlaneRepository, PlaneRepository>();
-  ```
+- **Fix:**
 
   ```csharp
-  // PlanesController.cs — constructor injection
-  public PlanesController(ILogger<PlanesController> logger, IPlaneRepository planeRepository)
+  [HttpPost]
+  public ActionResult<Plane> Post(Plane plane)
   {
-      _logger = logger;
-      _planeRepository = planeRepository;
+      if (plane == null)
+          return BadRequest("Plane data is required.");
+
+      if (string.IsNullOrWhiteSpace(plane.Name))
+          return BadRequest("Name is required.");
+
+      if (string.IsNullOrWhiteSpace(plane.Description))
+          return BadRequest("Description is required.");
+
+      if (plane.Year < 1900 || plane.Year > DateTime.UtcNow.Year)
+          return BadRequest($"Year must be between 1900 and {DateTime.UtcNow.Year}.");
+
+      if (plane.RangeInKm <= 0)
+          return BadRequest("RangeInKm must be greater than 0.");
+
+      _planeRepository.AddPlane(plane);
+
+      return CreatedAtAction(nameof(GetById), new { id = plane.Id }, plane);
   }
   ```
 
-- After applying the fix, the singleton repository instance persists across requests and the plane data survives between calls.
-
-</details>
-
----
-
-## Task 3: Implement Missing API Endpoints
-
-The frontend application makes API calls that don't have corresponding backend implementations. This means the plane detail page and the aerodynamics features will fail silently or throw errors in Lab 3.
-
-Your task is to find the missing endpoints by examining the frontend service files and implement them in the backend.
-
-> [!NOTE]
-> The `IPlaneRepository` you created in Task 2 now gives you the perfect foundation to add the `calculateFlightPath` endpoint.
-
----
-
-**Hints**
-
-<details>
-  <summary>Click to open Hint 1</summary>
-
-- Look at `wright-brothers-frontend/src/services/FlightService.ts` — what endpoints does it call that might not exist in the backend?
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 2</summary>
-
-- Look at `wright-brothers-frontend/src/services/PlaneService.ts` — same question.
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Hint 3</summary>
-
-- Once you've identified the missing endpoints, use Copilot Agent Mode to implement them:
-
-  ```
-  The frontend service files call backend endpoints that don't exist yet.
-  Examine wright-brothers-frontend/src/services/FlightService.ts and
-  wright-brothers-frontend/src/services/PlaneService.ts to identify the missing endpoints,
-  then implement them in the correct backend controllers.
-  ```
-
-</details>
-
----
-
-**Expert Solution**
-
-<details>
-  <summary>Click to open Expert Solution</summary>
-
-**Missing endpoint 1:** `POST /flights/{planeId}/calculateAerodynamics` — called by `FlightService.ts`
-
-Add to `FlightsController.cs`:
-
-```csharp
-[HttpPost("{planeId}/calculateAerodynamics")]
-public ActionResult<object> CalculateAerodynamics(int planeId)
-{
-    var flights = _flightRepository.GetAllFlights();
-    var totalFlights = Math.Max(1, flights.Count);
-    var liftToDragRatio = Math.Round(4.0 + (totalFlights * 0.5), 2);
-    var dragCoefficient = Math.Round(0.045 - (totalFlights * 0.002), 4);
-    var stallSpeedKph = Math.Round(28.0 + (planeId * 2.5), 1);
-
-    return Ok(new
-    {
-        planeId,
-        liftToDragRatio,
-        dragCoefficient,
-        stallSpeedKph,
-        maxSpeedKph = Math.Round(stallSpeedKph * 1.8, 1)
-    });
-}
-```
-
-**Missing endpoint 2:** `POST /planes/calculateFlightPath` — called by `PlaneService.ts`
-
-Add to `PlanesController.cs`:
-
-```csharp
-[HttpPost("calculateFlightPath")]
-public ActionResult<object> CalculateFlightPath([FromBody] Plane plane)
-{
-    if (plane == null) return BadRequest("Plane data is required.");
-
-    var waypointCount = Math.Max(2, plane.RangeInKm / 10);
-    var cruisingAltitudeMeters = plane.Year < 1910 ? 150 : 3000;
-    var estimatedSpeedKph = plane.Year < 1910 ? 48 : 120;
-
-    return Ok(new
-    {
-        planeName = plane.Name,
-        totalRangeKm = plane.RangeInKm,
-        estimatedSpeedKph,
-        cruisingAltitudeMeters,
-        waypointCount
-    });
-}
-```
+- After applying the fix, re-send the invalid payload — you should receive `400 Bad Request` with a clear message.
 
 </details>
 

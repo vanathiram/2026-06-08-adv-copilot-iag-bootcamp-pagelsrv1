@@ -42,7 +42,7 @@ namespace WrightBrothersApi.Repositories
 
         public Plane GetPlaneById(int id)
         {
-            return Planes.FirstOrDefault(p => p.Id == id);
+            return Planes.ElementAt(id);
         }
 
         public Plane AddPlane(Plane plane)
