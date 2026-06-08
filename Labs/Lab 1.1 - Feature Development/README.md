@@ -20,11 +20,11 @@ Before writing any code, use Copilot to understand the domain and codebase.
 - Ask the following, one at a time:
 
   ```
-  What is this project about — what's the domain, tech stack, and overall functionality?
+  What endpoints does PlanesController expose and what does each one do?
   ```
 
   ```
-  What endpoints does PlanesController expose and how is data stored?
+  How does PlaneRepository store data and what are the limitations of that approach?
   ```
 
 - Notice how Ask Mode references specific files in its answers without making any changes.
