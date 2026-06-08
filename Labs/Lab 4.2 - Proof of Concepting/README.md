@@ -181,7 +181,7 @@ Below you can find an expert solution to the task at hand.
 - Continue the conversation with Copilot and ask to aggregate the amount of airplanes per country:
 
   ```
-  Change the script to aggregate the amount of airplanes per country
+  Change the script to aggregate the amount of airplanes per country. Keep the existing SAMPLE_STATES fallback from Task 1.
 
   Example output:
   United States - 123
@@ -192,40 +192,38 @@ Below you can find an expert solution to the task at hand.
 - GitHub Copilot will suggest the following PowerShell script:
 
   ```powershell
-  # Define the URL for the public flight data API
-  $url = "https://opensky-network.org/api/states/all"
+  # Fallback sample data when OpenSky API returns 401
+  $SAMPLE_STATES = @(
+      @("abc123", "N12345 ", "US", 1717200000, 1717200000, -87.6298, 41.8781, 10000, $false, 250, 45, $null, $null, $null, "1234", $false, 0),
+      @("def456", "BA0117 ", "GB", 1717200000, 1717200000, -0.4543, 51.4775, 11000, $false, 270, 90, $null, $null, $null, "5600", $false, 0),
+      @("ghi789", "LH0400 ", "DE", 1717200000, 1717200000, 8.5622, 50.0379, 9000, $false, 220, 180, $null, $null, $null, "3400", $false, 0),
+      @("jkl012", "AF0001 ", "FR", 1717200000, 1717200000, 2.3522, 48.8566, 12000, $false, 300, 270, $null, $null, $null, "6700", $false, 0),
+      @("mno345", "KL0601 ", "NL", 1717200000, 1717200000, 4.9041, 52.3676, 8000, $false, 200, 0, $null, $null, $null, "2100", $false, 0)
+  )
 
+  $url = "https://opensky-network.org/api/states/all"
   try {
-      # Fetch the flight data
-      $response = Invoke-RestMethod -Uri $url -Method Get
-      
-      # Extract the 'states' array from the JSON response
+      $response = Invoke-RestMethod -Uri $url -Method Get -ErrorAction Stop
       $states = $response.states
-      
-      # Initialize a hashtable to store the count of airplanes per country code
-      $countryCounts = @{}
-      
-      # Iterate over each state entry
-      foreach ($state in $states) {
-          # The country code is the second element in each state array
-          $countryCode = $state[2]
-          
-          if ($countryCode) {
-              if ($countryCounts.ContainsKey($countryCode)) {
-                  $countryCounts[$countryCode] += 1
-              } else {
-                  $countryCounts[$countryCode] = 1
-              }
+  } catch {
+      Write-Warning "OpenSky API unavailable (likely 401). Using sample data."
+      $states = $SAMPLE_STATES
+  }
+
+  $countryCounts = @{}
+  foreach ($state in $states) {
+      $countryCode = $state[2]
+      if ($countryCode) {
+          if ($countryCounts.ContainsKey($countryCode)) {
+              $countryCounts[$countryCode] += 1
+          } else {
+              $countryCounts[$countryCode] = 1
           }
       }
-      
-      # Print the aggregated results
-      foreach ($country in $countryCounts.Keys) {
-          Write-Output "$country - $($countryCounts[$country])"
-      }
-      
-  } catch {
-      Write-Error "Error fetching flight data: $_"
+  }
+
+  foreach ($country in $countryCounts.Keys) {
+      Write-Output "$country - $($countryCounts[$country])"
   }
   ```
 
@@ -286,6 +284,19 @@ Below you can find hints that can help you to solve the task at hand.
   <summary>Click to open Hint 2</summary>
   
 - Make sure to run the script and check the output to see if the script outputs a JSON file with the amount of airplanes per country.
+
+</details>
+
+<br/>
+
+<details>
+  <summary>Click to open Hint 3</summary>
+
+- In PowerShell, `ConvertTo-Json` converts a hashtable to JSON and `Out-File` writes it to disk. If Copilot doesn't use these automatically, prompt it:
+
+  ```
+  Use ConvertTo-Json to convert the country counts hashtable and save the result to airplanes-per-country.json
+  ```
 
 </details>
 

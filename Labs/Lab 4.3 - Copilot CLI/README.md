@@ -60,10 +60,10 @@ Get familiar with the Copilot CLI interactive session.
 - Navigate to the repo root:
 
   ```bash
-  cd c:\Users\RandyPagels\source\repos\Copilot-Bootcamp-ForAdvancedUsers
+  cd <your-local-clone-path>
   ```
 
-  (or your local clone path)
+  For example: `cd ~/source/repos/Copilot-Bootcamp-ForAdvancedUsers`
 
 - Start an interactive session:
 

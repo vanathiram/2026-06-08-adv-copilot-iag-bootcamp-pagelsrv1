@@ -278,11 +278,9 @@ For if you have time left and full of curiosity, you can try these bonus tasks:
 
 1. Add a step to the frontend pipeline that runs a linter to check the code quality of the frontend project.
 
-2. Add a step to the backend pipeline that gathers code coverage information and uploads it as an artifact.
+2. Add a step to the frontend pipeline to host the build files on GitHub Pages.
 
-3. Add a step to the frontend pipeline to host the build files on GitHub Pages.
-
-4. Anything else you can think of that would be interesting to explore with the build pipelines.
+3. Anything else you can think of that would be interesting to explore with the build pipelines.
 
 <br/>
 <br/>

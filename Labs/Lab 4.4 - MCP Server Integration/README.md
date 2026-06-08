@@ -138,8 +138,11 @@ Use Agent Mode + MCP to query issues and pull requests without leaving VS Code.
 - Then filter by label:
 
   ```
-  Show me only the open issues labeled "Priority-1"
+  Show me only the open issues labeled "bug"
   ```
+
+  > [!NOTE]
+  > If no issues with that label exist yet, the result will be empty — that's fine. Try a different label or ask Copilot to list all available labels first.
 
 - Then look at recent work:
 
