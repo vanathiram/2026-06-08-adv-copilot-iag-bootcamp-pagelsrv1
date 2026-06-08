@@ -1,4 +1,4 @@
-# Lab 1.2 - Aviation Incident Analysis ✈ Troubleshooting a Bug with GitHub Copilot
+# Lab 1.2 - Aviation Incident Analysis ✈ Troubleshooting bugs with GitHub Copilot
 
 When you are testing the new feature and exploring other features in the project, you discovered a bug. You reach out to your team members, but they are all finishing up their days and are not available to help you. You noticed that there is a bug in the same file where you added the new feature. You decided to use GitHub Copilot Chat to help you fix the bug.
 
