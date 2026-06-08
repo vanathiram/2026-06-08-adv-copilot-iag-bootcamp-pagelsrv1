@@ -76,24 +76,21 @@ In Lab 1.0 you used Plan Mode to design the query-by-year feature. Before writin
 
 ## Task 1: Adding a new feature using GitHub Copilot Completions
 
-> [!NOTE]
-> This is the same feature you planned in Lab 1.0. Use that plan as your reference while you implement it here with Copilot Completions.
-
-Add a new feature to the project that queries planes by year.
+Add a new feature to `PlanesController` that filters planes by minimum range.
 
 The feature is described in a user story below:
 
 ```markdown
-**As a user**, **I want** to query planes by year, **so that** I can see a list of all planes from a specific year.
+**As a user**, **I want** to filter planes by minimum range, **so that** I can see all planes capable of flying at least a certain distance.
 
 Acceptance Criteria:
-- The user can input a specific year to query planes.
-- The system returns a list of planes from the specified year.
-- If no planes are found for the specified year, the system should inform the user appropriately.
+- The user can input a minimum range in kilometers.
+- The system returns a list of planes whose range meets or exceeds that value.
+- If no planes are found, the system should inform the user appropriately.
 ```
 
 > [!IMPORTANT]
-> You must use GitHub Copilot Completions to ask for help on how to implement the feature.
+> You must use **GitHub Copilot Completions** to implement this feature — write a comment in the editor and let Copilot suggest the code.
 
 <br/>
 
@@ -108,10 +105,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- GitHub Copilot Completions is the feature that generates inline code completions in your editor.
-
-> [!NOTE]
-> The grey text that appears as you type is the inline completion suggested by GitHub Copilot Completions. Press **Tab** to accept it.
+- GitHub Copilot Completions generates inline code suggestions as you type. The grey ghost text that appears is a suggestion — press **Tab** to accept it.
 
 </details>
 
@@ -120,18 +114,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- In order to understand where to insert the new feature, discover where the feature is for managing planes in the project
-
-  For example, ask in Copilot Chat (Ask Mode):
-
-  ```
-  Where in this project are planes managed?
-  ```
-
-- Remember to open the `PlanesController.cs` file to see the existing code structure and understand where to add your new method.
-
-> [!NOTE]
-> Apply what you have learned in the previous task and always start with exploring, before directly implementing the feature.
+- Open `PlanesController.cs` and position your cursor after the `GetByYear` method that Agent Mode added in Task 0. Because a similar filtering method is already above it, Copilot will strongly predict the pattern for range filtering.
 
 </details>
 
@@ -140,31 +123,21 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Write a comment in the code editor to describe the feature you want to implement.
-
-- For example:
+- Write a block comment describing the feature, then place your cursor immediately after it and wait for Copilot Completions to suggest the method:
 
   ```csharp
-  public class PlanesController
-  {
-    [HttpPost]
-    public ActionResult<Plane> Post(Plane plane)
-    {
-      // Method body
-    }
-
-    /* **As a user**, **I want** to query planes by year, **so that** I can see a list *  all planes from a specific year.
-    * 
-    *  Acceptance Criteria:
-    *  - The user can input a specific year to query planes.
-    *  - The system returns a list of planes from the specified year.
-    * - If no planes are found for the specified year, the system should inform the user appropriately.
-    */
-    <---- Place your cursor here and wait for GitHub Copilot Completions to generate the code
-  }
+  /* **As a user**, **I want** to filter planes by minimum range,
+   * **so that** I can see all planes capable of flying at least a certain distance.
+   *
+   * Acceptance Criteria:
+   * - The user can input a minimum range in kilometers.
+   * - The system returns a list of planes whose range meets or exceeds that value.
+   * - If no planes are found, return NotFound.
+   */
+  <---- Place your cursor here and wait for GitHub Copilot Completions to generate the code
   ```
 
-  </details>
+</details>
 
 <br/>
 
@@ -181,31 +154,23 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 <br/>
 
-- Ask in Copilot Chat (Ask Mode):
-
-  ```
-  Where in this project are planes managed?
-  ```
-
-- GitHub Copilot will explain that the planes are managed in `PlanesController.cs`.
-
-- Open `PlanesController.cs` and write a comment describing the feature you want to implement, then wait for Copilot Completions to suggest the code:
+- Open `PlanesController.cs` and add a block comment after `GetByYear`, then wait for Copilot Completions to suggest the method:
 
   ```csharp
-  /* **As a user**, **I want** to query planes by year, **so that** I can see a list of
-   * all planes from a specific year.
+  /* **As a user**, **I want** to filter planes by minimum range,
+   * **so that** I can see all planes capable of flying at least a certain distance.
    *
    * Acceptance Criteria:
-   * - The user can input a specific year to query planes.
-   * - The system returns a list of planes from the specified year.
-   * - If no planes are found for the specified year, return NotFound.
+   * - The user can input a minimum range in kilometers.
+   * - The system returns a list of planes whose range meets or exceeds that value.
+   * - If no planes are found, return NotFound.
    */
   // GitHub Copilot Completions will generate:
-  [HttpGet("year/{year}")]
-  public ActionResult<List<Plane>> GetByYear(int year)
+  [HttpGet("range/{minRange}")]
+  public ActionResult<List<Plane>> GetByRange(int minRange)
   {
       var planes = _planeRepository.GetAllPlanes()
-          .Where(p => p.Year == year)
+          .Where(p => p.RangeInKm >= minRange)
           .ToList();
 
       if (planes.Count == 0)
@@ -217,7 +182,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
   }
   ```
 
-- Press **Tab** to accept the completion, then test with `GET /planes/year/1903`.
+- Press **Tab** to accept the completion, then test with `GET /planes/range/500`.
 
 </details>
 
