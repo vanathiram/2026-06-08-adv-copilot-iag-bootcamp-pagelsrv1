@@ -80,7 +80,7 @@ This lab covers using Copilot Completions and Agent Mode to add new features to 
 - Get started here ✈ [Lab 1.1 - Feature Development](./Labs/Lab%201.1%20-%20Feature%20Development/README.md)
 
 ### Lab 1.2 - Aviation Incident Analysis ✈ Troubleshooting a Bug with GitHub Copilot
-This lab covers discovering and fixing multiple real bugs in the codebase: a data access logic error, a DI lifetime bug, and missing API endpoints.
+This lab covers discovering and fixing multiple real bugs in the codebase: two data access logic errors (wrong-index lookups in flight and plane repositories) and missing input validation on the planes API.
 
 - Get started here ✈ [Lab 1.2 - Troubleshooting a Bug](./Labs/Lab%201.2%20-%20Troubleshooting%20a%20Bug/README.md)
 
@@ -92,7 +92,7 @@ This lab sets up visual code coverage reporting for the backend test project usi
 - Get started here ✈ [Lab 2.1 - Configuring Test Coverage](./Labs/Lab%202.1%20-%20Configuring%20Test%20Coverage/README.md)
 
 ### Lab 2.2 - Aircraft Inspections ✈ Unit Testing with GitHub Copilot
-This lab covers writing missing unit tests for `PlanesController` using Copilot Completions and Agent Mode.
+This lab covers writing missing unit tests for `PlanesController` using Copilot Completions and Agent Mode, then generating a full test class for `FlightsController` from scratch.
 
 - Get started here ✈ [Lab 2.2 - Unit Testing](./Labs/Lab%202.2%20-%20Unit%20Testing/README.md)
 
