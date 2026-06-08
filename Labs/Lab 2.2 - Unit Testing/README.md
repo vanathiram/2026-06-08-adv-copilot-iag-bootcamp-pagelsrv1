@@ -16,11 +16,7 @@ Looking at the code coverage you noticed that the project is below 20%, which ca
 
 Add the missing test cases for the `GetById` method for `PlanesController` class using GitHub Copilot Completions.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -58,11 +54,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert solution**
 
@@ -162,11 +154,7 @@ Add all the missing tests with edge cases for the `PlanesController` class using
 > [!NOTE]
 > In Lab 1.2 Task 3 you added input validation to `PlanesController.Post`. Make sure Copilot generates tests that cover those validation paths too — blank name, year out of range, and negative `RangeInKm`.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -211,8 +199,6 @@ Below you can find hints that can help you to solve the task at hand.
 </details>
 
 ---
-
-<br/>
 
 **Expert solutions**
 
@@ -304,11 +290,7 @@ Append tests to the PlanesControllerTests file covering all missing edge cases f
 
 Create a new test class for `FlightController` class using GitHub Copilot Chat. Make sure to use the same coding style as the `PlanesControllerTests` class.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -335,11 +317,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert solution**
 
@@ -422,11 +400,7 @@ Note: that the initialized `FlightController` class is different from the `Plane
 
 Run code coverage report again to see if the coverage has improved
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -465,11 +439,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert solution**
 
@@ -493,7 +463,6 @@ Below you can find hints that can help you to solve the task at hand.
 </details>
 
 <br/>
-
 
 ### Congratulations you've made it to the end! &#9992;
 

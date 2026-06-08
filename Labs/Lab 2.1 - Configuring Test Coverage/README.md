@@ -56,11 +56,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert solutions**
 
