@@ -17,7 +17,7 @@ You've been assigned your first task on the Wright Brothers team — add new fea
 In Lab 1.0 you used Plan Mode to design the query-by-year feature. Before writing any code, carry that plan into this lab.
 
 - Open your Lab 1.0 Copilot Chat session and **copy the plan** that Plan Mode generated.
-- Open a new Copilot Chat and switch the mode to **Agent**.
+- Open a new Copilot Chat, switch the mode to **Agent**, click **+** to clear history.
 - Paste the plan in and send it. Agent Mode will read it and confirm it understands the scope before making any changes.
 
 > [!NOTE]

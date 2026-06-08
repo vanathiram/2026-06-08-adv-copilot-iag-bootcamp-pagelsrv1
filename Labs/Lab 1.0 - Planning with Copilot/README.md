@@ -100,7 +100,8 @@ Before planning, explore what you're working with.
 
 The product team has asked for an endpoint that returns planes manufactured in a specific year. Before jumping into Agent Mode, use Plan Mode to structure the work first.
 
-- Open Copilot Chat and switch the mode to **Plan**.
+- Open Copilot Chat, switch the mode to **Plan**, click **+** to clear history.
+
 - Enter the following prompt:
 
   ```
