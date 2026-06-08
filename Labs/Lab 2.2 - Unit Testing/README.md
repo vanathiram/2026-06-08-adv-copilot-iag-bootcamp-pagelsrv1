@@ -200,12 +200,12 @@ Below you can find hints that can help you to solve the task at hand.
 
 ---
 
-**Expert solutions**
+**Expert solution**
 
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
 
 <details>
-  <summary>Click to open Expert Solution 1</summary>
+  <summary>Click to open Expert Solution</summary>
 
 <br/>
 
@@ -274,17 +274,6 @@ public void Post_WithBlankName_ReturnsBadRequest()
 
 <br/>
 
-<details>
-  <summary>Click to open Expert Solution 2</summary>
-- Try using Copilot Agent mode to generate all the test method names for the `PlanesController` class.
-
-```
-Append tests to the PlanesControllerTests file covering all missing edge cases for the PlanesController class, ensuring they follow the file’s existing style. Once updated, run all the tests and recreate the html report
-```
-
-</details>
-
-<br/>
 
 ## Task 3: Create new test class based on existing test class
 

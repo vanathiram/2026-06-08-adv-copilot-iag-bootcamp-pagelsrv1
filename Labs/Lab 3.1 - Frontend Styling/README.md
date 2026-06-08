@@ -175,12 +175,12 @@ Below you can find hints that can help you to solve the task at hand.
 
 ---
 
-**Expert solutions**
+**Expert solution**
 
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
 
 <details>
-  <summary>Click to open Expert Solution 1</summary>
+  <summary>Click to open Expert Solution</summary>
 
 <br/>
 
@@ -232,18 +232,6 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 </details>
 
-<br/>
-
-<details>
-  <summary>Click to open Expert Solution 2</summary>
-  Use Copilot Agent mode with prompt
-
-```
-The title of the banner is currently aligned to the left. Center the title and subtitle of the banner that is displayed on the homepage of the application.
-```
-
-</details>
-
 ---
 
 ## Task 3: Change the list of planes to a grid layout
@@ -292,12 +280,12 @@ Below you can find hints that can help you to solve the task at hand.
 
 ---
 
-**Expert solutions**
+**Expert solution**
 
 Below you can find the solution to the task. The expert solution is a step-by-step guide on how the expert would solve the task.
 
 <details>
-  <summary>Click to open Expert Solution 1</summary>
+  <summary>Click to open Expert Solution</summary>
 
 <br/>
 
@@ -351,19 +339,6 @@ Below you can find the solution to the task. The expert solution is a step-by-st
   - The `grid` class is used to create a grid layout with 1 column on small screens, 2 columns on medium screens, 3 columns on large screens, and 4 columns on extra-large screens. The `gap-4` class is used to add a gap between the grid items.
 
   - Now, run the frontend application and check if the list of planes is displayed in a grid layout and check if it is responsive for different screen sizes by using the browser's developer tools.
-
-</details>
-
-<br/>
-
-<details>
-  <summary>Click to open Expert Solution 2</summary>
-
-- Use Copilot Agent mode with prompt:
-
-  ```
-  Change the list of planes to a grid layout. Make it responsive: 1 column on small screens, 2 on medium, 3 on large. Match the existing card style in PlaneList.tsx.
-  ```
 
 </details>
 

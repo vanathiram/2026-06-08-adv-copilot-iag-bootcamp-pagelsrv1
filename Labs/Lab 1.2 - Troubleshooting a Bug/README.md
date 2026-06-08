@@ -63,10 +63,10 @@ Below you can find hints that can help you to solve the task at hand.
 
 ---
 
-**Expert solutions**
+**Expert solution**
 
 <details>
-  <summary>Click to open Expert Solution 1</summary>
+  <summary>Click to open Expert Solution</summary>
 
 <br/>
 
@@ -95,20 +95,6 @@ Below you can find hints that can help you to solve the task at hand.
   ```
 
 - After applying the fix, run the backend and verify `GET /flights/2` now returns the flight with ID 2.
-
-</details>
-
-<br/>
-<details>
-  <summary>Click to open Expert Solution 2</summary>
-
-  Use Copilot Agent Mode with prompt:
-
-  ```
-  There's a bug in the FlightsController. When I go to /flights/2, the app returns the wrong flight — it shows the flight with ID 3 instead of 2.
-
-  Please investigate and fix the bug so that the correct flight is returned when requesting by ID. Make any updates necessary to resolve this.
-  ```
 
 </details>
 
