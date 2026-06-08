@@ -23,11 +23,7 @@ In Lab 1.0 you used Plan Mode to design the query-by-year feature. Before writin
 > [!NOTE]
 > You don't need to click **Start Implementation** in Lab 1.0 — pasting the plan text into Agent Mode here achieves the same result. You are in control of when implementation starts.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -189,7 +185,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 <br/>
 <br/>
 
-## Task 2: Updating a plane using GitHub Copilot Chat
+## Task 2: Updating a plane using GitHub Copilot Agent Mode
 
 Add a new feature to the project that allows for updating a plane.
 
@@ -209,7 +205,7 @@ Acceptance Criteria
 ```
 
 > [!IMPORTANT]
-> You must use GitHub Copilot Chat to ask for help on how to implement the feature.
+> You must use **Agent Mode** to implement this feature — paste the user story directly into a Copilot Chat set to **Agent**.
 
 <br/>
 
@@ -224,7 +220,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Copy/paste the user story into the GitHub Copilot Chat and ask for help on how to implement the feature.
+- Copy the user story and paste it into Copilot Chat with the mode set to **Agent**.
 
 </details>
 
@@ -233,7 +229,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Paste the user story directly into Copilot Chat with the mode set to **Agent**. Agent Mode will find the right files and implement the changes across the project.
+- Agent Mode will search the project, identify the relevant files, and propose changes across `Plane.cs`, `PlanesController.cs`, and potentially `IPlaneRepository.cs`. Review each change before accepting.
 
 </details>
 
