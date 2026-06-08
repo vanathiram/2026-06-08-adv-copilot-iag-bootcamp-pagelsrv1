@@ -71,7 +71,7 @@ Make sure the following are installed before starting:
     Now listening on: http://localhost:1903
     ```
 
-- Verify the API is running by opening [http://localhost:1903/swagger](http://localhost:1903/swagger) in your browser. You should see the Swagger UI.
+- Verify the API is running by opening [http://localhost:1903/scalar/v1](http://localhost:1903/scalar/v1) in your browser. You should see the Scalar API UI.
 
 ### Step 4: Run the Frontend
 

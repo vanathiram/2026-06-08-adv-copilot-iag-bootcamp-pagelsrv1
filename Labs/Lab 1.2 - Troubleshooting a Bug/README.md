@@ -158,7 +158,7 @@ Your task is to reproduce this bug, identify the root cause, and fix it.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Use the REST Client extension (or Swagger at `http://localhost:1903/swagger`) to reproduce the steps above.
+- Use the REST Client extension (or Scalar at `http://localhost:1903/scalar/v1`) to reproduce the steps above.
 
 </details>
 

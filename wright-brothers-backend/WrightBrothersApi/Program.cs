@@ -1,5 +1,6 @@
 
 using Microsoft.Extensions.Diagnostics.HealthChecks;
+using Scalar.AspNetCore;
 using WrightBrothersApi.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -19,8 +20,7 @@ builder.Services.AddHealthChecks()
         }
     });
 builder.Services.AddControllers();
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddOpenApi();
 
 builder.Services.AddSingleton<IFlightRepository, FlightRepository>();
 builder.Services.AddSingleton<IPlaneRepository, PlaneRepository>();
@@ -44,8 +44,8 @@ app.MapHealthChecks("/health");
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
+    app.MapOpenApi();
+    app.MapScalarApiReference();
 }
 
 app.UseCors("AllowAll");
