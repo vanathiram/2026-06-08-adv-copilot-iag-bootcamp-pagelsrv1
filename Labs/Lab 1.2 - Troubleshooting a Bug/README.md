@@ -10,7 +10,7 @@ When you are testing the new feature and exploring other features in the project
 
 - 20 min
 
-## Task 1: Troubleshooting a bug
+## Task 1: Troubleshooting and fixing a bug
 
 You discovered a bug in the project where it returns the wrong flight by id.
 Your task is to fix the bug in the project.
@@ -61,11 +61,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert solutions**
 
@@ -116,11 +112,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 ## Task 2: The Disappearing Plane Bug
 
@@ -147,11 +139,7 @@ Your task is to reproduce this bug, identify the root cause, and fix it.
 4. Now call `GET /planes`
 5. Notice the new plane is **not in the list**
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -185,11 +173,7 @@ Your task is to reproduce this bug, identify the root cause, and fix it.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert Solution**
 
@@ -228,11 +212,7 @@ Your task is to reproduce this bug, identify the root cause, and fix it.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 ## Task 3: Implement Missing API Endpoints
 
@@ -243,11 +223,7 @@ Your task is to find the missing endpoints by examining the frontend service fil
 > [!NOTE]
 > The `IPlaneRepository` you created in Task 2 now gives you the perfect foundation to add the `calculateFlightPath` endpoint.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -283,11 +259,7 @@ Your task is to find the missing endpoints by examining the frontend service fil
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert Solution**
 
