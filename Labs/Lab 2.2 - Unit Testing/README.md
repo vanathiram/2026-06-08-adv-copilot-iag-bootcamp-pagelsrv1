@@ -147,9 +147,9 @@ public class PlanesControllerTests
 
 <br/>
 
-## Task 2: Add all missing tests using GitHub Copilot Chat
+## Task 2: Add all missing tests using GitHub Copilot Agent Mode
 
-Add all the missing tests with edge cases for the `PlanesController` class using GitHub Copilot Chat.
+Add all the missing tests with edge cases for the `PlanesController` class using GitHub Copilot Agent Mode.
 
 > [!NOTE]
 > In Lab 1.2 Task 3 you added input validation to `PlanesController.Post`. Make sure Copilot generates tests that cover those validation paths too — blank name, year out of range, and negative `RangeInKm`.
@@ -163,12 +163,12 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask GitHub Copilot Chat all the test cases including edge cases for the `PlanesController` class.
+- Use Agent Mode to generate all missing test cases including edge cases for the `PlanesController` class.
 
 > [!NOTE]
-> By selecting specific content in your editor, GitHub Copilot will use the selected content as context for generating suggestions and completions.
+> By selecting specific content in your editor, GitHub Copilot will use the selected content as context. Agent Mode will write the changes directly into the file.
 
-- Copilot doesn't generate all tests at once. You might want to split the task into smaller tasks.
+- Agent Mode may not generate all tests in a single pass. If it stops, prompt it to continue with any remaining methods.
 
 </details>
 
@@ -177,10 +177,10 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Use Copilot Chat to generate a list of test method names first:
+- Use Agent Mode to scope the work first — ask it to list what's missing before generating:
 
   ```
-  Generate a list of all the test method names for the PlanesController class.
+  List all the test method names that are missing for the PlanesController class.
   ```
 
 </details>
@@ -190,7 +190,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 3</summary>
 
-- Use Copilot Chat with this prompt to generate all the missing tests:
+- Then follow up in the same Agent Mode session to implement them:
 
   ```
   In #file:PlanesControllerTests.cs, append tests covering all missing edge cases for the PlanesController class, ensuring they follow the file's existing style.
@@ -288,7 +288,7 @@ Append tests to the PlanesControllerTests file covering all missing edge cases f
 
 ## Task 3: Create new test class based on existing test class
 
-Create a new test class for `FlightController` class using GitHub Copilot Chat. Make sure to use the same coding style as the `PlanesControllerTests` class.
+Create a new test class for `FlightsController` using GitHub Copilot Agent Mode, following the same coding style as `PlanesControllerTests`.
 
 ---
 
@@ -299,7 +299,7 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 1</summary>
 
-- Ask Copilot to create a new test class for the `FlightController` class and use the same coding style as the `PlanesControllerTests` class:
+- Use Agent Mode with `#file` references so Copilot can see both the controller and the existing test style:
 
   ```
   Generate a test class for #file:FlightsController.cs using the same coding style as #file:PlanesControllerTests.cs
@@ -310,10 +310,10 @@ Below you can find hints that can help you to solve the task at hand.
 <details>
   <summary>Click to open Hint 2</summary>
 
-- Use `#file` command to include the `PlanesControllerTests` and `FlightController` classes in the context of the chat prompt
+- Use `#file` to include specific files in your Agent Mode prompt
 
 > [!NOTE]
-> With `#file` you can include other specific files in the context of the chat prompt
+> `#file` works in Agent Mode — it anchors Copilot to the exact files you want it to read and write.
 
 </details>
 
@@ -329,10 +329,10 @@ Below you can find hints that can help you to solve the task at hand.
 
 **Step-by-step guide:**
 
-- Open GitHub Copilot Chat and input the following prompt:
+- Open a new Copilot Chat set to **Agent** mode and enter the following prompt:
 
 ```
-Generate a test class for #file:FlightController. Use the same coding style as test class #file:PlanesControllerTests
+Generate a test class for #file:FlightsController.cs using the same coding style as #file:PlanesControllerTests.cs
 ```
 
 - Copilot will generate a scaffold test class `FlightControllerTests` for the `FlightController` class. The scaffold will contain a single implemented test method and uses the same coding style as the `PlanesControllerTests` class.
