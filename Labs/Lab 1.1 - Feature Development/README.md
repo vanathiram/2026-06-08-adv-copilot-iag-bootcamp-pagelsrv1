@@ -47,11 +47,7 @@ In Lab 1.0 you used Plan Mode to design the query-by-year feature. Before writin
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert Solution**
 
@@ -64,11 +60,7 @@ In Lab 1.0 you used Plan Mode to design the query-by-year feature. Before writin
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 ## Task 1: Adding a new feature using GitHub Copilot Completions
 
@@ -88,11 +80,7 @@ Acceptance Criteria:
 > [!IMPORTANT]
 > You must use **GitHub Copilot Completions** to implement this feature — write a comment in the editor and let Copilot suggest the code.
 
-<br/>
-
 ---
-
-<br/>
 
 **Hints**
 
@@ -135,11 +123,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert solution**
 
@@ -182,8 +166,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 </details>
 
-<br/>
-<br/>
+---
 
 ## Task 2: Updating a plane using GitHub Copilot Agent Mode
 
@@ -211,8 +194,6 @@ Acceptance Criteria
 
 ---
 
-<br/>
-
 **Hints**
 
 Below you can find hints that can help you to solve the task at hand.
@@ -233,11 +214,7 @@ Below you can find hints that can help you to solve the task at hand.
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 **Expert solution**
 
@@ -311,11 +288,7 @@ Below you can find the solution to the task. The expert solution is a step-by-st
 
 </details>
 
-<br/>
-
 ---
-
-<br/>
 
 ## Optional - Bonus Tasks
 
