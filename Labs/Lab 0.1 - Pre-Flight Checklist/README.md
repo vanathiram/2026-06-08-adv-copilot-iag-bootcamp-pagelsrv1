@@ -67,11 +67,13 @@ Make sure the following are installed before starting:
 
 - You should see output like:
 
-    ```
-    Now listening on: http://localhost:1903
-    ```
+> Now listening on: http://localhost:1903
 
 - Verify the API is running by opening [http://localhost:1903/scalar/v1](http://localhost:1903/scalar/v1) in your browser. You should see the Scalar API UI.
+
+```
+http://localhost:1903/scalar/v1
+```
 
 ### Step 4: Run the Frontend
 
@@ -86,23 +88,17 @@ Make sure the following are installed before starting:
 
 - You should see output like:
 
-    ```
-    VITE v5.x.x  ready in xxx ms
-    ➜  Local:   http://localhost:5173/
-    ```
+> ➜  Local:   http://localhost:5173/
+
 
 - Open [http://localhost:5173](http://localhost:5173) in your browser. You should see the Wright Brothers application homepage.
 
+```
+http://localhost:5173
+```
+
 > [!NOTE]
 > The backend runs on **http://localhost:1903** and the frontend runs on **http://localhost:5173**. Keep both terminals open throughout the workshop — they both need to be running for the app to work correctly.
-
-## Verify Copilot Functionality: Say Hello to Copilot
-
-- Click on the **Copilot Chat icon** in the Activity Bar to open the chat panel.
-
-- Type `Hello` and press `Enter`.
-
-- Copilot should respond. If it asks you to sign in, follow the prompts to authenticate with your GitHub account.
 
 ## Goal
 
